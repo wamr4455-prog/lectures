@@ -1,7 +1,7 @@
 {
  "site": "https://wamr4455-prog.github.io/lectures/",
- "count": 332,
- "answered": 332,
+ "count": 331,
+ "answered": 331,
  "questions": [
   {
    "lecture": "01",
@@ -3190,7 +3190,7 @@
   {
    "lecture": "04",
    "topic_n": 4,
-   "question": "The most significant parameter to confirm this disorder is: III. Identify the True (T) or False (F) sentences",
+   "question": "The most significant parameter to confirm this disorder is:",
    "options": [
     {
      "letter": "A",
@@ -3211,7 +3211,7 @@
    ],
    "answer": "Ferritin",
    "answer_letter": "D",
-   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+   "source_file": ""
   },
   {
    "lecture": "04",
@@ -4150,14 +4150,14 @@
     },
     {
      "letter": "C",
-     "text": "Increased production bbone marrow."
+     "text": "Increased production by bone marrow."
     },
     {
      "letter": "D",
      "text": "Increased release from bone marrow."
     }
    ],
-   "answer": "Increased production bbone marrow.",
+   "answer": "Increased production by bone marrow.",
    "answer_letter": "C",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
@@ -4514,32 +4514,6 @@
     },
     {
      "letter": "B",
-     "text": "Thrombocytopenia / Essential thrombocytosis"
-    },
-    {
-     "letter": "C",
-     "text": "Normal thrombocytes / Physiological thrombocytosis"
-    },
-    {
-     "letter": "D",
-     "text": "Reactive thrombocytosis (Thrombocytosis)"
-    }
-   ],
-   "answer": "Reactive thrombocytosis (Thrombocytosis)",
-   "answer_letter": "D",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "06b",
-   "topic_n": 1,
-   "question": "The expected thrombocytes response: III. Identify the True (A) or False (B) sentences",
-   "options": [
-    {
-     "letter": "A",
-     "text": "Thrombasthenia"
-    },
-    {
-     "letter": "B",
      "text": "Thrombocytopenia"
     },
     {
@@ -4553,7 +4527,7 @@
    ],
    "answer": "Thrombocytosis",
    "answer_letter": "D",
-   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
   {
    "lecture": "06b",
@@ -5582,7 +5556,7 @@
   {
    "lecture": "08",
    "topic_n": 3,
-   "question": "OGTT reveals that glucose fails to return down to baseline values in the expected time II. Case Study (Dog with accident 3 months ago + bloody feces / heme",
+   "question": "OGTT reveals that glucose fails to return down to baseline values in the expected time",
    "options": [
     {
      "letter": "A",
@@ -5603,7 +5577,7 @@
    ],
    "answer": "Glucose intolerance (Decreased glucose tolerance)",
    "answer_letter": "A",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "08",
@@ -7347,6 +7321,10 @@
      "text": "Serum Ferritin"
     },
     {
+     "letter": "C",
+     "text": "TIBC"
+    },
+    {
      "letter": "D",
      "text": "Transferrin"
     }
@@ -7518,23 +7496,23 @@
    "options": [
     {
      "letter": "A",
-     "text": "ABL"
+     "text": "Bleeding diathesis due to accident"
     },
     {
      "letter": "B",
-     "text": "IDA"
+     "text": "Chronic blood loss anemia"
     },
     {
      "letter": "C",
-     "text": "CBL"
+     "text": "IDA"
     },
     {
      "letter": "D",
      "text": "ACD"
     }
    ],
-   "answer": "CBL",
-   "answer_letter": "C",
+   "answer": "Chronic blood loss anemia",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
