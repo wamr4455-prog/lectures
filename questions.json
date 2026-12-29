@@ -1,7 +1,7 @@
 {
  "site": "https://wamr4455-prog.github.io/lectures/",
- "count": 327,
- "answered": 327,
+ "count": 328,
+ "answered": 328,
  "questions": [
   {
    "lecture": "01",
@@ -2717,6 +2717,24 @@
    ],
    "answer": "Erythroid hypercellularity",
    "answer_letter": "B",
+   "source_file": ""
+  },
+  {
+   "lecture": "03",
+   "topic_n": null,
+   "question": "Indirect antiglobulin test used to detect IgG on RBCs of foals suffering from IMHA.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "False"
+    },
+    {
+     "letter": "B",
+     "text": "True"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "A",
    "source_file": ""
   },
   {
