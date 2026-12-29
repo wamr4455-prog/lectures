@@ -1,0 +1,6614 @@
+{
+ "site": "https://wamr4455-prog.github.io/lectures/",
+ "count": 320,
+ "answered": 312,
+ "questions": [
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "The following observations are helpful in documenting intravascular hemolysis",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Prerenal azotemia"
+    },
+    {
+     "letter": "B",
+     "text": "Decreased serum haptoglobin concentration"
+    },
+    {
+     "letter": "C",
+     "text": "Hemosiderinuria"
+    },
+    {
+     "letter": "D",
+     "text": "Increased serum hemopexin concentration"
+    }
+   ],
+   "answer": "Increased serum hemopexin concentration",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "The presence of significant spherocytosis with negative Coombs' test may indicate:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Autoimmune hemolytic anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hereditary spherocytosis"
+    },
+    {
+     "letter": "C",
+     "text": "PK deficiency-induced spherocytosis"
+    },
+    {
+     "letter": "D",
+     "text": "G6PD deficiency-induced spherocytosis"
+    }
+   ],
+   "answer": "Hereditary spherocytosis",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": null,
+   "question": "The following are true about ALP EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "It has lower sensitivity than GGT for cholestasis in large animals."
+    },
+    {
+     "letter": "B",
+     "text": "It is considered a sensitive indicator of cholestasis in young animals and dog."
+    },
+    {
+     "letter": "C",
+     "text": "It will increase in renal disease."
+    },
+    {
+     "letter": "D",
+     "text": "It is more sensitive indicator for cholestasis in cat than dog."
+    }
+   ],
+   "answer": "It is considered a sensitive indicator of cholestasis in young animals and dog.",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "The following are conditions implying unfavorable Prognosis EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Eosinopenia over a long period of time"
+    },
+    {
+     "letter": "B",
+     "text": "Neutrophilia with regenerative left shift"
+    },
+    {
+     "letter": "C",
+     "text": "Extreme leukocytosis without left shift"
+    },
+    {
+     "letter": "D",
+     "text": "Neutropenia without left shift"
+    }
+   ],
+   "answer": "Neutrophilia with regenerative left shift",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 1,
+   "question": "Which one of these statements is TRUE about sickle cell anemia:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The fundamental abnormality in sickle anemia is impaired production of beta globin chains."
+    },
+    {
+     "letter": "B",
+     "text": "The RBCs change shape upon oxygenation because of polymerization of sickle Hb."
+    },
+    {
+     "letter": "C",
+     "text": "Shearing of RBCs by fibrin strands giving the characteristic banana shape."
+    },
+    {
+     "letter": "D",
+     "text": "The RBCs change shape upon deoxygenation because of polymerization of sickle Hb."
+    }
+   ],
+   "answer": "The RBCs change shape upon deoxygenation because of polymerization of sickle Hb.",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "An anorectic cow with severe renal disease will have:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Elevated BUN with increased creatinine"
+    },
+    {
+     "letter": "B",
+     "text": "Normal BUN with normal creatinine"
+    },
+    {
+     "letter": "C",
+     "text": "Normal BUN and increased creatinine"
+    },
+    {
+     "letter": "D",
+     "text": "Elevated BUN with normal creatinine"
+    }
+   ],
+   "answer": "Normal BUN and increased creatinine",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 10,
+   "question": "Overwhelming tissue neutropenia is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Transient neutropenia followed by neutrophilia"
+    },
+    {
+     "letter": "B",
+     "text": "Neutropenia due to Aplastic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Neutropenia due to leukemia"
+    },
+    {
+     "letter": "D",
+     "text": "Immune-mediated neutropenia"
+    }
+   ],
+   "answer": "Transient neutropenia followed by neutrophilia",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 9,
+   "question": "Hypoglycemia is not present in the following condition:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Insulinoma"
+    },
+    {
+     "letter": "B",
+     "text": "Hyperglucagonemia (Hyperglycemia | se» wat! D 5 B 44 sal) D. Cushing's disease"
+    },
+    {
+     "letter": "C",
+     "text": "Polycythemia Vera"
+    }
+   ],
+   "answer": "Hyperglucagonemia (Hyperglycemia | se» wat! D 5 B 44 sal) D. Cushing's disease",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 7,
+   "question": "Which of the following conditions is considered primary polycythemia?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Erythrocytosis with leukocytosis, with low EPO and high PaO>."
+    },
+    {
+     "letter": "B",
+     "text": "Erythrocytosis with leukocytosis with low EPO and normal PaQ>."
+    },
+    {
+     "letter": "C",
+     "text": "Erythrocytosis with leukocytosis, with normal EPO and high PaOp."
+    },
+    {
+     "letter": "D",
+     "text": "Erythrocytosis with leukocytosis, with high EPO and high PaO>."
+    }
+   ],
+   "answer": "Erythrocytosis with leukocytosis with low EPO and normal PaQ>.",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 11,
+   "question": "Unconjugated hyperbilirubinemia in non anorectic horse with C-BILI is < 25% is seen",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hemolytic hyperbilirubinemia."
+    },
+    {
+     "letter": "B",
+     "text": "Hepatic hyperbilirubinemia."
+    },
+    {
+     "letter": "C",
+     "text": "Fasting hyperbilirubinemia"
+    },
+    {
+     "letter": "D",
+     "text": "Cholestatic hyperbilirubinemia."
+    }
+   ],
+   "answer": "Hemolytic hyperbilirubinemia.",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 10,
+   "question": "Subleukemic leukemia is characterized by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Slightly increased TLC & normal DLC"
+    },
+    {
+     "letter": "B",
+     "text": "Normal TLC & decreased DLC"
+    },
+    {
+     "letter": "C",
+     "text": "Increased TLC & increased DLC"
+    },
+    {
+     "letter": "D",
+     "text": "Normal TLC & normal DLC"
+    }
+   ],
+   "answer": "Normal TLC & decreased DLC",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "The following is correct about acute renal failure in horse EXCEPT?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hyperkalemia is a serious common problem."
+    },
+    {
+     "letter": "B",
+     "text": "The typical biochemistry is raised urea and creatinine, hypercalcemia, and"
+    },
+    {
+     "letter": "C",
+     "text": "Most animals have Oliguria with decreased urine specific gravity."
+    },
+    {
+     "letter": "D",
+     "text": "Most animals have decreased urine sodium and chloride levels."
+    }
+   ],
+   "answer": "Most animals have decreased urine sodium and chloride levels.",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "An animal with a massive hemorrhage will have:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hypoproteinemia with low A:G ratio"
+    },
+    {
+     "letter": "B",
+     "text": "Hypoproteinemia with normal A:G ratio"
+    },
+    {
+     "letter": "C",
+     "text": "Hyperproteinemia with low A:G ratio"
+    },
+    {
+     "letter": "D",
+     "text": "Hypoproteinemia with high A:G ratio"
+    }
+   ],
+   "answer": "Hypoproteinemia with normal A:G ratio",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "In conditions associated with increased need for iron:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "TIBC is increased, but it is saturated"
+    },
+    {
+     "letter": "B",
+     "text": "TIBC is increased, saturation is unchanged"
+    },
+    {
+     "letter": "C",
+     "text": "TIBC is increased, but saturation is low"
+    },
+    {
+     "letter": "D",
+     "text": "TIBC is low and it is unsaturated"
+    }
+   ],
+   "answer": "TIBC is increased, but saturation is low",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 8,
+   "question": "Conjugated hyperbilirubinemia with absence of urine Urobilinogen is indicating:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hemolytic anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hepatic hyperbilirubinemia"
+    },
+    {
+     "letter": "C",
+     "text": "Cholestasis"
+    },
+    {
+     "letter": "D",
+     "text": "bandc"
+    }
+   ],
+   "answer": "Cholestasis",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "The following are true about Type 2 D.M EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "It is the most common type of DM in cat."
+    },
+    {
+     "letter": "B",
+     "text": "It is characterized by hyperglycemia and hyperinsulinism."
+    },
+    {
+     "letter": "C",
+     "text": "Hyperglycemia is the common finding accompanied by hypoinsulinism."
+    },
+    {
+     "letter": "D",
+     "text": "This form is not usually seen in young."
+    }
+   ],
+   "answer": "Hyperglycemia is the common finding accompanied by hypoinsulinism.",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "06b",
+   "topic_n": 2,
+   "question": "Thrombocytopenia can be seen in the following EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Aplastic anemia"
+    },
+    {
+     "letter": "B",
+     "text": "lron deficiency anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Leukemia"
+    },
+    {
+     "letter": "D",
+     "text": "Hypothermia"
+    }
+   ],
+   "answer": "lron deficiency anemia",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Which one of these statements is TRUE about polychromasia?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "They are RBCs appear denser than normal as visualized by Wright stain."
+    },
+    {
+     "letter": "B",
+     "text": "They are reticulocytes visualized by new methylene blue stain."
+    },
+    {
+     "letter": "C",
+     "text": "They are spherocytes as visualized by Wright stain."
+    },
+    {
+     "letter": "D",
+     "text": "They are reticulocytes as visualized by Wright stain."
+    }
+   ],
+   "answer": "They are reticulocytes as visualized by Wright stain.",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 5,
+   "question": "The following induces hypercalcemia via increased bone resorption EXCEPT? IV. Analyze the following case (20 marks) 9 year-old female beagle dog presented to clinic with lethargy, and pale mucous membranes. The owner reported that his dog had episodes of weakness and occult blood in feces over the past 2 months. The erythrogram revealed PCV 25% (37-55), Hb 8.8 g/dl (12-17), RBC count 3.25 x 10%/ul (5.5—8), reticulocytes 500/ul (O-60,000), total protein 5.2 g/dl (6-8). a) Calculate the red cell indices and identify the morphologic classification of this anemia if you know that the reference ranges for MCV is (82-90 fl) and MCHC is ¢ MCH = (Hb x 10) / RBC = (8.8 x 10) / 3.25 = 27.08 pg ¢ Morphologic Classification: Microcytic hypochromic anemia b) Interpret the hematological findings in accordance of the history and find the © Low/normal reticulocyte count (500/ul) indicates non-regenerative anemia. © Decreased total protein (5.2 g/dl) indicates hypoproteinemia (consistent with external blood ¢« Expected Disorder: Chronic Blood Loss Anemia (secondary to chronic GI bleeding evidenced by occult blood in feces over 2 months) that has progressed to Iron Deficiency Anemia (IDA) c) Mention the expected biochemical findings that can provide a confirmation? ¢ Decreased serum iron concentration. ¢ Decreased serum ferritin. ¢ Increased Total lron-Binding Capacity (TIBC). ¢« Decreased transferrin saturation (%). ¢ Increased soluble transferrin receptor (STfR) and free erythrocyte protoporphyrin.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Blastomycosis"
+    },
+    {
+     "letter": "B",
+     "text": "Lymphoma"
+    },
+    {
+     "letter": "C",
+     "text": "Leukemia"
+    },
+    {
+     "letter": "D",
+     "text": "Hyperparathyroidism"
+    }
+   ],
+   "answer": "Blastomycosis",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Serum biochemical profile in anorectic cattle with acute nephritis is characterized by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Normal creatinine and elevated BUN"
+    },
+    {
+     "letter": "B",
+     "text": "Elevated creatinine and normal BUN"
+    },
+    {
+     "letter": "C",
+     "text": "Elevated creatinine and elevated BUN"
+    },
+    {
+     "letter": "D",
+     "text": "Normal creatinine and normal BUN"
+    }
+   ],
+   "answer": "Elevated creatinine and normal BUN",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": null,
+   "question": "Azotemic dog due to glomerulonephritis characterized by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "BUN/SCr > 20:1"
+    },
+    {
+     "letter": "B",
+     "text": "BUN/SCr > 10:1"
+    },
+    {
+     "letter": "C",
+     "text": "BUN/SCr < 20:1"
+    },
+    {
+     "letter": "D",
+     "text": "BUN/SCr < 10:1"
+    }
+   ],
+   "answer": "BUN/SCr < 10:1",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 1,
+   "question": "Peripheral blood smear declared presence of Metamyelocyte could indicate:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Extreme LS"
+    },
+    {
+     "letter": "B",
+     "text": "Moderate LS"
+    },
+    {
+     "letter": "C",
+     "text": "Marked LS"
+    },
+    {
+     "letter": "D",
+     "text": "Slight LS"
+    }
+   ],
+   "answer": "Moderate LS",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 4,
+   "question": "Bone marrow M/E ratio in horse with ABL anemia is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Reduced"
+    },
+    {
+     "letter": "B",
+     "text": "Increased"
+    },
+    {
+     "letter": "C",
+     "text": "Not significant"
+    },
+    {
+     "letter": "D",
+     "text": "Not changed"
+    }
+   ],
+   "answer": "Reduced",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 4,
+   "question": "Measuring of the following factors can be useful in diagnosis of Vitamin-K deficiency:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Factors Il, VIII, IX, X"
+    },
+    {
+     "letter": "B",
+     "text": "Factors Il, VII, X, Xl"
+    },
+    {
+     "letter": "C",
+     "text": "Factors Il, Vil, IX, X"
+    },
+    {
+     "letter": "D",
+     "text": "Factors Il, Vil, X, XII"
+    }
+   ],
+   "answer": "Factors Il, Vil, IX, X",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 2,
+   "question": "On blood film the following cells are commonly seen in Myelophthisic anemia:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Stomatocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Acanthocytes"
+    },
+    {
+     "letter": "C",
+     "text": "Elliptocytes"
+    },
+    {
+     "letter": "D",
+     "text": "Dacrocytes"
+    }
+   ],
+   "answer": "Dacrocytes",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "All the followings are absent in Leukomoid reaction except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Absence of alkaline phosphatase activity"
+    },
+    {
+     "letter": "B",
+     "text": "Absence of absolute basophilia"
+    },
+    {
+     "letter": "C",
+     "text": "Absence of toxic neutrophil"
+    },
+    {
+     "letter": "D",
+     "text": "Absence of toxic neutrophil"
+    }
+   ],
+   "answer": "Absence of absolute basophilia",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 5,
+   "question": "CBC of cats with acute pneumonia may show:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Neutrophilia without left shift"
+    },
+    {
+     "letter": "B",
+     "text": "Neutrophilia with left shift"
+    },
+    {
+     "letter": "C",
+     "text": "Lymphocytosis and increased ESR"
+    },
+    {
+     "letter": "D",
+     "text": "Neutrophilia with right shift"
+    }
+   ],
+   "answer": "Neutrophilia with left shift",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 5,
+   "question": "Detection of bilirubin and urobilinogen in urine may be indicative of:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Excessive hemolysis"
+    },
+    {
+     "letter": "B",
+     "text": "Acute hepatitis"
+    },
+    {
+     "letter": "C",
+     "text": "Cholestasis"
+    },
+    {
+     "letter": "D",
+     "text": "Glomerulonephritis"
+    }
+   ],
+   "answer": "Acute hepatitis",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 1,
+   "question": "The most reliable synthetic parameter to assess acute hepatitis:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Albumin"
+    },
+    {
+     "letter": "B",
+     "text": "Clotting factors"
+    },
+    {
+     "letter": "C",
+     "text": "Bilirubin"
+    },
+    {
+     "letter": "D",
+     "text": "Gamma globulins"
+    }
+   ],
+   "answer": "Clotting factors",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "In dog with chronic diarrhea, renal absorption of urea may be up to:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "25%"
+    },
+    {
+     "letter": "B",
+     "text": "40%"
+    },
+    {
+     "letter": "C",
+     "text": "70%"
+    },
+    {
+     "letter": "D",
+     "text": "100%"
+    }
+   ],
+   "answer": "70%",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Anemia that developed in cows poisoned with copper:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hemolytic anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hemorrhagic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Aplastic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "IDA"
+    }
+   ],
+   "answer": "Hemolytic anemia",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": null,
+   "question": "Normochromasia without pancytopenia is hematological finding characteristic for",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Acute blood loss anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Megaloblastic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Aplastic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "Myelophthisic anemia"
+    }
+   ],
+   "answer": "Acute blood loss anemia",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Four fold abnormal increase in Amylase activity may be reported in:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Gastrointestinal diseases"
+    },
+    {
+     "letter": "B",
+     "text": "CRF"
+    },
+    {
+     "letter": "C",
+     "text": "Acute pancreatitis"
+    },
+    {
+     "letter": "D",
+     "text": "Pancreatic insufficiency"
+    }
+   ],
+   "answer": "Acute pancreatitis",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "11",
+   "topic_n": null,
+   "question": "When AIGR > 30 this indicates:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Glucose intolerance"
+    },
+    {
+     "letter": "B",
+     "text": "Insulinoma"
+    },
+    {
+     "letter": "C",
+     "text": "Normal"
+    },
+    {
+     "letter": "D",
+     "text": "DM"
+    }
+   ],
+   "answer": "Insulinoma",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Lymphocytopenia could be seen in dog suffers from the following EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Chylothorax"
+    },
+    {
+     "letter": "B",
+     "text": "Cushing's disease"
+    },
+    {
+     "letter": "C",
+     "text": "Chronic hepatitis"
+    },
+    {
+     "letter": "D",
+     "text": "Bone fracture"
+    }
+   ],
+   "answer": "Chronic hepatitis",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 22,
+   "question": "Heinz body anemia occurs in cats have:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "G6PD deficiency"
+    },
+    {
+     "letter": "B",
+     "text": "PFK deficiency"
+    },
+    {
+     "letter": "C",
+     "text": "Hexokinase deficiency"
+    },
+    {
+     "letter": "D",
+     "text": "PK deficiency"
+    }
+   ],
+   "answer": "G6PD deficiency",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 1,
+   "question": "This anemia is characterized by presence of abnormal structure of Hb:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Thalassemia"
+    },
+    {
+     "letter": "B",
+     "text": "Sickle cell anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Heinz body hemolytic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "IDA"
+    }
+   ],
+   "answer": "Sickle cell anemia",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 6,
+   "question": "Hypoglycemia and hyperlipemia could be seen in dog affected with:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pancreatic beta cell tumor"
+    },
+    {
+     "letter": "B",
+     "text": "Acute pancreatitis"
+    },
+    {
+     "letter": "D",
+     "text": "Hypothyroidism"
+    }
+   ],
+   "answer": "Hypothyroidism",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "The most specific liver enzyme in dogs:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "ALT"
+    },
+    {
+     "letter": "B",
+     "text": "AST"
+    },
+    {
+     "letter": "D",
+     "text": "GGT"
+    }
+   ],
+   "answer": "ALT",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 11,
+   "question": "The most specific parameter for evaluating intrahepatic cholestasis in cattle:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Conjugated bilirubin"
+    },
+    {
+     "letter": "B",
+     "text": "Unconjugated bilirubin"
+    },
+    {
+     "letter": "D",
+     "text": "GGT"
+    }
+   ],
+   "answer": "GGT",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "Cats commonly affected with DM type 2 may associated with following except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hyperglycemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hyponatremia"
+    },
+    {
+     "letter": "C",
+     "text": "Conjugated hyperbilirubinemia"
+    },
+    {
+     "letter": "D",
+     "text": "Hyperkalemia"
+    }
+   ],
+   "answer": "Conjugated hyperbilirubinemia",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 4,
+   "question": "The most reliable enzyme used for evaluating necrotic pancreatitis in dog is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Amylase"
+    },
+    {
+     "letter": "B",
+     "text": "Lipase"
+    },
+    {
+     "letter": "D",
+     "text": "Insulinase"
+    }
+   ],
+   "answer": "Lipase",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "The most specific enzyme for evaluating myocardial infarction in horse is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "CK3"
+    },
+    {
+     "letter": "B",
+     "text": "GOT"
+    },
+    {
+     "letter": "D",
+     "text": "CK2"
+    }
+   ],
+   "answer": "CK2",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Giant hypersegmented neutrophils could be seen in the following disorder:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Late stage of chronic diseases"
+    },
+    {
+     "letter": "B",
+     "text": "Addison disease"
+    },
+    {
+     "letter": "C",
+     "text": "Cushing's disease"
+    },
+    {
+     "letter": "D",
+     "text": "Pernicious anemia"
+    }
+   ],
+   "answer": "Pernicious anemia",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": null,
+   "topic_n": null,
+   "question": "IDA in dog characterized by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "TIBC is high, but unsaturated"
+    },
+    {
+     "letter": "B",
+     "text": "TIBC is low but unsaturated"
+    },
+    {
+     "letter": "C",
+     "text": "TIBC is high and saturated"
+    },
+    {
+     "letter": "D",
+     "text": "TIBC is low and saturated"
+    }
+   ],
+   "answer": "TIBC is high, but unsaturated",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "One of the following is NOT true in horse has IMHA:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Spherocytosis and reticulocytosis are considered hallmark."
+    },
+    {
+     "letter": "B",
+     "text": "Coomb's test gives positive."
+    },
+    {
+     "letter": "C",
+     "text": "It is associated with hemoglobinuria and bilirubinuria."
+    },
+    {
+     "letter": "D",
+     "text": "Neutrophilic leukocytosis with lymphocytosis."
+    }
+   ],
+   "answer": "Spherocytosis and reticulocytosis are considered hallmark.",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 7,
+   "question": "Leukocyte morphological abnormality occurs due to aggregation of remnants of rough",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dohle bodies"
+    },
+    {
+     "letter": "B",
+     "text": "Cytoplasmic vacuolization"
+    },
+    {
+     "letter": "C",
+     "text": "Diffuse basophilia"
+    },
+    {
+     "letter": "D",
+     "text": "Toxic granulation"
+    }
+   ],
+   "answer": "Dohle bodies",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": null,
+   "question": "BUN could be reduced in the following disorders except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Liver disease"
+    },
+    {
+     "letter": "B",
+     "text": "Urinary bladder rupture"
+    },
+    {
+     "letter": "C",
+     "text": "Hyperadrenocorticism"
+    },
+    {
+     "letter": "D",
+     "text": "Absence of urea cycle enzyme"
+    }
+   ],
+   "answer": "Urinary bladder rupture",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 3,
+   "question": "The mechanisms of stress neutrophilia include the following except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Cells move from marginal pool to circulating pool."
+    },
+    {
+     "letter": "B",
+     "text": "Cells don't move from circulating pool to tissue."
+    },
+    {
+     "letter": "C",
+     "text": "Cells are released from storage pool to circulating pool."
+    },
+    {
+     "letter": "D",
+     "text": "Cells are released from post-mitotic pool to circulating pool."
+    }
+   ],
+   "answer": "Cells are released from post-mitotic pool to circulating pool.",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 3,
+   "question": "OGTT reveals that glucose fails to return down to baseline values in the expected time",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Decreased glucose tolerance"
+    },
+    {
+     "letter": "B",
+     "text": "Hyperinsulinism"
+    },
+    {
+     "letter": "C",
+     "text": "Addison disease"
+    },
+    {
+     "letter": "D",
+     "text": "Increased glucose tolerance"
+    }
+   ],
+   "answer": "Decreased glucose tolerance",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 10,
+   "question": "The first increase of ALP activity due to administration of cortisol attributed to",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Bone isoenzymes"
+    },
+    {
+     "letter": "B",
+     "text": "Hepatic isoenzymes"
+    },
+    {
+     "letter": "C",
+     "text": "Steroidal isoenzymes"
+    },
+    {
+     "letter": "D",
+     "text": "Intestinal-Renal isoenzymes"
+    }
+   ],
+   "answer": "Hepatic isoenzymes",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "All the followings are not true about Ceruloplasmin except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Conversion of iron from ferric to ferrous form to be carried by transferrin."
+    },
+    {
+     "letter": "B",
+     "text": "Conversion of iron from ferric to ferrous form to be carried by ferroportin."
+    },
+    {
+     "letter": "C",
+     "text": "Conversion of iron from ferrous to ferric form to be carried by transferrin."
+    },
+    {
+     "letter": "D",
+     "text": "Conversion of iron from ferrous to ferric form to be carried by ferroportin."
+    }
+   ],
+   "answer": "Conversion of iron from ferrous to ferric form to be carried by transferrin.",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 6,
+   "question": "Dog with increased C-peptide and Hyperglycemia may be affected with:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hyperinsulinism"
+    },
+    {
+     "letter": "B",
+     "text": "Acute pancreatitis"
+    },
+    {
+     "letter": "C",
+     "text": "DM-|"
+    },
+    {
+     "letter": "D",
+     "text": "DM-II"
+    }
+   ],
+   "answer": "DM-II",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 7,
+   "question": "Which of the following conditions is considered spurious polycythemia?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Increased PCV, increased TRBCs mass, Normal protein, High EPO."
+    },
+    {
+     "letter": "B",
+     "text": "Increased Hct, Normal TRBCs mass, Normal protein, Normal EPO."
+    },
+    {
+     "letter": "C",
+     "text": "Increased RBCs, Normal TRBCs mass, Increased protein, Normal EPO."
+    },
+    {
+     "letter": "D",
+     "text": "Increased Hb, Increased TRBCs mass, Increased protein, High EPO."
+    }
+   ],
+   "answer": "Increased RBCs, Normal TRBCs mass, Increased protein, Normal EPO.",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "11",
+   "topic_n": null,
+   "question": "Which one of the following sentences is incorrect about HbA1C?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "It measures the percentage of blood sugar attached to hemoglobin."
+    },
+    {
+     "letter": "B",
+     "text": "It detects the average levels of blood glucose over the past 3 months."
+    },
+    {
+     "letter": "C",
+     "text": "It is measured without fasting."
+    },
+    {
+     "letter": "D",
+     "text": "Its level in prediabetic is above 6%."
+    }
+   ],
+   "answer": "Its level in prediabetic is above 6%.",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "An azotemic patient is not always renal failure but a renal failure patient is always",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The sentence is not correct."
+    },
+    {
+     "letter": "B",
+     "text": "The sentence is correct."
+    },
+    {
+     "letter": "C",
+     "text": "The sentence is correct only for BUN."
+    },
+    {
+     "letter": "D",
+     "text": "The sentence is correct only for creatinine."
+    }
+   ],
+   "answer": "The sentence is correct.",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 6,
+   "question": "Dog inherited with Chediak Higashi syndrome may be susceptible to:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Recurrent infections"
+    },
+    {
+     "letter": "B",
+     "text": "Bleeding"
+    },
+    {
+     "letter": "C",
+     "text": "Thrombocytopenia"
+    },
+    {
+     "letter": "D",
+     "text": "A&B"
+    }
+   ],
+   "answer": "A&B",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 2,
+   "question": "The values of Hct, Hb and RBCs can indicate:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Polycythemia"
+    },
+    {
+     "letter": "C",
+     "text": "Normal"
+    },
+    {
+     "letter": "D",
+     "text": "Insignificance"
+    }
+   ],
+   "answer": "Anemia",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Calculate the value of MCV (fl):",
+   "options": [
+    {
+     "letter": "A",
+     "text": "70.43"
+    },
+    {
+     "letter": "B",
+     "text": "71.00"
+    },
+    {
+     "letter": "C",
+     "text": "71.43"
+    },
+    {
+     "letter": "D",
+     "text": "71.34"
+    }
+   ],
+   "answer": "71.43",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Calculate the value of MCH (pg):",
+   "options": [
+    {
+     "letter": "A",
+     "text": "22.03"
+    },
+    {
+     "letter": "B",
+     "text": "22.30"
+    },
+    {
+     "letter": "C",
+     "text": "22.26"
+    },
+    {
+     "letter": "D",
+     "text": "22.62"
+    }
+   ],
+   "answer": "22.62",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 9,
+   "question": "Calculate the value of MCHC (%):",
+   "options": [
+    {
+     "letter": "A",
+     "text": "33.30"
+    },
+    {
+     "letter": "B",
+     "text": "30.67 (%31.67 les Gaal cil!)"
+    },
+    {
+     "letter": "C",
+     "text": "33.33"
+    },
+    {
+     "letter": "D",
+     "text": "30.00"
+    }
+   ],
+   "answer": "30.67 (%31.67 les Gaal cil!)",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 2,
+   "question": "What is the morphological classification of the detected disorder?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Macrocytic hypochromic"
+    },
+    {
+     "letter": "B",
+     "text": "Macrocytic normochromic"
+    },
+    {
+     "letter": "C",
+     "text": "Microcytic hypochromic"
+    },
+    {
+     "letter": "D",
+     "text": "Normocytic normochromic"
+    }
+   ],
+   "answer": "Microcytic hypochromic",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": null,
+   "topic_n": null,
+   "question": "What is the suspected case of the dog?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "ABL"
+    },
+    {
+     "letter": "B",
+     "text": "IDA"
+    },
+    {
+     "letter": "C",
+     "text": "CBL"
+    },
+    {
+     "letter": "D",
+     "text": "ACD"
+    }
+   ],
+   "answer": "CBL",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "06b",
+   "topic_n": 8,
+   "question": "What is the type of platelet response?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Thrombasthenia"
+    },
+    {
+     "letter": "B",
+     "text": "Physiological thrombocytosis"
+    },
+    {
+     "letter": "C",
+     "text": "Essential thrombocytosis"
+    },
+    {
+     "letter": "D",
+     "text": "Reactive thrombocytosis"
+    }
+   ],
+   "answer": "Reactive thrombocytosis",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": null,
+   "topic_n": null,
+   "question": "The RDW might be:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Decreased"
+    },
+    {
+     "letter": "B",
+     "text": "Increased"
+    },
+    {
+     "letter": "C",
+     "text": "Normal"
+    },
+    {
+     "letter": "D",
+     "text": "Insignificant"
+    }
+   ],
+   "answer": "Increased",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 2,
+   "question": "This disorder could be associated with the following cells on blood film:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Stomatocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Spherocytes"
+    },
+    {
+     "letter": "C",
+     "text": "Acanthocytes"
+    },
+    {
+     "letter": "D",
+     "text": "Target cells"
+    }
+   ],
+   "answer": "Target cells",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "The most significant parameter to confirm this disorder is: III. Identify the True (T) or False (F) sentences",
+   "options": [
+    {
+     "letter": "A",
+     "text": "TIBC"
+    },
+    {
+     "letter": "B",
+     "text": "Homocysteine"
+    },
+    {
+     "letter": "C",
+     "text": "DAT"
+    },
+    {
+     "letter": "D",
+     "text": "Ferritin"
+    }
+   ],
+   "answer": "Ferritin",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 12,
+   "question": "Some animals like cats their RBCs lack central pallor. — True (T)",
+   "options": [],
+   "answer": "1. Some animals like cats their RBCs lack central pallor. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 22,
+   "question": "Pyridoxine deficiency is associated with low MCV and low ALT activity. — True (T)",
+   "options": [],
+   "answer": "2. Pyridoxine deficiency is associated with low MCV and low ALT activity. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 20,
+   "question": "Serum haptoglobin and hemopexin concentrations are reduced in extravascular hemolysis.",
+   "options": [],
+   "answer": "— False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 8,
+   "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species except",
+   "options": [],
+   "answer": "cattle. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 3,
+   "question": "Myelodysplastic syndrome in dogs could be associated with hypersegmented neutrophils.",
+   "options": [],
+   "answer": "— False (F) 6. Poikilocytosis can be seen as a normal feature in the blood of sheep. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 16,
+   "question": "Poikilocytosis can be seen as a normal feature in the blood of sheep. —",
+   "options": [],
+   "answer": null,
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "Creatinine is more specific than BUN to reflect changes in GFR. — ‘True (T)",
+   "options": [],
+   "answer": "7. Creatinine is more specific than BUN to reflect changes in GFR. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 9,
+   "question": "Stool stercobilinogen is an accurate measure to differentiate hepatic jaundice from post hepatic jaundice. — False (F)",
+   "options": [],
+   "answer": "hepatic jaundice. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 8,
+   "question": "Bilirubinuria occasionally occur in cattle without hyperbilirubinemia. — True (T)",
+   "options": [],
+   "answer": "9. Bilirubinuria occasionally occur in cattle without hyperbilirubinemia. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 9,
+   "question": "Right shift does not occur in the late phase of infection. — False (F)",
+   "options": [],
+   "answer": "10. Right shift does not occur in the late phase of infection. — False (F) 11. The ALT enzyme is usually increased in IMHA. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "The ALT enzyme is usually increased in IMHA. —",
+   "options": [],
+   "answer": null,
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Dog with chronic muscle disease may be associated with normal CK and elevated GOT. —",
+   "options": [],
+   "answer": "True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 9,
+   "question": "Release of segmented cells from bone marrow is orderly and age related. — True (T)",
+   "options": [],
+   "answer": "13. Release of segmented cells from bone marrow is orderly and age related. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 8,
+   "question": "RDW increased in early IDA due to presence of reticulocytes. — False (F)",
+   "options": [],
+   "answer": "14. RDW increased in early IDA due to presence of reticulocytes. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "Hemosiderin is a stable form of iron store that only found in tissues. — True (T)",
+   "options": [],
+   "answer": "15. Hemosiderin is a stable form of iron store that only found in tissues. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 21,
+   "question": "The reason for appearing basophilic stippling in RBCs is the significant reduction of P5P.",
+   "options": [],
+   "answer": "— False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "The cause of spherocytosis can be detected by performing IAT. — False (F)",
+   "options": [],
+   "answer": "17. The cause of spherocytosis can be detected by performing IAT. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Acute renal failure associated with increase of amylase and lipase but not affect TLI. —",
+   "options": [],
+   "answer": "False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 3,
+   "question": "Cat tends to have more pronounced shift leukocytosis than other animals. — True (T)",
+   "options": [],
+   "answer": "19. Cat tends to have more pronounced shift leukocytosis than other animals. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Elevated LDH can be used as a biochemical evidence of RBC turnover. — True (T)",
+   "options": [],
+   "answer": "20. Elevated LDH can be used as a biochemical evidence of RBC turnover. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 6,
+   "question": "Pseudopelger-Huet anomaly is inherited disorder characterized by hyposegmentation of",
+   "options": [],
+   "answer": "neutrophil. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Hemolysis inhibits the activity of amylase enzyme. — False (F)",
+   "options": [],
+   "answer": "22. Hemolysis inhibits the activity of amylase enzyme. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 5,
+   "question": "Toxic neutrophil and left shift are considered hall marks of acute inflammation. — ‘True",
+   "options": [],
+   "answer": "23. Toxic neutrophil and left shift are considered hall marks of acute inflammation. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 8,
+   "question": "Glucagon is secreted from alpha cells of islets of Langerhans in response to hyperglycemia. — False (F)",
+   "options": [],
+   "answer": "hyperglycemia. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Nephrosis may results in a rapid increase in serum GGT activity. — False (F)_",
+   "options": [],
+   "answer": "25. Nephrosis may results in a rapid increase in serum GGT activity. — False (F) 26. 2, 3 Diphosphoglycerate normally increased in animals live at high altitude. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "2, 3 Diphosphoglycerate normally increased in animals live at high altitude. —",
+   "options": [],
+   "answer": null,
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 10,
+   "question": "EPO deficiency can lead to decreased MCHC. — False (F)",
+   "options": [],
+   "answer": "27. EPO deficiency can lead to decreased MCHC. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "Detect which of the following cells could be seen in iron deficiency anemia:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Acanthocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Stomatocytes"
+    },
+    {
+     "letter": "C",
+     "text": "Target cells"
+    },
+    {
+     "letter": "D",
+     "text": "Echinocytes"
+    }
+   ],
+   "answer": "Target cells",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 2,
+   "question": "Which of the following is True about chronic blood loss anemia?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "It is characterized by significant hypoproteinemia and reticulocytosis"
+    },
+    {
+     "letter": "B",
+     "text": "It is more regenerative than hemolytic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "It is characterized by high TIBC"
+    },
+    {
+     "letter": "D",
+     "text": "It is characterized by high serum iron"
+    }
+   ],
+   "answer": "It is characterized by high TIBC",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 10,
+   "question": "Which of the following is Wrong about Heinz bodies in RBCs:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "They can be demonstrated to be nuclear remnants"
+    },
+    {
+     "letter": "B",
+     "text": "They are common feature in cats"
+    },
+    {
+     "letter": "C",
+     "text": "They occur due to deficiency of G6PD"
+    },
+    {
+     "letter": "D",
+     "text": "They are blue structure protrude from the erythrocytes"
+    }
+   ],
+   "answer": "They can be demonstrated to be nuclear remnants",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 8,
+   "question": "All reticulocytes are considered polychromatic RBCs.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 3,
+   "question": "Hypochromasia is abnormal finding occurs in cattle suffering from aplastic anemia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "False"
+    },
+    {
+     "letter": "B",
+     "text": "True"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Indirect Coombs test used to diagnose Neonatal Isoerythrolysis in affected foals.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 14,
+   "question": "The following metabolic pathway keeping deformability:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Luebering-Rapaport pathway"
+    },
+    {
+     "letter": "B",
+     "text": "Embden-Meyerhof pathway"
+    },
+    {
+     "letter": "C",
+     "text": "Hexose-monophosphate pathway"
+    },
+    {
+     "letter": "D",
+     "text": "Methemoglobin reductase pathway"
+    }
+   ],
+   "answer": "Embden-Meyerhof pathway",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Anemic patients at high altitudes will have low levels of RBCs but higher activity of 2,",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "All the following findings are seen in Megaloblastic anemia Except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Intrinsic factor deficiency usually interrupts vitamin B12 absorption."
+    },
+    {
+     "letter": "B",
+     "text": "It is nonregenerative anemia."
+    },
+    {
+     "letter": "C",
+     "text": "Anisocytosis and megaloblastemia."
+    },
+    {
+     "letter": "D",
+     "text": "The commonest causes are vitamin B12 and folate deficiencies."
+    }
+   ],
+   "answer": "Anisocytosis and megaloblastemia.",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 21,
+   "question": "Basophilic stippling is a common feature in RBCs of cows. Section 2: Clinical Pathology — Lectures 1 & 2",
+   "options": [
+    {
+     "letter": "A",
+     "text": "False"
+    },
+    {
+     "letter": "B",
+     "text": "True"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "The following is true about measurement of serum creatinine:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The test is more specific than BUN with equal sensitivity"
+    },
+    {
+     "letter": "B",
+     "text": "The test is more sensitive than BUN with equal specificity"
+    },
+    {
+     "letter": "C",
+     "text": "The test is more sensitive and less specific than BUN"
+    },
+    {
+     "letter": "D",
+     "text": "The test is more specific but less sensitive than BUN"
+    }
+   ],
+   "answer": "The test is more specific than BUN with equal sensitivity",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "Which of the following best describes the pathophysiology of renal glucosuria?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Increased renal excretion of glucose due to high blood glucose levels"
+    },
+    {
+     "letter": "B",
+     "text": "Reduced glucose reabsorption in the proximal tubules despite normal plasma glucose levels"
+    },
+    {
+     "letter": "C",
+     "text": "Impaired glomerular filtration leading to increased glucose excretion"
+    },
+    {
+     "letter": "D",
+     "text": "Reduced glomerular filtration rate leading to less glucose reabsorption"
+    }
+   ],
+   "answer": "Reduced glucose reabsorption in the proximal tubules despite normal plasma glucose levels",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "Which of the following mechanisms best explains why FENa is < 1% in prerenal",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Tubular necrosis preventing sodium reabsorption"
+    },
+    {
+     "letter": "B",
+     "text": "Decreased glomerular filtration rate with increased sodium reabsorption"
+    },
+    {
+     "letter": "C",
+     "text": "Increased urinary obstruction leading to sodium retention"
+    },
+    {
+     "letter": "D",
+     "text": "Impaired filtration of sodium due to glomerular damage"
+    }
+   ],
+   "answer": "Decreased glomerular filtration rate with increased sodium reabsorption",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 4,
+   "question": "Which of the following conditions is NOT associated with endocrine-induced",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pancreatic carcinoma"
+    },
+    {
+     "letter": "B",
+     "text": "Acromegaly"
+    },
+    {
+     "letter": "C",
+     "text": "Hypothyroidism"
+    },
+    {
+     "letter": "D",
+     "text": "Pheochromocytoma"
+    }
+   ],
+   "answer": "Hypothyroidism",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 6,
+   "question": "The following conditions can result in a combination of hypercholesterolemia and hypertriglyceridemia EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Cholestasis"
+    },
+    {
+     "letter": "B",
+     "text": "Protein-losing nephropathy"
+    },
+    {
+     "letter": "C",
+     "text": "Diabetes mellitus"
+    },
+    {
+     "letter": "D",
+     "text": "Hyperadrenocorticism"
+    }
+   ],
+   "answer": "Cholestasis",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 2,
+   "question": "One of the following is NOT associated with hypercalcemia:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Primary hyperparathyroidism in horse"
+    },
+    {
+     "letter": "B",
+     "text": "Renal disease in dogs"
+    },
+    {
+     "letter": "C",
+     "text": "Hypocalcitonism in cats"
+    },
+    {
+     "letter": "D",
+     "text": "Renal disease in horse"
+    }
+   ],
+   "answer": "Renal disease in dogs",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 3,
+   "question": "Aserum creatinine of 6.0 mg/dl will be matched with the following laboratory",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Ucr/Scr < 35:1"
+    },
+    {
+     "letter": "B",
+     "text": "BUN/Scr > 10:1"
+    },
+    {
+     "letter": "C",
+     "text": "USG of 1.012"
+    },
+    {
+     "letter": "D",
+     "text": "BUN > 100 mg/dl"
+    }
+   ],
+   "answer": "BUN/Scr > 10:1",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 4,
+   "question": "Which of the following is true regarding ACR values in non-azotemic animals?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "ACR > 2 is considered normal in non-azotemic cats"
+    },
+    {
+     "letter": "B",
+     "text": "ACR <2 is acceptable and suggests healthy kidney function"
+    },
+    {
+     "letter": "C",
+     "text": "ACR < 2 indicates possible early kidney damage"
+    },
+    {
+     "letter": "D",
+     "text": "ACR > 2 is diagnostic of liver failure"
+    }
+   ],
+   "answer": "ACR <2 is acceptable and suggests healthy kidney function",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 4,
+   "question": "When serum albumin equals 3.2 g/dl and calcium level is 9.5 mg/dl, the corrected",
+   "options": [
+    {
+     "letter": "A",
+     "text": "10.1 mg/dl"
+    },
+    {
+     "letter": "B",
+     "text": "8.8 mg/dl"
+    },
+    {
+     "letter": "C",
+     "text": "8.2 mg/dl"
+    },
+    {
+     "letter": "D",
+     "text": "11.5 mg/dl"
+    }
+   ],
+   "answer": "10.1 mg/dl",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 2,
+   "question": "Tubular proteinuria is specifically caused by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Increased delivery of protein to renal tubules due to increased GFR"
+    },
+    {
+     "letter": "B",
+     "text": "Damage to the proximal tubules preventing reabsorption of filtered proteins"
+    },
+    {
+     "letter": "C",
+     "text": "Damage to the glomerulus leading to protein leakage"
+    },
+    {
+     "letter": "D",
+     "text": "Overproduction of a1 and B2 microglobulins proteins by renal tubules"
+    }
+   ],
+   "answer": "Damage to the proximal tubules preventing reabsorption of filtered proteins",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 10,
+   "question": "Two conditions in which gluconeogenesis is increased are: Section 3: Clinical Pathology — Lectures 3, 4 & 5",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Glucagonoma and Addison's disease"
+    },
+    {
+     "letter": "B",
+     "text": "Addison's disease and pheochromocytoma"
+    },
+    {
+     "letter": "C",
+     "text": "Liver disease and glucagonoma"
+    },
+    {
+     "letter": "D",
+     "text": "Diabetes mellitus and hyperammonemia in horses"
+    }
+   ],
+   "answer": "Diabetes mellitus and hyperammonemia in horses",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 5,
+   "question": "Fecal urobilinogen is increased in:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Obstruction of the right hepatic duct"
+    },
+    {
+     "letter": "B",
+     "text": "Hemolytic jaundice"
+    },
+    {
+     "letter": "C",
+     "text": "Extrahepatic gall stones"
+    },
+    {
+     "letter": "D",
+     "text": "Obstruction of common bile duct"
+    }
+   ],
+   "answer": "Hemolytic jaundice",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "Which type of the following hemoglobins is used to monitor diabetes over 90 days?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "HbA"
+    },
+    {
+     "letter": "B",
+     "text": "HbA2"
+    },
+    {
+     "letter": "C",
+     "text": "HbAtc"
+    },
+    {
+     "letter": "D",
+     "text": "HbF"
+    }
+   ],
+   "answer": "HbAtc",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 11,
+   "question": "Selective hypoalbuminemia can be seen in the following conditions EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Chronic liver disease"
+    },
+    {
+     "letter": "B",
+     "text": "Peritonitis"
+    },
+    {
+     "letter": "C",
+     "text": "Failure of passive transfer"
+    },
+    {
+     "letter": "D",
+     "text": "Nephrotic syndrome"
+    }
+   ],
+   "answer": "Failure of passive transfer",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 1,
+   "question": "Hepatocellular jaundice as compared to pure obstructive type of jaundice is",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Decreased serum alkaline phosphatase, with normal AST and increased ALT"
+    },
+    {
+     "letter": "B",
+     "text": "Increased serum alkaline phosphatase, with normal AST and ALT"
+    },
+    {
+     "letter": "C",
+     "text": "Decreased serum alkaline phosphatase with increased AST and ALT"
+    },
+    {
+     "letter": "D",
+     "text": "Normal serum alkaline phosphatase with increased AST and ALT"
+    }
+   ],
+   "answer": "Normal serum alkaline phosphatase with increased AST and ALT",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": null,
+   "question": "Levels of serum TLI below 20 mg/dl are typically seen in:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Renal disease"
+    },
+    {
+     "letter": "B",
+     "text": "Acute pancreatitis"
+    },
+    {
+     "letter": "C",
+     "text": "Advanced chronic pancreatitis"
+    },
+    {
+     "letter": "D",
+     "text": "Cholestasis"
+    }
+   ],
+   "answer": "Advanced chronic pancreatitis",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 5,
+   "question": "The ability of the liver to remove bilirubin from the blood suggests a normal:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Detoxification function"
+    },
+    {
+     "letter": "B",
+     "text": "Synthetic function"
+    },
+    {
+     "letter": "C",
+     "text": "Excretory function"
+    },
+    {
+     "letter": "D",
+     "text": "Metabolic function"
+    }
+   ],
+   "answer": "Excretory function",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "11",
+   "topic_n": null,
+   "question": "AIGR > 30 indicates:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pancreatic insufficiency"
+    },
+    {
+     "letter": "B",
+     "text": "Glucose intolerance"
+    },
+    {
+     "letter": "C",
+     "text": "Hepatic insufficiency"
+    },
+    {
+     "letter": "D",
+     "text": "Increased glucose tolerance"
+    }
+   ],
+   "answer": "Increased glucose tolerance",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 9,
+   "question": "Peripheral insulin resistance in cats due to amyloidosis is primarily caused by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Amylin has no effect on glucose uptake"
+    },
+    {
+     "letter": "B",
+     "text": "Inhibiting glucagon release from £ cell"
+    },
+    {
+     "letter": "C",
+     "text": "Impairing glucose uptake by skeletal muscle"
+    },
+    {
+     "letter": "D",
+     "text": "Impairing glucose uptake by adipose tissue"
+    }
+   ],
+   "answer": "Impairing glucose uptake by skeletal muscle",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Lipase is more specific than amylase as a pancreatic marker because:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "It has a sensitivity of 100% more than amylase"
+    },
+    {
+     "letter": "B",
+     "text": "Serum lipase increases earlier than amylase"
+    },
+    {
+     "letter": "C",
+     "text": "The longer serum half-life of lipase compared to amylase"
+    },
+    {
+     "letter": "D",
+     "text": "Pancreatic content of lipase is greater than its content of amylase"
+    }
+   ],
+   "answer": "The longer serum half-life of lipase compared to amylase",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 4,
+   "question": "A slower return to normal glucose levels in an animal after an OGTT indicates:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hyperadrenocorticism"
+    },
+    {
+     "letter": "B",
+     "text": "Overproduction of insulin"
+    },
+    {
+     "letter": "C",
+     "text": "Malabsorption"
+    },
+    {
+     "letter": "D",
+     "text": "Increased glucose uptake by cells"
+    }
+   ],
+   "answer": "Hyperadrenocorticism",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 1,
+   "question": "Examples of anemia associated with pancytopenia ....... and .......:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hemolytic Anemia - Megaloblastic anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Megaloblastic Anemia - Aplastic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "IDA- Megaloblastic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "Aplastic anemia - ACD"
+    }
+   ],
+   "answer": "Megaloblastic Anemia - Aplastic anemia",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 21,
+   "question": "Basophilic stippling are basophilic granules composed of ........ which can be seen in",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pappenheimer bodies - Pyrimidine 5' nucleotidase lack"
+    },
+    {
+     "letter": "B",
+     "text": "Aggregated ribosomes - Pyrimidine 5' nucleotidase lack"
+    },
+    {
+     "letter": "C",
+     "text": "Aggregates of lysosomes - lead poisoning"
+    },
+    {
+     "letter": "D",
+     "text": "Nuclear fragments - lead poisoning"
+    }
+   ],
+   "answer": "Aggregated ribosomes - Pyrimidine 5' nucleotidase lack",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Pathway allows formation of an enzyme favors oxygen release to tissues:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hexose-monophosphate pathway"
+    },
+    {
+     "letter": "B",
+     "text": "Leubering-Rappaport pathway"
+    },
+    {
+     "letter": "C",
+     "text": "Embden-Meyerhof pathway"
+    },
+    {
+     "letter": "D",
+     "text": "Methemoglobin reductase pathway"
+    }
+   ],
+   "answer": "Leubering-Rappaport pathway",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": null,
+   "topic_n": null,
+   "question": "Microcytosis can be explained on the basis of:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Bone marrow damage"
+    },
+    {
+     "letter": "B",
+     "text": "Hereditary defects in enzyme metabolism"
+    },
+    {
+     "letter": "C",
+     "text": "Inhibition of Hb synthesis"
+    },
+    {
+     "letter": "D",
+     "text": "Disruption of RBC maturation"
+    }
+   ],
+   "answer": "Inhibition of Hb synthesis",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 7,
+   "question": "The following can cause relative erythrocytosis via redistribution of RBC EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Splenic contraction"
+    },
+    {
+     "letter": "B",
+     "text": "All of the above"
+    },
+    {
+     "letter": "C",
+     "text": "Exertional exercise"
+    },
+    {
+     "letter": "D",
+     "text": "Severe burns"
+    }
+   ],
+   "answer": "Severe burns",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "06b",
+   "topic_n": 2,
+   "question": "Causes of thrombocytopenia may include the following EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hypothermia"
+    },
+    {
+     "letter": "B",
+     "text": "lron deficiency anemia"
+    },
+    {
+     "letter": "C",
+     "text": "BM myelophthisis"
+    },
+    {
+     "letter": "D",
+     "text": "Leukemia"
+    }
+   ],
+   "answer": "lron deficiency anemia",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 1,
+   "question": "The first morphologically recognizable cell in the erythroid maturation series is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Rubriblast"
+    },
+    {
+     "letter": "B",
+     "text": "Reticulocyte"
+    },
+    {
+     "letter": "C",
+     "text": "Metarubricyte"
+    },
+    {
+     "letter": "D",
+     "text": "Prorubricyte"
+    }
+   ],
+   "answer": "Rubriblast",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 3,
+   "question": "Aperipheral blood smear showing erythrocyte mixture of macrocytes, and normocytes",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Anisocytosis"
+    },
+    {
+     "letter": "B",
+     "text": "Poikilocytosis"
+    },
+    {
+     "letter": "C",
+     "text": "Normoblastemia"
+    },
+    {
+     "letter": "D",
+     "text": "Polychromasia"
+    }
+   ],
+   "answer": "Anisocytosis",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 23,
+   "question": "When spherocytes are reported, what is observed on blood smear?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Red cells with sharp projections"
+    },
+    {
+     "letter": "B",
+     "text": "Red cells without a central pallor"
+    },
+    {
+     "letter": "C",
+     "text": "Red cells with denatured Hb molecules"
+    },
+    {
+     "letter": "D",
+     "text": "Red cells with increased Hb content"
+    }
+   ],
+   "answer": "Red cells without a central pallor",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 2,
+   "question": "Detect which of the following cells could be seen in abetalipoproteinemia:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dacrocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Target cells"
+    },
+    {
+     "letter": "C",
+     "text": "Acanthocytes"
+    },
+    {
+     "letter": "D",
+     "text": "Echinocytes"
+    }
+   ],
+   "answer": "Acanthocytes",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "The following metabolic pathway committed with tissue oxygenation:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hexose-monophosphate"
+    },
+    {
+     "letter": "B",
+     "text": "Embden-Meyerhof"
+    },
+    {
+     "letter": "C",
+     "text": "Methemoglobin reductase"
+    },
+    {
+     "letter": "D",
+     "text": "Luebering-Rapaport"
+    }
+   ],
+   "answer": "Luebering-Rapaport",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Blood picture of horse suffered from bone fracture include the following except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Lymphopenia"
+    },
+    {
+     "letter": "B",
+     "text": "Expanded TBNP"
+    },
+    {
+     "letter": "C",
+     "text": "Neutrophilia with left shift"
+    },
+    {
+     "letter": "D",
+     "text": "Neutrophilia without left shift"
+    }
+   ],
+   "answer": "Neutrophilia with left shift",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "The followings are true regarding acute blood loss except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hypoproteinemia and reticulocytosis is considered a hallmark."
+    },
+    {
+     "letter": "B",
+     "text": "Itis less regenerative than hemolysis."
+    },
+    {
+     "letter": "C",
+     "text": "The highest Hct value is recorded at 48-72 hours."
+    },
+    {
+     "letter": "D",
+     "text": "Neutrophilic leukocytosis occurs within hours of onset of blood loss."
+    }
+   ],
+   "answer": "The highest Hct value is recorded at 48-72 hours.",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Hyper segmented neutrophils could be seen in the following except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Addison disease"
+    },
+    {
+     "letter": "B",
+     "text": "Late stage of chronic diseases"
+    },
+    {
+     "letter": "C",
+     "text": "Pernicious anemia"
+    },
+    {
+     "letter": "D",
+     "text": "Vitamin B12 and folic acid deficiency"
+    }
+   ],
+   "answer": "Addison disease",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 4,
+   "question": "The following bone marrow affections cause pancytopenia except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Aplastic anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hemolytic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Megaloblastic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "Myelophthisic anemia"
+    }
+   ],
+   "answer": "Hemolytic anemia",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 8,
+   "question": "Left shift is orderly present with the following except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Leukomoid blood reaction"
+    },
+    {
+     "letter": "B",
+     "text": "Acute inflammation"
+    },
+    {
+     "letter": "C",
+     "text": "Leukemia"
+    },
+    {
+     "letter": "D",
+     "text": "Acute intoxication"
+    }
+   ],
+   "answer": "Leukemia",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 1,
+   "question": "Which of the following findings is related to primary polycythemia?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Erythrocytosis with leukocytosis, with low EPO and high PaO>."
+    },
+    {
+     "letter": "B",
+     "text": "Erythrocytosis with leukocytosis with low EPO and normal PaQ>."
+    },
+    {
+     "letter": "C",
+     "text": "Erythrocytosis with leukocytosis, with normal EPO and high PaOo."
+    },
+    {
+     "letter": "D",
+     "text": "Erythrocytosis with leukocytosis, with high EPO and high PaO>."
+    }
+   ],
+   "answer": "Erythrocytosis with leukocytosis with low EPO and normal PaQ>.",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 7,
+   "question": "Which of the following indicates a shift to the left on a WBC differential?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Decrease in lymphocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Increase in eosinophils"
+    },
+    {
+     "letter": "C",
+     "text": "Increase in stabs or band cells"
+    },
+    {
+     "letter": "D",
+     "text": "Decrease in neutrophils"
+    }
+   ],
+   "answer": "Increase in stabs or band cells",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 1,
+   "question": "The cells able to regulate granulopoiesis by producing both CSFs and CIFs:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Microphages"
+    },
+    {
+     "letter": "B",
+     "text": "Macrophages"
+    },
+    {
+     "letter": "C",
+     "text": "Plasma cells"
+    },
+    {
+     "letter": "D",
+     "text": "Megakaryoblast"
+    }
+   ],
+   "answer": "Macrophages",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 4,
+   "question": "Release of segmented cells from storage pool is orderly and age related. — True (T)",
+   "options": [],
+   "answer": "1. Release of segmented cells from storage pool is orderly and age related. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Macrocytosis occurs in horse suffering from hemolytic anemia. — True (T)",
+   "options": [],
+   "answer": "2. Macrocytosis occurs in horse suffering from hemolytic anemia. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "Measuring serum iron is considered the best biochemical marker for IDA. — False (F)",
+   "options": [],
+   "answer": "3. Measuring serum iron is considered the best biochemical marker for IDA. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 1,
+   "question": "Equines have a most pronounced physiologic leukocytosis than other species. — False”",
+   "options": [],
+   "answer": "4. Equines have a most pronounced physiologic leukocytosis than other species. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Cats are more susceptible to be affected with HB-hemolytic anemia due to containing less",
+   "options": [],
+   "answer": "G6PD. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 7,
+   "question": "Toxic granulation observed when there is severe pneumonia. — True (T)",
+   "options": [],
+   "answer": "6. Toxic granulation observed when there is severe pneumonia. — True (T) 7. Life span of neutrophil in tissue is 10 hours in average. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "Life span of neutrophil in tissue is 10 hours in average. —",
+   "options": [],
+   "answer": null,
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 3,
+   "question": "Pseudo-macrocytosis results from reticulocytosis in response to hemolysis. — True (T)",
+   "options": [],
+   "answer": "8. Pseudo-macrocytosis results from reticulocytosis in response to hemolysis. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 7,
+   "question": "Normocytic normochromic anemia occurs when there is depression of erythropoiesis. —",
+   "options": [],
+   "answer": "True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 9,
+   "question": "All reticulocytes are polychromatophilic erythrocytes but not all polychromatic are reticulocytes. — False (F)",
+   "options": [],
+   "answer": "reticulocytes. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "The metabolic pathway maintains / committed with tissue oxygenation:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hexose-Monophosphate"
+    },
+    {
+     "letter": "B",
+     "text": "Embden-Meyerhof"
+    },
+    {
+     "letter": "C",
+     "text": "Luebering-Rapaport"
+    },
+    {
+     "letter": "D",
+     "text": "Methemoglobin reductase"
+    }
+   ],
+   "answer": "Luebering-Rapaport",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 23,
+   "question": "The following metabolic pathway protects RBCs against oxidative stress:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pentose phosphate (Hexose-monophosphate) pathway"
+    },
+    {
+     "letter": "B",
+     "text": "Embden-Meyerhof pathway"
+    },
+    {
+     "letter": "C",
+     "text": "Luebering-Rapaport pathway"
+    },
+    {
+     "letter": "D",
+     "text": "Methemoglobin reductase pathway"
+    }
+   ],
+   "answer": "Pentose phosphate (Hexose-monophosphate) pathway",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 21,
+   "question": "Basophilic stippling results from deficiency of:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pyrimidine 5'-Nucleotidase"
+    },
+    {
+     "letter": "B",
+     "text": "PFK"
+    },
+    {
+     "letter": "C",
+     "text": "PK"
+    },
+    {
+     "letter": "D",
+     "text": "G6PD"
+    }
+   ],
+   "answer": "Pyrimidine 5'-Nucleotidase",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 22,
+   "question": "Which of the following RBC inclusions can result from Pyrimidine 5'-Nucleotidase",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Heinz Bodies"
+    },
+    {
+     "letter": "B",
+     "text": "Dohle bodies"
+    },
+    {
+     "letter": "C",
+     "text": "Basophilic stippling"
+    },
+    {
+     "letter": "D",
+     "text": "Howell-Jolly bodies"
+    }
+   ],
+   "answer": "Basophilic stippling",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 10,
+   "question": "Red cells with Heinz bodies can be seen due to deficiency of the following enzymes",
+   "options": [
+    {
+     "letter": "A",
+     "text": "G6PD enzyme"
+    },
+    {
+     "letter": "B",
+     "text": "Pyrimidine 5'-nucleotidase enzyme"
+    },
+    {
+     "letter": "C",
+     "text": "Glutathione peroxidase"
+    },
+    {
+     "letter": "D",
+     "text": "Glutathione reductase"
+    }
+   ],
+   "answer": "Pyrimidine 5'-nucleotidase enzyme",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 2,
+   "question": "One of the following is NOT true in case of acute blood loss:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The highest Hct value is recorded at 48-72 hours."
+    },
+    {
+     "letter": "B",
+     "text": "It is less regenerative than hemolysis."
+    },
+    {
+     "letter": "C",
+     "text": "Hypoproteinemia and reticulocytosis is considered a hallmark."
+    },
+    {
+     "letter": "D",
+     "text": "Neutrophilic leukocytosis occurs within hours of onset of blood loss."
+    }
+   ],
+   "answer": "The highest Hct value is recorded at 48-72 hours.",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "The following are true regarding acute blood loss except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Neutrophilic leukocytosis occurs within hours of onset of blood loss"
+    },
+    {
+     "letter": "B",
+     "text": "Hypoproteinemia and reticulocytosis are considered hallmarks"
+    },
+    {
+     "letter": "C",
+     "text": "It is more regenerative than hemolysis"
+    },
+    {
+     "letter": "D",
+     "text": "The lowest Hct value is recorded at 48-72 hours"
+    }
+   ],
+   "answer": "It is more regenerative than hemolysis",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 2,
+   "question": "Hallmark of acute hemorrhagic anemia in dog:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Macrocytosis"
+    },
+    {
+     "letter": "B",
+     "text": "Hypochromasia"
+    },
+    {
+     "letter": "C",
+     "text": "Reticulocytosis"
+    },
+    {
+     "letter": "D",
+     "text": "Hyperproteinemia"
+    }
+   ],
+   "answer": "Reticulocytosis",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 3,
+   "question": "Macrocytosis with hypoproteinemia is hematological finding characteristic for:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Acute blood loss anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Megaloblastic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "Aplastic anemia"
+    }
+   ],
+   "answer": "Acute blood loss anemia",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 9,
+   "question": "Macrocytic hypochromic RBCs might be recorded in the following abnormalities",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hemolytic anemia (IMHA) in dogs"
+    },
+    {
+     "letter": "B",
+     "text": "Hemorrhagic / Hemolytic anemia in horse"
+    },
+    {
+     "letter": "C",
+     "text": "Acute blood loss / Hemolytic anemia in cats"
+    },
+    {
+     "letter": "D",
+     "text": "Recent chronic blood loss / Hemolytic anemia in cattle"
+    }
+   ],
+   "answer": "Hemorrhagic / Hemolytic anemia in horse",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "What is wrong about IMHA in Horse?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Blood film shows marked spherocytosis."
+    },
+    {
+     "letter": "B",
+     "text": "Urine analyses reveals dark yellow colour."
+    },
+    {
+     "letter": "C",
+     "text": "DAT reveals agglutination of RBCs."
+    },
+    {
+     "letter": "D",
+     "text": "Polychromasia and Macrocytosis"
+    }
+   ],
+   "answer": "Polychromasia and Macrocytosis",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 4,
+   "question": "In horse, classification of anemia into regenerative and non-regenerative is based on:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Number of polychromatophilic cells in the bone marrow."
+    },
+    {
+     "letter": "B",
+     "text": "The presence of anisocytosis and poikilocytosis in the erythrogram."
+    },
+    {
+     "letter": "C",
+     "text": "Number of polychromatophilic cells in the blood."
+    },
+    {
+     "letter": "D",
+     "text": "Values of the MCV and the MCH."
+    }
+   ],
+   "answer": "Number of polychromatophilic cells in the bone marrow.",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 3,
+   "question": "The hallmark / most significant parameter for detection of IDA in dog is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Serum iron"
+    },
+    {
+     "letter": "B",
+     "text": "Serum Ferritin"
+    },
+    {
+     "letter": "D",
+     "text": "Transferrin"
+    }
+   ],
+   "answer": "Serum Ferritin",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "06b",
+   "topic_n": 2,
+   "question": "The following abnormalities could be followed with thrombocytopenia except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Aplastic anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Myelophthisic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Megaloblastic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "APRA"
+    }
+   ],
+   "answer": "APRA",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 7,
+   "question": "Which of the following conditions is considered appropriate polycythemia?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Erythrocytosis with low EPO and high PaO,"
+    },
+    {
+     "letter": "B",
+     "text": "Erythrocytosis with low EPO and low PaO»"
+    },
+    {
+     "letter": "C",
+     "text": "Erythrocytosis with high EPO and high PaO,"
+    },
+    {
+     "letter": "D",
+     "text": "Erythrocytosis with high EPO and low PaQ,"
+    }
+   ],
+   "answer": "Erythrocytosis with high EPO and low PaQ,",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "Cats have bone fracture may be accompanied with:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Neutrophilia with hypersegmentation, Metamyelocytosis"
+    },
+    {
+     "letter": "B",
+     "text": "Neutrophilia with hypersegmentation, Monocytosis"
+    },
+    {
+     "letter": "C",
+     "text": "Neutrophilia without hypersegmentation, Lymphopenia"
+    },
+    {
+     "letter": "D",
+     "text": "Neutrophilia without hypersegmentation, Metamyelocytosis"
+    }
+   ],
+   "answer": "Neutrophilia with hypersegmentation, Monocytosis",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 2,
+   "question": "Cortisol produces neutrophilia through the following mechanisms Except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Delayed apoptosis."
+    },
+    {
+     "letter": "B",
+     "text": "Shift from marginating to circulating pool."
+    },
+    {
+     "letter": "C",
+     "text": "Increased production by bone marrow."
+    },
+    {
+     "letter": "D",
+     "text": "Increased release from bone marrow."
+    }
+   ],
+   "answer": "Increased production by bone marrow.",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 8,
+   "question": "One of the following laboratory findings is absent in Leukomoid reaction:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Alkaline phosphatase activity"
+    },
+    {
+     "letter": "B",
+     "text": "Left shift"
+    },
+    {
+     "letter": "C",
+     "text": "Toxic neutrophil"
+    },
+    {
+     "letter": "D",
+     "text": "Absolute basophilia"
+    }
+   ],
+   "answer": "Absolute basophilia",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 6,
+   "question": "Which one of the following is wrong in regard to Chediak-Higashi syndrome?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "It prolongs bleeding time"
+    },
+    {
+     "letter": "B",
+     "text": "It results in recurrent infections"
+    },
+    {
+     "letter": "C",
+     "text": "It causes thrombocytopenia"
+    },
+    {
+     "letter": "D",
+     "text": "Genetic disorder reported in mice and cattle"
+    }
+   ],
+   "answer": "It causes thrombocytopenia",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "The laboratory findings of cattle suffered from vitamin B6 deficiency may involve:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Microcytosis"
+    },
+    {
+     "letter": "B",
+     "text": "Reticulocytosis"
+    },
+    {
+     "letter": "C",
+     "text": "LowALtT activity"
+    },
+    {
+     "letter": "D",
+     "text": "A&C"
+    }
+   ],
+   "answer": "A&C",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 3,
+   "question": "The following parameters may be reduced in dog with acute hepatitis except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Albumin"
+    },
+    {
+     "letter": "B",
+     "text": "Clotting factors"
+    },
+    {
+     "letter": "C",
+     "text": "BUN"
+    },
+    {
+     "letter": "D",
+     "text": "Cholesterol"
+    }
+   ],
+   "answer": "Albumin",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 8,
+   "question": "Abnormal increase of serum urobilinogen and indirect bilirubin may be indicative of:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Excessive hemolysis"
+    },
+    {
+     "letter": "B",
+     "text": "Acute hepatitis"
+    },
+    {
+     "letter": "C",
+     "text": "Cholestasis"
+    },
+    {
+     "letter": "D",
+     "text": "A&B"
+    }
+   ],
+   "answer": "A&B",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 5,
+   "question": "The most specific enzyme for evaluating myocarditis / myocardial infarction in horse",
+   "options": [
+    {
+     "letter": "A",
+     "text": "CKMM (CK3)"
+    },
+    {
+     "letter": "B",
+     "text": "GOT"
+    },
+    {
+     "letter": "C",
+     "text": "CKMB (CK2)"
+    },
+    {
+     "letter": "D",
+     "text": "CKBB"
+    }
+   ],
+   "answer": "CKMB (CK2)",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 5,
+   "question": "Which CK isoenzyme is present in the heart?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "CK-BB"
+    },
+    {
+     "letter": "B",
+     "text": "CK-MM"
+    },
+    {
+     "letter": "C",
+     "text": "CK-MB"
+    },
+    {
+     "letter": "D",
+     "text": "CK-BM"
+    }
+   ],
+   "answer": "CK-MB",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Azotemic dog due to congestive heart failure characterized by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "BUN/SCr > 20:1"
+    },
+    {
+     "letter": "B",
+     "text": "BUN/SCr > 10:1"
+    },
+    {
+     "letter": "C",
+     "text": "BUN/SCr < 20:1"
+    },
+    {
+     "letter": "D",
+     "text": "BUN/SCr < 10:1"
+    }
+   ],
+   "answer": "BUN/SCr > 20:1",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 3,
+   "question": "OGTT reveals that glucose fails to return down to baseline values in the expected time II. Case Study (Dog with accident 3 months ago + bloody feces / heme",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Glucose intolerance (Decreased glucose tolerance)"
+    },
+    {
+     "letter": "B",
+     "text": "Hyperinsulinism"
+    },
+    {
+     "letter": "C",
+     "text": "Diabetes insipidus / Addison disease"
+    },
+    {
+     "letter": "D",
+     "text": "Increased glucose tolerance"
+    }
+   ],
+   "answer": "Glucose intolerance (Decreased glucose tolerance)",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 10,
+   "question": "The hallmark / most significant parameter to confirm this disorder is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Serum iron / TIBC"
+    },
+    {
+     "letter": "B",
+     "text": "Serum Ferritin"
+    },
+    {
+     "letter": "C",
+     "text": "Homocysteine"
+    },
+    {
+     "letter": "D",
+     "text": "DAT / Transferrin"
+    }
+   ],
+   "answer": "Serum Ferritin",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "The expected levels of Ferritin and TIBC:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "High and High"
+    },
+    {
+     "letter": "B",
+     "text": "Low and High"
+    },
+    {
+     "letter": "C",
+     "text": "High and Low"
+    },
+    {
+     "letter": "D",
+     "text": "Low and Low"
+    }
+   ],
+   "answer": "Low and High",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "06b",
+   "topic_n": 1,
+   "question": "The expected thrombocytes response:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Thrombasthenia"
+    },
+    {
+     "letter": "B",
+     "text": "Thrombocytopenia / Essential thrombocytosis"
+    },
+    {
+     "letter": "C",
+     "text": "Normal thrombocytes / Physiological thrombocytosis"
+    },
+    {
+     "letter": "D",
+     "text": "Reactive thrombocytosis (Thrombocytosis)"
+    }
+   ],
+   "answer": "Reactive thrombocytosis (Thrombocytosis)",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 2,
+   "question": "RBCs of anemic patients have low levels of Hb / RBCs with higher activity of 2,3-DPG.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "Measuring serum iron is considered the best biochemical marker for IDA.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "DAT used to detect antibodies attached to red blood cells.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "IAT used to detect antibodies attached to red blood cells / foal RBCs.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "The cause of spherocytosis can be detected by performing IAT.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 9,
+   "question": "All reticulocytes are polychromatophilic erythrocytes, but not all polychromatic are",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Pseudo-macrocytosis results from reticulocytosis in response to hemolytic anemia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 3,
+   "question": "True macrocytosis results from reticulocytosis in response to hemolysis.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 7,
+   "question": "Abnormal RBCs indices occur when there is depression of erythropoiesis.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 12,
+   "question": "Some animals like cats their RBCs lack central pallor.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 23,
+   "question": "Spherocytes are difficultly distinguished in cats.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 1,
+   "question": "Sickle cells are difficult to be detected in some animals like horses, cattle and cats.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Cats are the most susceptible animals to Heinz body hemolytic anemia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Cats are more susceptible to be affected with HB-hemolytic anemia due to containing",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 3,
+   "question": "Polychromasia occurs in horse suffering from severe blood loss.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Macrocytosis occurs in horse suffering from hemolytic anemia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 16,
+   "question": "Poikilocytosis is a morphological abnormality of RBCs in all species except goat.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "Ceruloplasmin oxidizes iron from ferric to ferrous to be transported by transferrin to",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 9,
+   "question": "Release of segmented cells from storage pool (bone marrow) is orderly and age",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 8,
+   "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 3,
+   "question": "Physiological neutrophilia / shift leukocytosis is pronounced in cats more than other",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 3,
+   "question": "Physiological neutrophilia is pronounced in cows / equines more than other species.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 4,
+   "question": "Cat tends to have more pronounced stress leukocytosis than other animals.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 6,
+   "question": "Pseudopelger-Huet anomaly is inherited disorder characterized by hyposegmentation",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Myelodysplastic syndrome in dogs could be associated with hypersegmented",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 8,
+   "question": "Left shift does not occur in the extreme early and late phase of infection.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 9,
+   "question": "Right shift does not occur in the late phase of infection.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 20,
+   "question": "Serum haptoglobin and hemopexin concentrations are reduced in hemoglobinemia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 20,
+   "question": "Serum haptoglobin and hemopexin concentrations are reduced in extravascular",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 22,
+   "question": "Pyridoxine deficiency is associated with low MCV and low ALT activity.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 8,
+   "question": "RDW increased in the first 24 hours of severe bleeding diathesis / early IDA due to presence of reticulocytes.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 8,
+   "question": "Glucagon stimulate glycogenolysis by conversion of muscle and liver glycogen to",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 8,
+   "question": "Mechanism of glycogenolysis in liver is stimulated by glucagon.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 8,
+   "question": "Mechanism of glycogenolysis in muscle is stimulated by glucagon.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Dog with chronic muscle disease may be associated with elevated GOT and normal CK",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 9,
+   "question": "Bilirubinuria in cattle indicates hepatic jaundice.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 8,
+   "question": "Bilirubinuria occasionally occur in cattle without hyperbilirubinemia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Hemolysis inhibits the activity of lipase enzyme.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Hemolysis inhibits the activity of amylase enzyme.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "The metabolic pathway maintains tissue oxygenation:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hexose-Monophosphate"
+    },
+    {
+     "letter": "B",
+     "text": "2,3DPG"
+    },
+    {
+     "letter": "C",
+     "text": "Leubering-Rappaport"
+    },
+    {
+     "letter": "D",
+     "text": "Embden-Meyerhof"
+    }
+   ],
+   "answer": "Leubering-Rappaport",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 2,
+   "question": "Asignificant lymphocytosis in dogs may be attributed to:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Acute hepatitis"
+    },
+    {
+     "letter": "B",
+     "text": "Chronic hepatitis"
+    },
+    {
+     "letter": "C",
+     "text": "Addison disease"
+    },
+    {
+     "letter": "D",
+     "text": "B&C"
+    }
+   ],
+   "answer": "B&C",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": null,
+   "topic_n": null,
+   "question": "Pseudohypokalemia in cat may be occur due to:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hyperlipemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hemolysis"
+    },
+    {
+     "letter": "C",
+     "text": "Acidosis"
+    },
+    {
+     "letter": "D",
+     "text": "All the above"
+    }
+   ],
+   "answer": "Hyperlipemia",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 5,
+   "question": "Dog with hyperparathyroidism may be associated with the following changes:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hypercalcemia & Hyperphosphatemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hypocalcemia & Hyperphosphatemia"
+    },
+    {
+     "letter": "C",
+     "text": "Hypocalcemia & Hypophosphatemia"
+    },
+    {
+     "letter": "D",
+     "text": "Hypercalcemia & Hypophosphatemia"
+    }
+   ],
+   "answer": "Hypercalcemia & Hypophosphatemia",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 10,
+   "question": "Cholestasis can result in prolonged PT and PTT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The sentence is correct because cholestasis results in deficiency in some clotting factors."
+    },
+    {
+     "letter": "B",
+     "text": "The sentence is correct because cholestasis affects activation of some clotting factors."
+    },
+    {
+     "letter": "C",
+     "text": "The sentence is not correct due to cholestasis decreases half-life of some clotting factors."
+    },
+    {
+     "letter": "D",
+     "text": "The sentence is not correct because cholestasis increases half-life of some clotting factors."
+    }
+   ],
+   "answer": "The sentence is correct because cholestasis affects activation of some clotting factors.",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Abnormal increase in amylase level may be reported in cat suffered from:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Acute pancreatitis"
+    },
+    {
+     "letter": "B",
+     "text": "CRF"
+    },
+    {
+     "letter": "C",
+     "text": "Pancreatic insufficiency"
+    },
+    {
+     "letter": "D",
+     "text": "A&B"
+    }
+   ],
+   "answer": "CRF",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 6,
+   "question": "All the following abnormalities don't produce hyperglycemia except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hyperinsulinism"
+    },
+    {
+     "letter": "B",
+     "text": "Hyperadrenocorticism"
+    },
+    {
+     "letter": "C",
+     "text": "Hypopituitarism"
+    },
+    {
+     "letter": "D",
+     "text": "Hypothyroidism"
+    }
+   ],
+   "answer": "Hyperadrenocorticism",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "Urine of a dog affected with DM type 1 may include with following except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Urobilinogen"
+    },
+    {
+     "letter": "B",
+     "text": "Glucose"
+    },
+    {
+     "letter": "C",
+     "text": "Bilirubin"
+    },
+    {
+     "letter": "D",
+     "text": "Ketone bodies"
+    }
+   ],
+   "answer": "Bilirubin",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 7,
+   "question": "The following cells are insulin dependent except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Erythrocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Leukocytes"
+    },
+    {
+     "letter": "C",
+     "text": "Thrombocytes"
+    },
+    {
+     "letter": "D",
+     "text": "Immune cells"
+    }
+   ],
+   "answer": "Erythrocytes",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Hyponatremia could be seen in the following except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "DM"
+    },
+    {
+     "letter": "B",
+     "text": "Addison disease"
+    },
+    {
+     "letter": "C",
+     "text": "Hypoaldosteronism"
+    },
+    {
+     "letter": "D",
+     "text": "DI"
+    }
+   ],
+   "answer": "DI",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 7,
+   "question": "Leukocyte morphological abnormality occur due to retention of acid",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dohle bodies"
+    },
+    {
+     "letter": "B",
+     "text": "Howell-jolly bodies"
+    },
+    {
+     "letter": "C",
+     "text": "Basophilic stippling"
+    },
+    {
+     "letter": "D",
+     "text": "Toxic granulation"
+    }
+   ],
+   "answer": "Toxic granulation",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 2,
+   "question": "In dog eosinophilia & basophilia could be seen together in:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Mast cell tumor"
+    },
+    {
+     "letter": "B",
+     "text": "Leukomoid reaction"
+    },
+    {
+     "letter": "C",
+     "text": "Cushing's disease"
+    },
+    {
+     "letter": "D",
+     "text": "A&C"
+    }
+   ],
+   "answer": "Mast cell tumor",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 1,
+   "question": "VWF considered a carrier for clotting factor number:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "VIII"
+    },
+    {
+     "letter": "B",
+     "text": "IV"
+    },
+    {
+     "letter": "D",
+     "text": "Il"
+    }
+   ],
+   "answer": "VIII",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 3,
+   "question": "OGTT reveals that glucose fails to return to baseline values in the expected time may",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Glucose intolerance"
+    },
+    {
+     "letter": "B",
+     "text": "Hyperinsulinism"
+    },
+    {
+     "letter": "C",
+     "text": "Diabetes insipidus"
+    },
+    {
+     "letter": "D",
+     "text": "A&C"
+    }
+   ],
+   "answer": "Glucose intolerance",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 8,
+   "question": "What is the critical concentration of glucose at which pancreas secretes insulin?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "110"
+    },
+    {
+     "letter": "B",
+     "text": "110"
+    },
+    {
+     "letter": "C",
+     "text": "30"
+    },
+    {
+     "letter": "D",
+     "text": "70"
+    }
+   ],
+   "answer": "30",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 5,
+   "question": "The reliable indicator for pancreatic injury in cat is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Amylase"
+    },
+    {
+     "letter": "B",
+     "text": "Lipase"
+    },
+    {
+     "letter": "C",
+     "text": ". TEI"
+    },
+    {
+     "letter": "D",
+     "text": "ALT"
+    }
+   ],
+   "answer": ". TEI",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "Hyperphosphatemia in horse could be seen in the following except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hypoparathyroidism"
+    },
+    {
+     "letter": "B",
+     "text": "Respiratory acidosis"
+    },
+    {
+     "letter": "C",
+     "text": "Hypocalcitoninism"
+    },
+    {
+     "letter": "D",
+     "text": "Renal failure"
+    }
+   ],
+   "answer": "Renal failure",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 1,
+   "question": "EPO could be high in the following abnormalities except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Acute blood loss anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Chronic blood loss anemia"
+    },
+    {
+     "letter": "C",
+     "text": "ACD"
+    },
+    {
+     "letter": "D",
+     "text": "Hemolytic anemia"
+    }
+   ],
+   "answer": "ACD",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 11,
+   "question": "Hepatitis in cattle indicated by elevation the activity of:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "ALT"
+    },
+    {
+     "letter": "B",
+     "text": "AST"
+    },
+    {
+     "letter": "C",
+     "text": "ALP"
+    },
+    {
+     "letter": "D",
+     "text": "GOT"
+    }
+   ],
+   "answer": "AST",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 5,
+   "question": "The most specific enzyme for evaluating myocarditis in horse is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "CKMM"
+    },
+    {
+     "letter": "B",
+     "text": "GOT"
+    },
+    {
+     "letter": "C",
+     "text": "CKMB"
+    },
+    {
+     "letter": "D",
+     "text": "CKBB"
+    }
+   ],
+   "answer": "CKMB",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 10,
+   "question": "Find the odd sentence about lipoproteins from followings:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Chylomicron represents the major export pathway for triglycerides from liver."
+    },
+    {
+     "letter": "B",
+     "text": "VLDL is produced by assembling triglycerides and cholesterol with apo B-100."
+    },
+    {
+     "letter": "C",
+     "text": "HDL, synthesized in liver and intestine and acquires free cholesterol from peripheral tissues."
+    },
+    {
+     "letter": "D",
+     "text": "LDL is taken up by all nucleated cells through specific receptors."
+    }
+   ],
+   "answer": "Chylomicron represents the major export pathway for triglycerides from liver.",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "Urine Cr/serum Cr ratio < 35:1 is suggesting:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "DM"
+    },
+    {
+     "letter": "B",
+     "text": "DI"
+    },
+    {
+     "letter": "C",
+     "text": "Glomerulonephritis"
+    },
+    {
+     "letter": "D",
+     "text": "Heart failure"
+    }
+   ],
+   "answer": "Glomerulonephritis",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 2,
+   "question": "On blood film the following cells are seen in Myelophthisic anemia:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Stomatocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Spur cells"
+    },
+    {
+     "letter": "C",
+     "text": "Target cells"
+    },
+    {
+     "letter": "D",
+     "text": "Dacrocytes"
+    }
+   ],
+   "answer": "Dacrocytes",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 4,
+   "question": "Bone marrow MIE ratio in dog with IDA is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Reduced"
+    },
+    {
+     "letter": "B",
+     "text": "Increased"
+    },
+    {
+     "letter": "C",
+     "text": "Variable"
+    },
+    {
+     "letter": "D",
+     "text": "Not changed"
+    }
+   ],
+   "answer": "Reduced",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Features of Type 2 DM include the following EXCEPT:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Most commonly seen in cat."
+    },
+    {
+     "letter": "B",
+     "text": "There is hyperglycemia with hyperinsulinism."
+    },
+    {
+     "letter": "C",
+     "text": "There is hyperglycemia with hypoinsulinism."
+    },
+    {
+     "letter": "D",
+     "text": "It is more common in adult."
+    }
+   ],
+   "answer": "There is hyperglycemia with hypoinsulinism.",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 7,
+   "question": "Peripheral blood smear declared presence of promyelocytes could indicate:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Extreme LS = (284.2 Uial sb) C. Marked LS (WS! 4b)"
+    },
+    {
+     "letter": "B",
+     "text": "Moderate LS"
+    },
+    {
+     "letter": "D",
+     "text": "Slight LS"
+    }
+   ],
+   "answer": "Extreme LS = (284.2 Uial sb) C. Marked LS (WS! 4b)",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 1,
+   "question": "Identify the odd sentence regarding pernicious anemia:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Vitamin B12 and Folic acid deficiency are the main causes."
+    },
+    {
+     "letter": "B",
+     "text": "Itis a true macrocytic anemia."
+    },
+    {
+     "letter": "C",
+     "text": "Increased serum homocysteine and methylmalonic acid."
+    },
+    {
+     "letter": "D",
+     "text": "BM shows Megaloblastic hyperplasia."
+    }
+   ],
+   "answer": "Vitamin B12 and Folic acid deficiency are the main causes.",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 3,
+   "question": "Polychromatophilic erythrocytes would be:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Aggregate reticulocytes when stained with supravital stain."
+    },
+    {
+     "letter": "B",
+     "text": "Aggregate reticulocytes when stained with Wright's stain."
+    },
+    {
+     "letter": "C",
+     "text": "Punctate reticulocytes when stained with supravital stain."
+    },
+    {
+     "letter": "D",
+     "text": "Punctate reticulocytes when stained with Wright's stain."
+    }
+   ],
+   "answer": "Aggregate reticulocytes when stained with Wright's stain.",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 10,
+   "question": "The hall mark for detection of this disorder is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Serum iron"
+    },
+    {
+     "letter": "B",
+     "text": "Serum Ferritin"
+    },
+    {
+     "letter": "D",
+     "text": "Transferrin"
+    }
+   ],
+   "answer": "Serum Ferritin",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "06b",
+   "topic_n": 1,
+   "question": "The expected thrombocytes response: III. Identify the True (A) or False (B) sentences",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Thrombasthenia"
+    },
+    {
+     "letter": "B",
+     "text": "Thrombocytopenia"
+    },
+    {
+     "letter": "C",
+     "text": "Normal thrombocytes"
+    },
+    {
+     "letter": "D",
+     "text": "Thrombocytosis"
+    }
+   ],
+   "answer": "Thrombocytosis",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 8,
+   "question": "Glucagon stimulate glycogenolysis by conversion of muscle and liver glycogen to glucose.",
+   "options": [],
+   "answer": "— False (B)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "06b",
+   "topic_n": 2,
+   "question": "Thrombocytopenia could be seen in dog with severe hepatitis. —",
+   "options": [],
+   "answer": null,
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "IAT used to detect antibodies attached to foal RBCs. — False (B)",
+   "options": [],
+   "answer": "5. IAT used to detect antibodies attached to foal RBCs. — False (B) 6. Abnormal RBCs indices occur when there is depression of erythropoiesis. — False (B)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 8,
+   "question": "Left shift does not occur in the extreme early and late phase of infection. — True (A)",
+   "options": [],
+   "answer": "7. Left shift does not occur in the extreme early and late phase of infection. — True (A)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Hemolysis inhibits the activity of lipase enzyme. — True (A)",
+   "options": [],
+   "answer": "8. Hemolysis inhibits the activity of lipase enzyme. — True (A)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Dog with chronic muscle disease may be associated with elevated GOT and normal CK3.",
+   "options": [],
+   "answer": "— True (A)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "Bovine milk fever accompanied with hypophosphatemia, hypocalcemia and hypoglycemia.",
+   "options": [],
+   "answer": "— False (B)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 5,
+   "question": "RDW increased in the first 24 hours of severe bleeding diathesis due to presence of",
+   "options": [],
+   "answer": "reticulocytes. — False (B)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "Hyperkalemia may be seen in pancreatic B-cell tumor. — False (B)",
+   "options": [],
+   "answer": "12. Hyperkalemia may be seen in pancreatic B-cell tumor. — False (B) 13. Release of segmented cells from storage pool is orderly and age related. — True (A)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 4,
+   "question": "Release of segmented cells from storage pool is orderly and age related. —",
+   "options": [],
+   "answer": null,
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 14,
+   "question": "Rouleaux formation is usually associated with acute inflammatory neutrophilia. — ‘True",
+   "options": [],
+   "answer": "14. Rouleaux formation is usually associated with acute inflammatory neutrophilia. — True (A)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 4,
+   "question": "Cat tends to have more pronounced stress leukocytosis than other animals. — False (B)",
+   "options": [],
+   "answer": "15. Cat tends to have more pronounced stress leukocytosis than other animals. — False (B)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 9,
+   "question": "Hypokalemia and hypocalcemia could be seen in metabolic alkalosis and",
+   "options": [],
+   "answer": "hyperadrenocorticism. — True (A) 17. Serum total bilirubin could be increased up to 10 mg/dl in anorexic horse. — True (A)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 3,
+   "question": "Serum total bilirubin could be increased up to 10 mg/dl in anorexic horse. —",
+   "options": [],
+   "answer": null,
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 7,
+   "question": "Pseudopelger-Huet anomaly is inherited case cause hyposegmentation of neutrophil in",
+   "options": [],
+   "answer": "cattle. — False (B)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "Serum myoglobin and LDH5 activities increase in greater proportion following skeletal",
+   "options": [],
+   "answer": "muscle injury. — True (A)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "Toxic neutrophils are commonly associated with severe inflammatory diseases and represent maturational defects. — True (A)",
+   "options": [],
+   "answer": "represent maturational defects. — True (A)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 8,
+   "question": "ALP is considered the best diagnostic marker of cholestasis in large animals. — False",
+   "options": [],
+   "answer": "21. ALP is considered the best diagnostic marker of cholestasis in large animals. — False (B)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Myelodysplastic syndrome could be associate with hypersegmented neutrophils. —",
+   "options": [],
+   "answer": "False (B)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 9,
+   "question": "Bilirubinuria in cattle indicates hepatic jaundice. — False (B)",
+   "options": [],
+   "answer": "23. Bilirubinuria in cattle indicates hepatic jaundice. — False (B)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 9,
+   "question": "Normochromic RBCs with pancytopenia are hematological findings associated with all",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Acute blood loss anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Megaloblastic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Aplastic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "Myelophthisic anemia"
+    }
+   ],
+   "answer": "Acute blood loss anemia",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "All the following findings are reported in horse suffered from IMHA except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Reticulocytosis are considered hallmark."
+    },
+    {
+     "letter": "B",
+     "text": "Coombs test gives positive."
+    },
+    {
+     "letter": "C",
+     "text": "It is associated with hemoglobinuria and bilirubinuria."
+    },
+    {
+     "letter": "D",
+     "text": "Neutrophilic leukocytosis with spherocytosis."
+    }
+   ],
+   "answer": "Reticulocytosis are considered hallmark.",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 4,
+   "question": "The most reliable enzyme used for evaluating necrotic pancreatitis in cat is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Amylase"
+    },
+    {
+     "letter": "B",
+     "text": "Lipase"
+    },
+    {
+     "letter": "C",
+     "text": "TLI"
+    },
+    {
+     "letter": "D",
+     "text": "ALT"
+    }
+   ],
+   "answer": "TLI",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 6,
+   "question": "Hypoglycemia could be seen in dog affected with:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pancreatic beta cell tumor"
+    },
+    {
+     "letter": "B",
+     "text": "Acute pancreatitis"
+    },
+    {
+     "letter": "D",
+     "text": "Hyperpituitarism"
+    }
+   ],
+   "answer": "Pancreatic beta cell tumor",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 1,
+   "question": "The anemia characterized by presence of abnormal structure of Hb may be:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Alpha Thalassemia"
+    },
+    {
+     "letter": "B",
+     "text": "Beta Thalassemia"
+    },
+    {
+     "letter": "C",
+     "text": "Heinz body hemolytic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "Sickle cell anemia"
+    }
+   ],
+   "answer": "Sickle cell anemia",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "Cats commonly affected with DM type 2 may be associated with following except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Glucosuria"
+    },
+    {
+     "letter": "B",
+     "text": "Ketonuria"
+    },
+    {
+     "letter": "C",
+     "text": "Bilirubinuria"
+    },
+    {
+     "letter": "D",
+     "text": "Albuminuria"
+    }
+   ],
+   "answer": "Bilirubinuria",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 22,
+   "question": "Heinz body anemia occurs in cats inherited with:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "G6PD deficiency"
+    },
+    {
+     "letter": "B",
+     "text": "PFK deficiency"
+    },
+    {
+     "letter": "C",
+     "text": "Hexokinase deficiency"
+    },
+    {
+     "letter": "D",
+     "text": "PK deficiency"
+    }
+   ],
+   "answer": "G6PD deficiency",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 9,
+   "question": "Dogs have severe chronic viral hepatitis associated with:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "High ASTI/ALT ratio"
+    },
+    {
+     "letter": "B",
+     "text": "LowAST/ALT ratio"
+    },
+    {
+     "letter": "C",
+     "text": "Normal AST/ALT ratio"
+    },
+    {
+     "letter": "D",
+     "text": "Variable"
+    }
+   ],
+   "answer": "High ASTI/ALT ratio",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 7,
+   "question": "Azotemic dog with relative polycythemia characterized by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "BUN/SCr > 20:1"
+    },
+    {
+     "letter": "B",
+     "text": "BUN/SCr > 10:1"
+    },
+    {
+     "letter": "C",
+     "text": "BUN/SCr < 20:1"
+    },
+    {
+     "letter": "D",
+     "text": "BUN/SCr < 10:1"
+    }
+   ],
+   "answer": "BUN/SCr > 20:1",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 2,
+   "question": "Neutrophil morphological abnormality reveals moderate to severe acute inflammation:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dohle bodies"
+    },
+    {
+     "letter": "B",
+     "text": "Cytoplasmic vacuolization"
+    },
+    {
+     "letter": "C",
+     "text": "Diffuse basophilia"
+    },
+    {
+     "letter": "D",
+     "text": "Toxic granulation"
+    }
+   ],
+   "answer": "Cytoplasmic vacuolization",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Macroamylasemia represent 5—62% of amylase activity and can be indicative for:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Gastrointestinal diseases"
+    },
+    {
+     "letter": "B",
+     "text": "Chronic renal failure"
+    },
+    {
+     "letter": "C",
+     "text": "Acute pancreatitis"
+    },
+    {
+     "letter": "D",
+     "text": "Pancreatic insufficiency"
+    }
+   ],
+   "answer": "Chronic renal failure",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Bone marrow MIE ratio in dog with hemolytic anemia is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Reduced"
+    },
+    {
+     "letter": "B",
+     "text": "Increased"
+    },
+    {
+     "letter": "C",
+     "text": "Normal"
+    },
+    {
+     "letter": "D",
+     "text": "Not significant"
+    }
+   ],
+   "answer": "Reduced",
+   "answer_letter": "A",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 1,
+   "question": "The most reliable synthetic parameter to assess acute hepatitis in dog:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Albumin"
+    },
+    {
+     "letter": "B",
+     "text": "Clotting factors"
+    },
+    {
+     "letter": "C",
+     "text": "Bilirubin"
+    },
+    {
+     "letter": "D",
+     "text": "ALT"
+    }
+   ],
+   "answer": "Clotting factors",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "The increase of steroidal ALP activity in dog is attributed to:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Bone disease"
+    },
+    {
+     "letter": "B",
+     "text": "Muscle disease"
+    },
+    {
+     "letter": "C",
+     "text": "Hyperadrenocorticism"
+    },
+    {
+     "letter": "D",
+     "text": "Cholestasis"
+    }
+   ],
+   "answer": "Hyperadrenocorticism",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 7,
+   "question": "The following cells are insulin dependent except: -D. Adipocytes” (insulin-independent 2 sade) «J! gull Gly 3 (asbee Ls)",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Erythrocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Leukocytes"
+    },
+    {
+     "letter": "C",
+     "text": "Thrombocytes"
+    },
+    {
+     "letter": "D",
+     "text": "Adipocytes  (insulin-independent 2 s~aia! «J! sul! Gul 8 (ese Ls)"
+    }
+   ],
+   "answer": "Adipocytes  (insulin-independent 2 s~aia! «J! sul! Gul 8 (ese Ls)",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 4,
+   "question": "The mechanism of shift leukocytosis includes the followings except:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Neutrophils move from MNP to CNP."
+    },
+    {
+     "letter": "B",
+     "text": "Neutrophils move from storage pool to blood."
+    },
+    {
+     "letter": "C",
+     "text": "Lymphocytes don't move from circulation to tissue."
+    },
+    {
+     "letter": "D",
+     "text": "Neutrophils don't move from storage pool to blood."
+    }
+   ],
+   "answer": "Neutrophils move from storage pool to blood.",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "06a",
+   "topic_n": 9,
+   "question": "Leukemoid reaction can be differentiated from leukemia with absence of:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "High ALP activity"
+    },
+    {
+     "letter": "B",
+     "text": "Absolute basophilia"
+    },
+    {
+     "letter": "C",
+     "text": "Toxic neutrophil"
+    },
+    {
+     "letter": "D",
+     "text": "Neutrophilia with left shift"
+    }
+   ],
+   "answer": "Absolute basophilia",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "Dog with acute renal failure may be associated with the following changes:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hypercalcemia & Hyperkalemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hypocalcemia & Hyperkalemia"
+    },
+    {
+     "letter": "C",
+     "text": "Hypocalcemia & Hypokalemia"
+    },
+    {
+     "letter": "D",
+     "text": "Hypercalcemia & Hypokalemia"
+    }
+   ],
+   "answer": "Hypocalcemia & Hyperkalemia",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 2,
+   "question": "Chronic blood loss anemia in dog characterized by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "TIBC is high and saturated"
+    },
+    {
+     "letter": "B",
+     "text": "TIBC is low and unsaturated"
+    },
+    {
+     "letter": "C",
+     "text": "TIBC is high and unsaturated"
+    },
+    {
+     "letter": "D",
+     "text": "TIBC is low and saturated"
+    }
+   ],
+   "answer": "TIBC is high and unsaturated",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 1,
+   "question": "Four-fold abnormal increase in lipase level may be reported in:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Salivary gland disease"
+    },
+    {
+     "letter": "B",
+     "text": "CRF"
+    },
+    {
+     "letter": "C",
+     "text": "Acute pancreatitis"
+    },
+    {
+     "letter": "D",
+     "text": "Pancreatic insufficiency"
+    }
+   ],
+   "answer": "Acute pancreatitis",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 2,
+   "question": "CBC of cats with chronic nephritis may show:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Neutrophilia without left shift"
+    },
+    {
+     "letter": "B",
+     "text": "Normocytic normochromic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Macrocytic hypochromic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "A&B"
+    }
+   ],
+   "answer": "A&B",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 4,
+   "question": "Which of the following is WRONG about Megaloblastic anemia?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The commonest causes are vitamin B12 and folate deficiencies"
+    },
+    {
+     "letter": "B",
+     "text": "Megaloblasts are large red cells with a large nucleus in the BM"
+    },
+    {
+     "letter": "C",
+     "text": "Intrinsic factor deficiency usually interrupts folate absorption"
+    },
+    {
+     "letter": "D",
+     "text": "Unconjugated hyperbilirubinemia due to intramedullary cell death"
+    }
+   ],
+   "answer": "Intrinsic factor deficiency usually interrupts folate absorption",
+   "answer_letter": "C",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 8,
+   "question": "The most specific parameter for evaluating intrahepatic cholestasis in cat:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Conjugated bilirubin"
+    },
+    {
+     "letter": "B",
+     "text": "Unconjugated bilirubin"
+    },
+    {
+     "letter": "D",
+     "text": "GGT"
+    }
+   ],
+   "answer": "GGT",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "Anemia developed in copper-deficient Cows is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hemolytic anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hemorrhagic anemia"
+    },
+    {
+     "letter": "C",
+     "text": "Aplastic anemia"
+    },
+    {
+     "letter": "D",
+     "text": "IDA"
+    }
+   ],
+   "answer": "IDA",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 13,
+   "question": "The metabolic pathway maintains flexibility and deformability of RBCs:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hexose-Monophosphate"
+    },
+    {
+     "letter": "B",
+     "text": "Embden-Meyerhof"
+    },
+    {
+     "letter": "C",
+     "text": "Leubering-Rappaport"
+    },
+    {
+     "letter": "D",
+     "text": "Methemoglobin reductase"
+    }
+   ],
+   "answer": "Embden-Meyerhof",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "What is your expectation for ESR test result?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Decreased"
+    },
+    {
+     "letter": "B",
+     "text": "Increased"
+    },
+    {
+     "letter": "C",
+     "text": "Normal"
+    },
+    {
+     "letter": "D",
+     "text": "Variable"
+    }
+   ],
+   "answer": "Increased",
+   "answer_letter": "B",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 2,
+   "question": "This disorder could be associated with the following abnormality:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Reticulocytosis"
+    },
+    {
+     "letter": "B",
+     "text": "Giant hypersegmented neutrophils"
+    },
+    {
+     "letter": "C",
+     "text": "Lymphopenia"
+    },
+    {
+     "letter": "D",
+     "text": "Toxic neutrophil"
+    }
+   ],
+   "answer": "Toxic neutrophil",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 3,
+   "question": "The most significant serum parameter increased in this disorder is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "TIBC"
+    },
+    {
+     "letter": "B",
+     "text": "Homocysteine"
+    },
+    {
+     "letter": "C",
+     "text": "Hemosiderin"
+    },
+    {
+     "letter": "D",
+     "text": "Ferritin"
+    }
+   ],
+   "answer": "Ferritin",
+   "answer_letter": "D",
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 2,
+   "question": "Normocytic Normochromic anemia observed in recent acute blood loss and anemia of chronic disease. — True (T)",
+   "options": [],
+   "answer": "chronic disease. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 7,
+   "question": "Sickle cell anemia results from a point mutation in the a-globin chain of",
+   "options": [],
+   "answer": "hemoglobin. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 20,
+   "question": "Serum haptoglobin and hemopexin concentrations are reduced in intravascular",
+   "options": [],
+   "answer": "hemolysis. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 6,
+   "question": "OGTT is used to evaluate persistent hyperglycemia without glucosuria in cattle. — False”",
+   "options": [],
+   "answer": "6. OGTT is used to evaluate persistent hyperglycemia without glucosuria in cattle. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 5,
+   "question": "Urine urobilinogen is an accurate measure to differentiate hepatic from prehepatic",
+   "options": [],
+   "answer": "jaundice. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Myelodysplastic syndrome in dogs could be associated with hyposegmented",
+   "options": [],
+   "answer": "neutrophils. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 6,
+   "question": "Dog with chronic muscle disease may be associated with normal AST and elevated",
+   "options": [],
+   "answer": "CK. — False (F) 10. Bilirubinuria commonly occurs in dogs without hyperbilirubinemia. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "09",
+   "topic_n": 8,
+   "question": "Bilirubinuria commonly occurs in dogs without hyperbilirubinemia. —",
+   "options": [],
+   "answer": "11. Serum total bilirubin could be increased up to 10 mg/dl in anorexic horse. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 9,
+   "question": "Serum creatinine is more sensitive and more specific than BUN as a marker for renal",
+   "options": [],
+   "answer": "disease. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": 21,
+   "question": "The reason for appearing basophilic stippling in RBCs is the significant reduction of",
+   "options": [],
+   "answer": "P5P. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 9,
+   "question": "Increased glucose tolerance can be seen with hyperadrenocorticism. — False (F)",
+   "options": [],
+   "answer": "14. Increased glucose tolerance can be seen with hyperadrenocorticism. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Dog with traumatic myopathy may be associated with elevated LDH5 and CK3. — True",
+   "options": [],
+   "answer": "15. Dog with traumatic myopathy may be associated with elevated LDH5 and CK3. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": 6,
+   "question": "IAT is used for detecting neonatal isoerythrolysis in foals. —- False (F)",
+   "options": [],
+   "answer": "16. IAT is used for detecting neonatal isoerythrolysis in foals. —- False (F) 17. Release of neutrophils from bone marrow is orderly and age related. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 4,
+   "question": "Release of neutrophils from bone marrow is orderly and age related. —",
+   "options": [],
+   "answer": null,
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 9,
+   "question": "Basophilia could be reported in hyperlipemia and mast cell tumor. — True (T)",
+   "options": [],
+   "answer": "18. Basophilia could be reported in hyperlipemia and mast cell tumor. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": 2,
+   "question": "TLI is an accurate parameter for evaluating pancreatic disease more than pancreatic insufficiency. — False (F)",
+   "options": [],
+   "answer": "insufficiency. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": 2,
+   "question": "Urea reabsorption may reach 70% in dehydrated dogs. — True (T)",
+   "options": [],
+   "answer": "20. Urea reabsorption may reach 70% in dehydrated dogs. — True (T) 21. Left shift does not occur in the extreme early and late phase of infection. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "05",
+   "topic_n": 6,
+   "question": "Pelger-Huet anomaly is an inherited disorder characterized by hyposegmentation of",
+   "options": [],
+   "answer": "neutrophil. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "07",
+   "topic_n": 2,
+   "question": "Nephrosis may result in a rapid increase in serum GGT activity. — False (F)",
+   "options": [],
+   "answer": "25. Nephrosis may result in a rapid increase in serum GGT activity. — False (F)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 16,
+   "question": "2, 3 Diphosphoglycerate normally increases in anemic animals. — True (T)",
+   "options": [],
+   "answer": "26. 2, 3 Diphosphoglycerate normally increases in anemic animals. — True (T)",
+   "answer_letter": null,
+   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  }
+ ]
+}
