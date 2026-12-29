@@ -7659,11 +7659,12 @@
    "n": 1,
    "question": "The diagnostic dose of Dexamethasone in Steroid Suppression Test in a dog weighing 40 Kg is:",
    "options": [
-    "15mg",
-    "10mg",
-    "50mg"
+    "15 mg",
+    "10 mg",
+    "50 mg",
+    "40 mg"
    ],
-   "answer": "40mg"
+   "answer": "40 mg"
   },
   {
    "n": 2,
@@ -7671,7 +7672,8 @@
    "options": [
     "Weight loss",
     "Hyperactivity",
-    "Polyuria"
+    "Polyuria",
+    "Lethargy"
    ],
    "answer": "Lethargy"
   },
@@ -7681,7 +7683,8 @@
    "options": [
     "Alopecia",
     "Rabies",
-    "Cryptococcosis"
+    "Cryptococcosis",
+    "Canine Distemper"
    ],
    "answer": "Canine Distemper"
   },
@@ -7689,9 +7692,10 @@
    "n": 4,
    "question": "The common metabolic disease in lactating bitches is:",
    "options": [
-    "Cushings",
-    "Addisons crisis",
-    "Chronic Addisons"
+    "Cushing's",
+    "Addison's crisis",
+    "Eclampsia",
+    "Chronic Addison's"
    ],
    "answer": "Eclampsia"
   },
@@ -7710,6 +7714,7 @@
    "options": [
     "Digoxin",
     "Lasix",
+    "Histacure",
     "Quinacrine"
    ],
    "answer": "Histacure"
@@ -7719,20 +7724,22 @@
    "question": "Deoxycortone pivalate is used as:",
    "options": [
     "Glucocorticoid",
+    "Long-acting mineralocorticoid",
     "ACTH inhibitor",
     "Antibiotic"
    ],
-   "answer": "lLong-acting mineralocorticoid"
+   "answer": "Long-acting mineralocorticoid"
   },
   {
    "n": 8,
    "question": "Eosinopenia and lymphopenia are characteristic laboratory findings of:",
    "options": [
+    "Cushing's syndrome",
     "Phaeochromocytoma",
     "Diabetes",
-    "Addisons disease"
+    "Addison's disease"
    ],
-   "answer": "Cushings syndrome"
+   "answer": "Cushing's syndrome"
   },
   {
    "n": 9,
@@ -7747,19 +7754,20 @@
    "n": 10,
    "question": "In dogs, the most common age for Cushing's syndrome onset is:",
    "options": [
-    "4years and older",
+    "4 years and older",
     "Less than 1 year",
     "2 years",
     "Over 15 years"
    ],
-   "answer": "4years and older"
+   "answer": "4 years and older"
   },
   {
    "n": 11,
    "question": "A dog showing rat tail appearance likely has:",
    "options": [
     "Hyperparathyroidism",
-    "Diabetes mellitusHypothyroidism",
+    "Diabetes mellitus",
+    "Hypothyroidism",
     "Addison's disease"
    ],
    "answer": "Hypothyroidism"
@@ -7770,9 +7778,10 @@
    "options": [
     "Hyperparathyroidism",
     "Phaeochromocytoma",
-    "Cushings syndrome"
+    "Chronic Addison's disease",
+    "Cushing's syndrome"
    ],
-   "answer": "Chronic Addisons disease"
+   "answer": "Chronic Addison's disease"
   },
   {
    "n": 13,
@@ -7787,16 +7796,18 @@
    "n": 14,
    "question": "Severe cases of urticaria that do not respond to antihistamines require:",
    "options": [
-    "it B1 therapy",
+    "Vit B1 therapy",
+    "Calcium therapy",
     "Magnesium therapy",
     "Potassium therapy"
    ],
-   "answer": "Magnesium therapy"
+   "answer": "Calcium therapy"
   },
   {
    "n": 15,
    "question": "Facial hyperostosis in young animals is one sign of:",
    "options": [
+    "Autonomous HPTH",
     "Hyperparathyroidism",
     "RS-HPTH",
     "NS-HPTH"
@@ -7809,7 +7820,8 @@
    "options": [
     "Thyroiditis",
     "Hyperthyroidism",
-    "Hypothyroidism"
+    "Hypothyroidism",
+    "Goiter"
    ],
    "answer": "Goiter"
   },
@@ -7819,7 +7831,8 @@
    "options": [
     "Decrease",
     "Fluctuate",
-    "Increase"
+    "Increase",
+    "Unchanged"
    ],
    "answer": "Unchanged"
   },
@@ -7845,6 +7858,7 @@
    "n": 20,
    "question": "Puppy Pyoderma (Impetigo) is one of the superficial bacterial infections in the skin classified according to skin lesion to:",
    "options": [
+    "Deep (Superficial & deep)",
     "Painful",
     "Cracked",
     "Surface"
@@ -7855,6 +7869,8 @@
    "n": 21,
    "question": "Which of the following is NOT a symptom of Cushing's syndrome?",
    "options": [
+    "Weight loss",
+    "Polyuria and polydipsia",
     "Pot-bellied abdomen",
     "Polyphagia"
    ],
@@ -7865,8 +7881,8 @@
    "question": "Eczema Nasi of Dogs is treated mainly by:",
    "options": [
     "Heart Gard Plus",
-    ". Anthelminthic drug",
-    ". Antiviral drug",
+    "Anthelminthic drug",
+    "Antiviral drug",
     "Sun-screening drug"
    ],
    "answer": "Sun-screening drug"
@@ -7876,7 +7892,7 @@
    "question": "Rickets and nutritional secondary hyperparathyroidism have identical biochemical findings.",
    "options": [
     "False",
-    "True gp). 17 MG + BNG"
+    "True"
    ],
    "answer": "False"
   },
@@ -7884,11 +7900,12 @@
    "n": 24,
    "question": "Hyponatremia and hyperkalemia occur in:",
    "options": [
-    "Cushings disease",
+    "Cushing's disease",
+    "Addison's disease",
     "Phaeochromocytoma",
     "Dwarfism"
    ],
-   "answer": "Cushings disease"
+   "answer": "Addison's disease"
   },
   {
    "n": 25,
@@ -7896,6 +7913,7 @@
    "options": [
     "Pug",
     "Boxer",
+    "Golden Retriever",
     "Bulldog"
    ],
    "answer": "Golden Retriever"
@@ -7906,6 +7924,7 @@
    "options": [
     "%PCV",
     "Level of circulating thyroid hormones",
+    "Hypercholesterolemia",
     "Anemia"
    ],
    "answer": "Hypercholesterolemia"
@@ -7923,11 +7942,10 @@
    "n": 28,
    "question": "Hypothyroidism may result in hypercholesterolemia.",
    "options": [
-    "Hyperglycemia",
-    "Hypoglycemia",
-    "Hypocholesterolemia"
+    "True",
+    "False"
    ],
-   "answer": "Hypocholesterolemia"
+   "answer": "True"
   },
   {
    "n": 29,
@@ -7935,7 +7953,8 @@
    "options": [
     "Abnormal composition of pericardial fluid",
     "Amount of pericardial fluid",
-    "Narrowing of the heart chambers"
+    "Narrowing of the heart chambers",
+    "Sclerosing of the jugular vein"
    ],
    "answer": "Sclerosing of the jugular vein"
   },
@@ -7962,10 +7981,11 @@
    "question": "In the differential diagnosis of polyuria, which condition is characterized by urine with a high specific gravity (1.035-1.060)?",
    "options": [
     "Psychogenic Polydipsia",
+    "Diabetes Mellitus",
     "Diabetes Insipidus",
     "Chronic Nephritis"
    ],
-   "answer": "Diabetes Insipidus"
+   "answer": "Diabetes Mellitus"
   },
   {
    "n": 33,
@@ -7973,28 +7993,32 @@
    "options": [
     "Diuretics",
     "ACE inhibitor",
+    "Vasoconstrictor drugs",
     "Antiarrhythmic drugs"
    ],
-   "answer": "asoconstrictor drugs"
+   "answer": "Vasoconstrictor drugs"
   },
   {
    "n": 34,
    "question": "The most common cause of simple goiter is:",
    "options": [
     "Thyroiditis",
-    "Neoplasm"
+    "Neoplasm",
+    "Congenital",
+    "Iodine deficiency"
    ],
-   "answer": "Congenitallodine deficiency"
+   "answer": "Iodine deficiency"
   },
   {
    "n": 35,
    "question": "Hypothyroidism occurs more commonly in the following breed:",
    "options": [
     "German Shepherd",
+    "Doberman Pinscher",
     "Labrador Retriever",
     "Bulldog"
    ],
-   "answer": "lodine deficiency"
+   "answer": "Doberman Pinscher"
   },
   {
    "n": 36,
@@ -8011,9 +8035,10 @@
    "options": [
     "Antihistaminic agent",
     "Antidiabetic agent",
-    "Antitumor agent"
+    "Antitumor agent",
+    "Antithyroid agent"
    ],
-   "answer": "Antitumor agent"
+   "answer": "Antithyroid agent"
   },
   {
    "n": 38,
@@ -8021,19 +8046,21 @@
    "options": [
     "1.5 unit/Kg B.W",
     "0.5 unit/Kg B.W",
-    "2 unit/Kg B.W"
+    "2 unit/Kg B.W",
+    "1 unit/Kg B.W"
    ],
-   "answer": "1.5 unit/Kg B.W"
+   "answer": "1 unit/Kg B.W"
   },
   {
    "n": 39,
    "question": "Percussion of the heart area in case of myocarditis indicates:",
    "options": [
-    ". Increase area of tympanic sound after the 6th rib",
-    ". Increase area of resonant sound after the 6th rib Y_ Increase area of dull sound after the 6th rib",
-    ". Increase area of vesicular sound after the 6th rib"
+    "Increase area of tympanic sound after the 6th rib",
+    "Increase area of resonant sound after the 6th rib",
+    "Increase area of dull sound after the 6th rib",
+    "Increase area of vesicular sound after the 6th rib"
    ],
-   "answer": ". Increase area of vesicular sound after the 6th rib"
+   "answer": "Increase area of dull sound after the 6th rib"
   },
   {
    "n": 40,
@@ -8049,6 +8076,7 @@
    "question": "Chronic endocarditis in elderly dogs can be diagnosed by the following signs except:",
    "options": [
     "Difficult breathing",
+    "LCHF",
     "Cyanosed M.M",
     "Arrhythmic pulse rate"
    ],
@@ -8099,7 +8127,8 @@
    "options": [
     "Tolbutamide",
     "Glucagon",
-    "Chlorpropamide"
+    "Chlorpropamide",
+    "Metformin (Glucophage®)"
    ],
    "answer": "Metformin (Glucophage®)"
   },
@@ -8136,7 +8165,8 @@
    "options": [
     "Thyroxanil",
     "Liothyronine",
-    "Lugols solution"
+    "Lugol's solution",
+    "Levo-thyroxine sodium"
    ],
    "answer": "Levo-thyroxine sodium"
   },
@@ -8155,7 +8185,8 @@
    "options": [
     "Canine water Diabetes",
     "Canine Diabetes Mellitus",
-    "PituitarDwarfism"
+    "Hyperthyroidism",
+    "Pituitary Dwarfism"
    ],
    "answer": "Hyperthyroidism"
   },
@@ -8172,19 +8203,22 @@
    "n": 54,
    "question": "All of the following signs indicate heart affections except:",
    "options": [
-    "PalerM.M",
-    "Moist cough"
+    "Paler M.M",
+    "Moist cough",
+    "Hot extremities",
+    "Hind limb paralysis",
+    "Abdominal edema"
    ],
-   "answer": "Moist coughHot extremities"
+   "answer": "Hot extremities"
   },
   {
    "n": 55,
    "question": "Intravenous fluid therapy is used to treat heart diseases, with special precautions in cases of edema.",
    "options": [
     "False",
-    "True ppz MG"
+    "True"
    ],
-   "answer": "True ppz MG"
+   "answer": "True"
   },
   {
    "n": 56,
