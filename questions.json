@@ -8498,12 +8498,6 @@
   },
   {
    "n": 83,
-   "question": "oung cats look like they are old, as their skin becomes very thin and their hair is weaker and falls out in some areas, curling ear tips. This cat may suffer",
-   "options": [],
-   "answer": ""
-  },
-  {
-   "n": 84,
    "question": "Alopecia is a skin condition that appears as complete hair loss at birth, due to:",
    "options": [
     "Hormonal disorder",
@@ -8514,7 +8508,7 @@
    "answer": "Hereditary cause"
   },
   {
-   "n": 85,
+   "n": 84,
    "question": "Thiazide diuretics is a drug of choice in treatment",
    "options": [
     "True",
@@ -8523,7 +8517,7 @@
    "answer": "False"
   },
   {
-   "n": 86,
+   "n": 85,
    "question": "Hyperthyroidism is more common in young",
    "options": [
     "True",
@@ -8532,7 +8526,7 @@
    "answer": "False"
   },
   {
-   "n": 87,
+   "n": 86,
    "question": "Hypothyroidism may result in:",
    "options": [
     "Hyperglycemia",
@@ -8543,7 +8537,7 @@
    "answer": "Hypercholesterolemia"
   },
   {
-   "n": 88,
+   "n": 87,
    "question": "Feline hyperthyroidism usually affects cats aged:",
    "options": [
     "1 year",
@@ -8554,7 +8548,7 @@
    "answer": "7 years or older"
   },
   {
-   "n": 89,
+   "n": 88,
    "question": "The cause of Inter-digital Dermatitis in dogs may Staphylococcus infection",
    "options": [
     "Calcium deficiency",
@@ -8565,67 +8559,93 @@
    "answer": "Zinc deficiency"
   },
   {
-   "n": 90,
+   "n": 89,
    "question": "A classic sign of congenital hypothyroidism is:",
    "options": [
     "Alopecia only",
+    "Dwarfism",
     "Gigantism",
     "Goiter absence"
    ],
    "answer": "Dwarfism"
   },
   {
-   "n": 91,
+   "n": 90,
    "question": "The main complaint of a puppy owner that feeds on cow milk is that his pet suffers from itching, wheals on skin free of hair, sometimes swelling and redness of",
    "options": [
     "Alopecia",
     "Moist eczema",
-    "Paw pad hyperkeratosis"
+    "Paw pad hyperkeratosis",
+    "Milk rash"
    ],
    "answer": "Milk rash"
   },
   {
-   "n": 92,
+   "n": 91,
    "question": "Estrogen therapy should be stopped before cortisol ©. It affects glucose levels",
    "options": [
     "It alters blood sodium",
     "It decreases ACTH",
+    "It increases cortisol-binding globulin",
     "It affects glucose levels"
    ],
-   "answer": "it increases cortisol-binding globulin"
+   "answer": "It increases cortisol-binding globulin"
   },
   {
-   "n": 93,
+   "n": 92,
    "question": "Dermatologic signs of hypothyroidism include:",
-   "options": [],
+   "options": [
+    "Macules and hematosis",
+    "Pruritus only",
+    "Alopecia only",
+    "Alopecia and hyperpigmentation"
+   ],
    "answer": "Alopecia and hyperpigmentation"
   },
   {
-   "n": 94,
+   "n": 93,
    "question": "The main drug used for feline hyperthyroidism is:",
-   "options": [],
+   "options": [
+    "Cortisone",
+    "ACTH",
+    "Methimazole",
+    "Levo-thyroxine"
+   ],
    "answer": "Methimazole"
   },
   {
-   "n": 95,
+   "n": 94,
    "question": "The confirmatory diagnostic test for Addison's Blood pressure measurement",
-   "options": [],
+   "options": [
+    "ACTH stimulation test",
+    "Blood pressure measurement",
+    "Liver enzyme test",
+    "Blood glucose test"
+   ],
    "answer": "ACTH stimulation test"
   },
   {
-   "n": 96,
+   "n": 95,
    "question": "A dog showing bilateral symmetrical alopecia and pot-bellied appearance likely has:",
-   "options": [],
+   "options": [
+    "Diabetes mellitus",
+    "Addison's disease",
+    "Cushing's syndrome",
+    "Hypothyroidism"
+   ],
    "answer": "Cushing's syndrome"
   },
   {
-   "n": 97,
+   "n": 96,
    "question": "Juvenile Pyoderma is infection of the hair follicle and sebaceous glands and recorded as a zoonotic",
-   "options": [],
+   "options": [
+    "False",
+    "True"
+   ],
    "answer": "True"
   },
   {
-   "n": 98,
+   "n": 97,
    "question": "Methimazole increases thyroid hormone secretion.",
    "options": [
     "True",
@@ -8634,37 +8654,40 @@
    "answer": "False"
   },
   {
-   "n": 99,
+   "n": 98,
    "question": "Hives is a skin disorder classified according to the Simple & complicated hives",
    "options": [
     "Simple & complicated hives",
     "Acute & chronic hives",
-    "Mild & Dangerous hives"
+    "Mild & Dangerous hives",
+    "Exogenous & Endogenous hives"
    ],
    "answer": "Exogenous & Endogenous hives"
   },
   {
-   "n": 100,
+   "n": 99,
    "question": "Recurrent pyoderma or otitis externa are seen in",
    "options": [
-    "Addisons crisis",
-    "Cushings syndrome",
+    "Addison's crisis",
+    "Hypothyroidism",
+    "Cushing's syndrome",
     "Hyperthyroidism"
    ],
-   "answer": "Hyperthyroidism"
+   "answer": "Hypothyroidism"
   },
   {
-   "n": 101,
+   "n": 100,
    "question": "Eczema Nasi of Dogs is a congenital disease that",
    "options": [
     "Mastiff dogs",
     "American Bulldogs",
+    "Collie dogs",
     "German Shepherds"
    ],
    "answer": "Collie dogs"
   },
   {
-   "n": 102,
+   "n": 101,
    "question": "In queen cats, the skin problems associated with Cushing's syndrome are primarily caused by:",
    "options": [
     "Oxytocin drugs",
@@ -8674,7 +8697,7 @@
    "answer": "Testosterone drugs"
   },
   {
-   "n": 103,
+   "n": 102,
    "question": "Mitotane is used in treatment of:",
    "options": [
     "Diabetes mellitus",
@@ -8684,7 +8707,7 @@
    "answer": "Hypoadrenocorticism"
   },
   {
-   "n": 104,
+   "n": 103,
    "question": "Most of Cushing's syndrome is pituitary dependent.",
    "options": [
     "True",
@@ -8693,7 +8716,7 @@
    "answer": "True"
   },
   {
-   "n": 105,
+   "n": 104,
    "question": "Levo-thyroxine sodium is a replacement therapy",
    "options": [
     "ACTH suppression",
@@ -8703,7 +8726,7 @@
    "answer": "T3 deficiency"
   },
   {
-   "n": 106,
+   "n": 105,
    "question": "Eclampsia is a condition of hypercalcemia during",
    "options": [
     "True",
@@ -8712,7 +8735,7 @@
    "answer": "False"
   },
   {
-   "n": 107,
+   "n": 106,
    "question": "All of the following are signs of acute interstitial nephritis except",
    "options": [
     "omiting",
@@ -8723,7 +8746,7 @@
    "answer": "Polyuria"
   },
   {
-   "n": 108,
+   "n": 107,
    "question": "Greyhound breed dogs are more susceptible to",
    "options": [
     "Addison disease",
@@ -8734,7 +8757,7 @@
    "answer": "Tonsillitis"
   },
   {
-   "n": 109,
+   "n": 108,
    "question": "Right heart failure is characterized clinically by",
    "options": [
     "Systemic venous congestion",
@@ -8745,7 +8768,7 @@
    "answer": "Systemic venous congestion"
   },
   {
-   "n": 110,
+   "n": 109,
    "question": "critorhexidine 3% is one treatment of",
    "options": [
     "Eczema",
@@ -8756,7 +8779,7 @@
    "answer": "Blackheads"
   },
   {
-   "n": 111,
+   "n": 110,
    "question": "Bronchodilator that stimulates the release of cAMP",
    "options": [
     "Beta 2 agonists",
@@ -8767,7 +8790,7 @@
    "answer": "Beta 2 agonists"
   },
   {
-   "n": 112,
+   "n": 111,
    "question": "Drug that is not indicated in the treatment of moist cough",
    "options": [
     "Antitussive",
@@ -8778,7 +8801,7 @@
    "answer": "Antitussive"
   },
   {
-   "n": 113,
+   "n": 112,
    "question": "Male dog takes bitch's posture during urination in case of",
    "options": [
     "Interstitial nephritis",
@@ -8789,7 +8812,7 @@
    "answer": "Cystitis"
   },
   {
-   "n": 114,
+   "n": 113,
    "question": "All of the following are used in the treatment of feline heart disease (heartworm) except",
    "options": [
     "Levamisole",
@@ -8800,7 +8823,7 @@
    "answer": "lvermectin"
   },
   {
-   "n": 115,
+   "n": 114,
    "question": "The gum is congested, edematous and easily bled in case stomatitis",
    "options": [
     "Ulcerative",
@@ -8811,7 +8834,7 @@
    "answer": "Ulceromembranous"
   },
   {
-   "n": 116,
+   "n": 115,
    "question": "47 Loss of house-breaking habits is associated with",
    "options": [
     "Urinarincontinence",
@@ -8822,7 +8845,7 @@
    "answer": "Urinarincontinence"
   },
   {
-   "n": 117,
+   "n": 116,
    "question": "Chronic nephritis can be a cause of",
    "options": [
     "Anemia",
@@ -8833,7 +8856,7 @@
    "answer": "Eczema"
   },
   {
-   "n": 118,
+   "n": 117,
    "question": "Continuous high fever with short frequent cough are seen in case of",
    "options": [
     "Feline asthma",
@@ -8844,7 +8867,7 @@
    "answer": "Tonsillitis"
   },
   {
-   "n": 119,
+   "n": 118,
    "question": "All of the following are used in the treatment of congestive heart failure except ....",
    "options": [
     "ACE inhibitors",
@@ -8855,7 +8878,7 @@
    "answer": "Bronchoconstrictors"
   },
   {
-   "n": 120,
+   "n": 119,
    "question": "Avilin® VET is one treatment of",
    "options": [
     "Enteritis",
@@ -8866,7 +8889,7 @@
    "answer": "Eczema"
   },
   {
-   "n": 121,
+   "n": 120,
    "question": "Glycerin is included in the treatment of",
    "options": [
     "Gastritis",
@@ -8877,7 +8900,7 @@
    "answer": "Megacolon"
   },
   {
-   "n": 122,
+   "n": 121,
    "question": "4 Application of Terracortile® ointment is one treatment Mes",
    "options": [
     "Collie nose",
@@ -8888,7 +8911,7 @@
    "answer": "Collie nose"
   },
   {
-   "n": 123,
+   "n": 122,
    "question": "Hyper-pigmented alopecia is one symptom of",
    "options": [
     "Pyoderma",
@@ -8899,7 +8922,7 @@
    "answer": "Dwarfism"
   },
   {
-   "n": 124,
+   "n": 123,
    "question": "House dust mite is included in the occurrence of",
    "options": [
     "Gastritis",
@@ -8910,7 +8933,7 @@
    "answer": "Feline asthma"
   },
   {
-   "n": 125,
+   "n": 124,
    "question": "Polyuria with normal urine is seen in case of",
    "options": [
     "DM",
@@ -8921,7 +8944,7 @@
    "answer": "DI"
   },
   {
-   "n": 126,
+   "n": 125,
    "question": "Tetanus may lead to",
    "options": [
     "Hyperparathyroidism",
@@ -8932,7 +8955,7 @@
    "answer": "Megaesophagus"
   },
   {
-   "n": 127,
+   "n": 126,
    "question": "Specific treatment of cystitis is done through the administration of",
    "options": [
     "Antibiotic",
@@ -8943,7 +8966,7 @@
    "answer": "Antibiotic"
   },
   {
-   "n": 128,
+   "n": 127,
    "question": "Perineal hernia [ d6rrp€t J Hypokalemia “iY 24. Chlorthalidone is used in treatment of",
    "options": [
     "DM",
@@ -8954,7 +8977,7 @@
    "answer": "DI"
   },
   {
-   "n": 129,
+   "n": 128,
    "question": "Tracheal collapse is caused due to",
    "options": [
     "Deficient innervation of the muscles",
@@ -8965,7 +8988,7 @@
    "answer": "Deficient innervation of the muscles"
   },
   {
-   "n": 130,
+   "n": 129,
    "question": "Dalmatian breed dogs are more susceptible to",
    "options": [
     "Interstitial nephritis",
@@ -8976,7 +8999,7 @@
    "answer": "Urolithiasis"
   },
   {
-   "n": 131,
+   "n": 130,
    "question": "Which of the following is an incurable disease",
    "options": [
     "CHF",
@@ -8987,7 +9010,7 @@
    "answer": "CHF"
   },
   {
-   "n": 132,
+   "n": 131,
    "question": "The cardinal sign of gastritis is",
    "options": [
     "omiting",
@@ -8998,7 +9021,7 @@
    "answer": "omiting"
   },
   {
-   "n": 133,
+   "n": 132,
    "question": "a! Phaeochromocytoma is a predisposing factor for",
    "options": [
     "Addisons disease",
@@ -9009,7 +9032,7 @@
    "answer": "DM"
   },
   {
-   "n": 134,
+   "n": 133,
    "question": "Ambroxol is .... agent",
    "options": [
     "Bronchodilator",
@@ -9020,7 +9043,7 @@
    "answer": "Mucolytic"
   },
   {
-   "n": 135,
+   "n": 134,
    "question": "The range of dog's urine specific gravity in diabetes mellitus is",
    "options": [
     "1.015 - 1.025",
@@ -9031,7 +9054,7 @@
    "answer": "1.040 - 1.060"
   },
   {
-   "n": 136,
+   "n": 135,
    "question": "The pathogenesis of feline asthma includes",
    "options": [
     "Relaxation of smooth muscles that cause hypertrophy",
@@ -9042,7 +9065,7 @@
    "answer": "High mucus secretion"
   },
   {
-   "n": 137,
+   "n": 136,
    "question": "In diabetes mellitus the ECG pattern indicates",
    "options": [
     "Depressed P wave",
@@ -9053,7 +9076,7 @@
    "answer": "Depressed T wave"
   },
   {
-   "n": 138,
+   "n": 137,
    "question": "Levoxyl at an initial total daily dose of 0.1 mg/4.5 kg is used in treatment of",
    "options": [
     "Dl",
@@ -9064,7 +9087,7 @@
    "answer": "Goiter"
   },
   {
-   "n": 139,
+   "n": 138,
    "question": "4] Ratio between forced expiratory volume 1 / forced ec capacity is more than 80% in case of",
    "options": [
     "Pulmonaredema",
@@ -9075,7 +9098,7 @@
    "answer": "Pulmonaredema"
   },
   {
-   "n": 140,
+   "n": 139,
    "question": "Methimazole is a drug of choice for treatment of",
    "options": [
     "Goiter",
@@ -9086,7 +9109,7 @@
    "answer": "Hyperthyroidism"
   },
   {
-   "n": 141,
+   "n": 140,
    "question": "The autonomous type of hyperparathyroidism is marked",
    "options": [
     "Hyperkalemia",
@@ -9097,7 +9120,7 @@
    "answer": "Hypercalcemia"
   },
   {
-   "n": 142,
+   "n": 141,
    "question": "Aspiration pneumonia may occur due to",
    "options": [
     "Enteritis",
@@ -9108,7 +9131,7 @@
    "answer": "Megaesophagus"
   },
   {
-   "n": 143,
+   "n": 142,
    "question": "Cushing syndrome predisposes to",
    "options": [
     "Goiter",
@@ -9119,7 +9142,7 @@
    "answer": "DM"
   },
   {
-   "n": 144,
+   "n": 143,
    "question": "Short Synacthen Test is used for diagnosis of",
    "options": [
     "Addison syndrome",
@@ -9130,7 +9153,7 @@
    "answer": "Addison syndrome"
   },
   {
-   "n": 145,
+   "n": 144,
    "question": "4d Feline asthma in chronic phase is characterized clinically:",
    "options": [
     "Wheezing sound",
@@ -9141,7 +9164,7 @@
    "answer": "Wheezing sound"
   },
   {
-   "n": 146,
+   "n": 145,
    "question": "The dose (mg/kg) of Cortisol Sodium Succinate in treatment of acute Addison disease is",
    "options": [
     "5",
@@ -9152,7 +9175,7 @@
    "answer": "7"
   },
   {
-   "n": 147,
+   "n": 146,
    "question": "All of the following are administered in the treatment of gastritis except",
    "options": [
     "H2 blocker",
@@ -9163,7 +9186,7 @@
    "answer": "Steroidal anti-inflammatory"
   },
   {
-   "n": 148,
+   "n": 147,
    "question": "Ectopic ureter may lead to",
    "options": [
     "Urinarincontinence",
@@ -9174,7 +9197,7 @@
    "answer": "Urinarincontinence"
   },
   {
-   "n": 149,
+   "n": 148,
    "question": "Endo-parasites might be a cause of",
    "options": [
     "Gastric ulcer",
@@ -9185,7 +9208,7 @@
    "answer": "Allergic bronchitis"
   },
   {
-   "n": 150,
+   "n": 149,
    "question": "Af The potent anti-inflammatory that is used in the ie treatment of feline asthma",
    "options": [
     "Dexamethasone",
@@ -9196,7 +9219,7 @@
    "answer": "Dexamethasone"
   },
   {
-   "n": 151,
+   "n": 150,
    "question": "Vitamin of urolithiasis",
    "options": [
     "B",
@@ -9207,7 +9230,7 @@
    "answer": "B"
   },
   {
-   "n": 152,
+   "n": 151,
    "question": "Steroid Suppression Test is used for diagnosis of",
    "options": [
     "DM",
@@ -9218,7 +9241,7 @@
    "answer": "Hyperparathyroidism"
   },
   {
-   "n": 153,
+   "n": 152,
    "question": "X-ray diagnosis of stomach in case of gastritis revealed",
    "options": [
     "Uniform coarse mucosal surface",
@@ -9229,7 +9252,7 @@
    "answer": "Large shaped folds, wide mucosal surface"
   },
   {
-   "n": 154,
+   "n": 153,
    "question": "Gastric ulcer is characterized clinically by",
    "options": [
     "omitus contains food",
@@ -9240,7 +9263,7 @@
    "answer": "Pale MM"
   },
   {
-   "n": 155,
+   "n": 154,
    "question": "Darkening of the skin is one clinical sign of",
    "options": [
     "Cushing syndrome",
@@ -9251,7 +9274,7 @@
    "answer": "Cushing syndrome"
   },
   {
-   "n": 156,
+   "n": 155,
    "question": "4 Loss of cough reflex is a predisposing factor of “Ss",
    "options": [
     "GDV",
@@ -9262,7 +9285,7 @@
    "answer": "Pneumonia"
   },
   {
-   "n": 157,
+   "n": 156,
    "question": "Nidus formation of urolithiasis is associated with",
    "options": [
     "Hypervitaminosis A",
@@ -9273,7 +9296,7 @@
    "answer": "High estrogen level"
   },
   {
-   "n": 158,
+   "n": 157,
    "question": "DO roxnennn disease is rare in dogs and cats younger than 6 months",
    "options": [
     "Megaesophagus",
@@ -9284,7 +9307,7 @@
    "answer": "Gastric dilatation volvulus"
   },
   {
-   "n": 159,
+   "n": 158,
    "question": "Pot-belly is one clinical sign of",
    "options": [
     "Cushing syndrome",
@@ -9295,7 +9318,7 @@
    "answer": "Cushing syndrome"
   },
   {
-   "n": 160,
+   "n": 159,
    "question": "5B. was.00: stone is more common in dogs",
    "options": [
     "Triple phosphate",
@@ -9306,7 +9329,7 @@
    "answer": "Triple phosphate"
   },
   {
-   "n": 161,
+   "n": 160,
    "question": "gl Rapid deep breathing in enteritis is due to",
    "options": [
     "Muscular weakness",
@@ -9317,7 +9340,7 @@
    "answer": "Acidosis"
   },
   {
-   "n": 162,
+   "n": 161,
    "question": "The dose (mg/kg) of Prednisolone in treatment of chronic Addison disease is",
    "options": [
     "0.5",
@@ -9328,7 +9351,7 @@
    "answer": "0.5"
   },
   {
-   "n": 163,
+   "n": 162,
    "question": "Pneumonia is characterized by",
    "options": [
     "Cyanosed MM",
@@ -9339,7 +9362,7 @@
    "answer": "Rales sound"
   },
   {
-   "n": 164,
+   "n": 163,
    "question": "Phenobarbital is a predisposing factor for",
    "options": [
     "Addison syndrome",
@@ -9350,7 +9373,7 @@
    "answer": "DM"
   },
   {
-   "n": 165,
+   "n": 164,
    "question": "ellow stained vomitus is indicative of",
    "options": [
     "Gastritis",
@@ -9361,7 +9384,7 @@
    "answer": "Intestinal obstruction"
   },
   {
-   "n": 166,
+   "n": 165,
    "question": "Vasopressin response test is a diagnostic test for",
    "options": [
     "DM",
@@ -9372,7 +9395,7 @@
    "answer": "DI"
   },
   {
-   "n": 167,
+   "n": 166,
    "question": "el Predisposing factors of feline asthma may include",
    "options": [
     "Recurrent respiratorinfection",
@@ -9383,7 +9406,7 @@
    "answer": "Recurrent respiratorinfection"
   },
   {
-   "n": 168,
+   "n": 167,
    "question": "Cats with heart failure show mucus membrane",
    "options": [
     "Pale",
@@ -9394,7 +9417,7 @@
    "answer": "Cyanosed"
   },
   {
-   "n": 169,
+   "n": 168,
    "question": "An inflammation of the epidermal layer is clinically called",
    "options": [
     "Chin acne",
@@ -9405,7 +9428,7 @@
    "answer": "Eczema"
   },
   {
-   "n": 170,
+   "n": 169,
    "question": "Magnesium sulphate is a life-saving drug in case of",
    "options": [
     "Gastritis",
@@ -9416,7 +9439,7 @@
    "answer": "Feline asthma"
   },
   {
-   "n": 171,
+   "n": 170,
    "question": "Inter-digital acne can occur in",
    "options": [
     "Puppies",
@@ -9427,7 +9450,7 @@
    "answer": "Old dogs"
   },
   {
-   "n": 172,
+   "n": 171,
    "question": "41 Diarrhea with subnormal body temperature occurs aul tees",
    "options": [
     "Physical",
@@ -9438,7 +9461,7 @@
    "answer": "Chemical"
   },
   {
-   "n": 173,
+   "n": 172,
    "question": "All of the following are signs of urolithiasis except",
    "options": [
     "Severe abdominal pain",
@@ -9449,7 +9472,7 @@
    "answer": "Hemoglobinuria"
   },
   {
-   "n": 174,
+   "n": 173,
    "question": "Lemon bath is one treatment of",
    "options": [
     "Summer dermatitis",
@@ -9460,7 +9483,7 @@
    "answer": "Summer dermatitis"
   },
   {
-   "n": 175,
+   "n": 174,
    "question": "Aminophylline is agent",
    "options": [
     "Mucolytic",
@@ -9471,7 +9494,7 @@
    "answer": "Bronchodilator"
   },
   {
-   "n": 176,
+   "n": 175,
    "question": "Boxer dogs are more susceptible to",
    "options": [
     "Cushing syndrome",
@@ -9482,7 +9505,7 @@
    "answer": "Cushing syndrome"
   },
   {
-   "n": 177,
+   "n": 176,
    "question": "Young cats look like they are old, as their skin becomes very thin and their hair is weaker and falls out in some areas, curling ear tips. This cat may suffer from:",
    "options": [
     "Hypo-adrenocorticism",
@@ -9493,8 +9516,26 @@
    "answer": "Cushing syndrome"
   },
   {
-   "n": 178,
+   "n": 177,
    "question": "Hyperthyroidism is more common in young puppies.",
+   "options": [
+    "False",
+    "True"
+   ],
+   "answer": "False"
+  },
+  {
+   "n": 178,
+   "question": "Antiparasitic shampoo is one of the main medications used to treat Cat Chin Acne because it helps dry the skin and remove excess sebum secreted.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False"
+  },
+  {
+   "n": 179,
+   "question": "Disorder of follicular melanocytosis in cat chin leads to Cat Chin Acne (blackhead spots).",
    "options": [
     "False",
     "True"
