@@ -1,7 +1,7 @@
 {
  "site": "https://wamr4455-prog.github.io/lectures/",
- "count": 375,
- "answered": 312,
+ "count": 320,
+ "answered": 318,
  "questions": [
   {
    "lecture": "03",
@@ -218,7 +218,7 @@
     },
     {
      "letter": "B",
-     "text": "Erythrocytosis with leukocytosis with low EPO and normal PaQ>."
+     "text": "Erythrocytosis with leukocytosis with low EPO and normal PaO2."
     },
     {
      "letter": "C",
@@ -229,7 +229,7 @@
      "text": "Erythrocytosis with leukocytosis, with high EPO and high PaO>."
     }
    ],
-   "answer": "Erythrocytosis with leukocytosis with low EPO and normal PaQ>.",
+   "answer": "Erythrocytosis with leukocytosis with low EPO and normal PaO2.",
    "answer_letter": "B",
    "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
   },
@@ -426,7 +426,7 @@
     },
     {
      "letter": "B",
-     "text": "lron deficiency anemia"
+     "text": "Iron deficiency anemia"
     },
     {
      "letter": "C",
@@ -437,7 +437,7 @@
      "text": "Hypothermia"
     }
    ],
-   "answer": "lron deficiency anemia",
+   "answer": "Iron deficiency anemia",
    "answer_letter": "B",
    "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
   },
@@ -470,7 +470,7 @@
   {
    "lecture": "03",
    "topic_n": 5,
-   "question": "The following induces hypercalcemia via increased bone resorption EXCEPT? IV. Analyze the following case (20 marks) 9 year-old female beagle dog presented to clinic with lethargy, and pale mucous membranes. The owner reported that his dog had episodes of weakness and occult blood in feces over the past 2 months. The erythrogram revealed PCV 25% (37-55), Hb 8.8 g/dl (12-17), RBC count 3.25 x 10%/ul (5.5—8), reticulocytes 500/ul (O-60,000), total protein 5.2 g/dl (6-8). a) Calculate the red cell indices and identify the morphologic classification of this anemia if you know that the reference ranges for MCV is (82-90 fl) and MCHC is ¢ MCH = (Hb x 10) / RBC = (8.8 x 10) / 3.25 = 27.08 pg ¢ Morphologic Classification: Microcytic hypochromic anemia b) Interpret the hematological findings in accordance of the history and find the © Low/normal reticulocyte count (500/ul) indicates non-regenerative anemia. © Decreased total protein (5.2 g/dl) indicates hypoproteinemia (consistent with external blood ¢« Expected Disorder: Chronic Blood Loss Anemia (secondary to chronic GI bleeding evidenced by occult blood in feces over 2 months) that has progressed to Iron Deficiency Anemia (IDA) c) Mention the expected biochemical findings that can provide a confirmation? ¢ Decreased serum iron concentration. ¢ Decreased serum ferritin. ¢ Increased Total lron-Binding Capacity (TIBC). ¢« Decreased transferrin saturation (%). ¢ Increased soluble transferrin receptor (STfR) and free erythrocyte protoporphyrin.",
+   "question": "The following induces hypercalcemia via increased bone resorption EXCEPT? IV. Analyze the following case (20 marks) 9 year-old female beagle dog presented to clinic with lethargy, and pale mucous membranes. The owner reported that his dog had episodes of weakness and occult blood in feces over the past 2 months. The erythrogram revealed PCV 25% (37-55), Hb 8.8 g/dl (12-17), RBC count 3.25 x 10%/ul (5.5—8), reticulocytes 500/ul (O-60,000), total protein 5.2 g/dl (6-8). a) Calculate the red cell indices and identify the morphologic classification of this anemia if you know that the reference ranges for MCV is (82-90 fl) and MCHC is ¢ MCH = (Hb x 10) / RBC = (8.8 x 10) / 3.25 = 27.08 pg ¢ Morphologic Classification: Microcytic hypochromic anemia b) Interpret the hematological findings in accordance of the history and find the © Low/normal reticulocyte count (500/ul) indicates non-regenerative anemia. © Decreased total protein (5.2 g/dl) indicates hypoproteinemia (consistent with external blood ¢« Expected Disorder: Chronic Blood Loss Anemia (secondary to chronic GI bleeding evidenced by occult blood in feces over 2 months) that has progressed to Iron Deficiency Anemia (IDA) c) Mention the expected biochemical findings that can provide a confirmation? ¢ Decreased serum iron concentration. ¢ Decreased serum ferritin. ¢ Increased Total Iron-Binding Capacity (TIBC). ¢« Decreased transferrin saturation (%). ¢ Increased soluble transferrin receptor (STfR) and free erythrocyte protoporphyrin.",
    "options": [
     {
      "letter": "A",
@@ -1724,18 +1724,27 @@
   {
    "lecture": "01",
    "topic_n": 12,
-   "question": "Some animals like cats their RBCs lack central pallor. — True (T)",
-   "options": [],
-   "answer": "1. Some animals like cats their RBCs lack central pallor. — True (T)",
-   "answer_letter": null,
+   "question": "Some animals like cats their RBCs lack central pallor.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "02",
    "topic_n": 22,
-   "question": "Pyridoxine deficiency is associated with low MCV and low ALT activity. — True (T)",
+   "question": "Pyridoxine deficiency is associated with low MCV and low ALT activity.",
    "options": [],
-   "answer": "2. Pyridoxine deficiency is associated with low MCV and low ALT activity. — True (T)",
+   "answer": "2. Pyridoxine deficiency is associated with low MCV and low ALT activity.",
    "answer_letter": null,
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
@@ -1743,180 +1752,333 @@
    "lecture": "01",
    "topic_n": 20,
    "question": "Serum haptoglobin and hemopexin concentrations are reduced in extravascular hemolysis.",
-   "options": [],
-   "answer": "— False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "05",
    "topic_n": 8,
    "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species except",
-   "options": [],
-   "answer": "cattle. — True (T)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "02",
    "topic_n": 3,
    "question": "Myelodysplastic syndrome in dogs could be associated with hypersegmented neutrophils.",
-   "options": [],
-   "answer": "— False (F) 6. Poikilocytosis can be seen as a normal feature in the blood of sheep. — False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "02",
    "topic_n": 16,
-   "question": "Poikilocytosis can be seen as a normal feature in the blood of sheep. —",
-   "options": [],
-   "answer": null,
-   "answer_letter": null,
+   "question": "Poikilocytosis can be seen as a normal feature in the blood of sheep.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "10",
    "topic_n": 9,
-   "question": "Creatinine is more specific than BUN to reflect changes in GFR. — ‘True (T)",
-   "options": [],
-   "answer": "7. Creatinine is more specific than BUN to reflect changes in GFR. — True (T)",
-   "answer_letter": null,
+   "question": "Creatinine is more specific than BUN to reflect changes in GFR.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "09",
    "topic_n": 9,
-   "question": "Stool stercobilinogen is an accurate measure to differentiate hepatic jaundice from post hepatic jaundice. — False (F)",
-   "options": [],
-   "answer": "hepatic jaundice. — False (F)",
-   "answer_letter": null,
+   "question": "Stool stercobilinogen is an accurate measure to differentiate hepatic jaundice from post hepatic jaundice.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "09",
    "topic_n": 8,
-   "question": "Bilirubinuria occasionally occur in cattle without hyperbilirubinemia. — True (T)",
+   "question": "Bilirubinuria occasionally occur in cattle without hyperbilirubinemia.",
    "options": [],
-   "answer": "9. Bilirubinuria occasionally occur in cattle without hyperbilirubinemia. — True (T)",
+   "answer": "9. Bilirubinuria occasionally occur in cattle without hyperbilirubinemia.",
    "answer_letter": null,
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "05",
    "topic_n": 9,
-   "question": "Right shift does not occur in the late phase of infection. — False (F)",
+   "question": "Right shift does not occur in the late phase of infection.",
    "options": [],
-   "answer": "10. Right shift does not occur in the late phase of infection. — False (F) 11. The ALT enzyme is usually increased in IMHA. — True (T)",
+   "answer": "10. Right shift does not occur in the late phase of infection. — False (F) 11. The ALT enzyme is usually increased in IMHA.",
    "answer_letter": null,
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 2,
-   "question": "The ALT enzyme is usually increased in IMHA. —",
-   "options": [],
-   "answer": null,
-   "answer_letter": null,
+   "question": "The ALT enzyme is usually increased in IMHA.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 6,
-   "question": "Dog with chronic muscle disease may be associated with normal CK and elevated GOT. —",
-   "options": [],
-   "answer": "True (T)",
-   "answer_letter": null,
+   "question": "Dog with chronic muscle disease may be associated with normal CK and elevated GOT.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "01",
    "topic_n": 9,
-   "question": "Release of segmented cells from bone marrow is orderly and age related. — True (T)",
+   "question": "Release of segmented cells from bone marrow is orderly and age related.",
    "options": [],
-   "answer": "13. Release of segmented cells from bone marrow is orderly and age related. — True (T)",
+   "answer": "13. Release of segmented cells from bone marrow is orderly and age related.",
    "answer_letter": null,
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "01",
    "topic_n": 8,
-   "question": "RDW increased in early IDA due to presence of reticulocytes. — False (F)",
-   "options": [],
-   "answer": "14. RDW increased in early IDA due to presence of reticulocytes. — False (F)",
-   "answer_letter": null,
+   "question": "RDW increased in early IDA due to presence of reticulocytes.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "04",
    "topic_n": 3,
-   "question": "Hemosiderin is a stable form of iron store that only found in tissues. — True (T)",
-   "options": [],
-   "answer": "15. Hemosiderin is a stable form of iron store that only found in tissues. — True (T)",
-   "answer_letter": null,
+   "question": "Hemosiderin is a stable form of iron store that only found in tissues.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "02",
    "topic_n": 21,
    "question": "The reason for appearing basophilic stippling in RBCs is the significant reduction of P5P.",
-   "options": [],
-   "answer": "— False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "03",
    "topic_n": 6,
-   "question": "The cause of spherocytosis can be detected by performing IAT. — False (F)",
-   "options": [],
-   "answer": "17. The cause of spherocytosis can be detected by performing IAT. — False (F)",
-   "answer_letter": null,
+   "question": "The cause of spherocytosis can be detected by performing IAT.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 6,
-   "question": "Acute renal failure associated with increase of amylase and lipase but not affect TLI. —",
-   "options": [],
-   "answer": "False (F)",
-   "answer_letter": null,
+   "question": "Acute renal failure associated with increase of amylase and lipase but not affect TLI.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "06a",
    "topic_n": 3,
-   "question": "Cat tends to have more pronounced shift leukocytosis than other animals. — True (T)",
-   "options": [],
-   "answer": "19. Cat tends to have more pronounced shift leukocytosis than other animals. — True (T)",
-   "answer_letter": null,
+   "question": "Cat tends to have more pronounced shift leukocytosis than other animals.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 6,
-   "question": "Elevated LDH can be used as a biochemical evidence of RBC turnover. — True (T)",
-   "options": [],
-   "answer": "20. Elevated LDH can be used as a biochemical evidence of RBC turnover. — True (T)",
-   "answer_letter": null,
+   "question": "Elevated LDH can be used as a biochemical evidence of RBC turnover.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "05",
    "topic_n": 6,
    "question": "Pseudopelger-Huet anomaly is inherited disorder characterized by hyposegmentation of",
-   "options": [],
-   "answer": "neutrophil. — False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 2,
-   "question": "Hemolysis inhibits the activity of amylase enzyme. — False (F)",
-   "options": [],
-   "answer": "22. Hemolysis inhibits the activity of amylase enzyme. — False (F)",
-   "answer_letter": null,
+   "question": "Hemolysis inhibits the activity of amylase enzyme.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
@@ -1924,17 +2086,26 @@
    "topic_n": 5,
    "question": "Toxic neutrophil and left shift are considered hall marks of acute inflammation. — ‘True",
    "options": [],
-   "answer": "23. Toxic neutrophil and left shift are considered hall marks of acute inflammation. — True (T)",
+   "answer": "23. Toxic neutrophil and left shift are considered hall marks of acute inflammation.",
    "answer_letter": null,
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "08",
    "topic_n": 8,
-   "question": "Glucagon is secreted from alpha cells of islets of Langerhans in response to hyperglycemia. — False (F)",
-   "options": [],
-   "answer": "hyperglycemia. — False (F)",
-   "answer_letter": null,
+   "question": "Glucagon is secreted from alpha cells of islets of Langerhans in response to hyperglycemia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
@@ -1942,26 +2113,44 @@
    "topic_n": 2,
    "question": "Nephrosis may results in a rapid increase in serum GGT activity. — False (F)_",
    "options": [],
-   "answer": "25. Nephrosis may results in a rapid increase in serum GGT activity. — False (F) 26. 2, 3 Diphosphoglycerate normally increased in animals live at high altitude. — True (T)",
+   "answer": "25. Nephrosis may results in a rapid increase in serum GGT activity. — False (F) 26. 2, 3 Diphosphoglycerate normally increased in animals live at high altitude.",
    "answer_letter": null,
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 2,
-   "question": "2, 3 Diphosphoglycerate normally increased in animals live at high altitude. —",
-   "options": [],
-   "answer": null,
-   "answer_letter": null,
+   "question": "2, 3 Diphosphoglycerate normally increased in animals live at high altitude.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "02",
    "topic_n": 10,
-   "question": "EPO deficiency can lead to decreased MCHC. — False (F)",
-   "options": [],
-   "answer": "27. EPO deficiency can lead to decreased MCHC. — False (F)",
-   "answer_letter": null,
+   "question": "EPO deficiency can lead to decreased MCHC.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
@@ -1986,8 +2175,8 @@
      "text": "Echinocytes"
     }
    ],
-   "answer": "Target cells",
-   "answer_letter": "C",
+   "answer": "Echinocytes",
+   "answer_letter": "D",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
   {
@@ -2118,8 +2307,8 @@
      "text": "Methemoglobin reductase pathway"
     }
    ],
-   "answer": "Embden-Meyerhof pathway",
-   "answer_letter": "B",
+   "answer": "Methemoglobin reductase pathway",
+   "answer_letter": "D",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
   {
@@ -2343,7 +2532,7 @@
   {
    "lecture": "10",
    "topic_n": 3,
-   "question": "Aserum creatinine of 6.0 mg/dl will be matched with the following laboratory",
+   "question": "A serum creatinine of 6.0 mg/dl will be matched with the following laboratory",
    "options": [
     {
      "letter": "A",
@@ -2871,7 +3060,7 @@
     },
     {
      "letter": "B",
-     "text": "lron deficiency anemia"
+     "text": "Iron deficiency anemia"
     },
     {
      "letter": "C",
@@ -2882,7 +3071,7 @@
      "text": "Leukemia"
     }
    ],
-   "answer": "lron deficiency anemia",
+   "answer": "Iron deficiency anemia",
    "answer_letter": "B",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
@@ -3157,7 +3346,7 @@
     },
     {
      "letter": "B",
-     "text": "Erythrocytosis with leukocytosis with low EPO and normal PaQ>."
+     "text": "Erythrocytosis with leukocytosis with low EPO and normal PaO2."
     },
     {
      "letter": "C",
@@ -3168,7 +3357,7 @@
      "text": "Erythrocytosis with leukocytosis, with high EPO and high PaO>."
     }
    ],
-   "answer": "Erythrocytosis with leukocytosis with low EPO and normal PaQ>.",
+   "answer": "Erythrocytosis with leukocytosis with low EPO and normal PaO2.",
    "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
@@ -3227,90 +3416,162 @@
   {
    "lecture": "05",
    "topic_n": 4,
-   "question": "Release of segmented cells from storage pool is orderly and age related. — True (T)",
-   "options": [],
-   "answer": "1. Release of segmented cells from storage pool is orderly and age related. — True (T)",
-   "answer_letter": null,
+   "question": "Release of segmented cells from storage pool is orderly and age related.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
   {
    "lecture": "03",
    "topic_n": 6,
-   "question": "Macrocytosis occurs in horse suffering from hemolytic anemia. — True (T)",
+   "question": "Macrocytosis occurs in horse suffering from hemolytic anemia.",
    "options": [],
-   "answer": "2. Macrocytosis occurs in horse suffering from hemolytic anemia. — True (T)",
+   "answer": "2. Macrocytosis occurs in horse suffering from hemolytic anemia.",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
   {
    "lecture": "04",
    "topic_n": 4,
-   "question": "Measuring serum iron is considered the best biochemical marker for IDA. — False (F)",
-   "options": [],
-   "answer": "3. Measuring serum iron is considered the best biochemical marker for IDA. — False (F)",
-   "answer_letter": null,
+   "question": "Measuring serum iron is considered the best biochemical marker for IDA.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
   {
    "lecture": "06a",
    "topic_n": 1,
    "question": "Equines have a most pronounced physiologic leukocytosis than other species. — False”",
-   "options": [],
-   "answer": "4. Equines have a most pronounced physiologic leukocytosis than other species. — False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
   {
    "lecture": "03",
    "topic_n": 6,
    "question": "Cats are more susceptible to be affected with HB-hemolytic anemia due to containing less",
-   "options": [],
-   "answer": "G6PD. — False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
   {
    "lecture": "05",
    "topic_n": 7,
-   "question": "Toxic granulation observed when there is severe pneumonia. — True (T)",
-   "options": [],
-   "answer": "6. Toxic granulation observed when there is severe pneumonia. — True (T) 7. Life span of neutrophil in tissue is 10 hours in average. — False (F)",
-   "answer_letter": null,
+   "question": "Toxic granulation observed when there is severe pneumonia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
   {
    "lecture": "01",
    "topic_n": null,
-   "question": "Life span of neutrophil in tissue is 10 hours in average. —",
-   "options": [],
-   "answer": null,
-   "answer_letter": null,
+   "question": "Life span of neutrophil in tissue is 10 hours in average.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
   {
    "lecture": "03",
    "topic_n": 3,
-   "question": "Pseudo-macrocytosis results from reticulocytosis in response to hemolysis. — True (T)",
-   "options": [],
-   "answer": "8. Pseudo-macrocytosis results from reticulocytosis in response to hemolysis. — True (T)",
-   "answer_letter": null,
+   "question": "Pseudo-macrocytosis results from reticulocytosis in response to hemolysis.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
   {
    "lecture": "01",
    "topic_n": 7,
-   "question": "Normocytic normochromic anemia occurs when there is depression of erythropoiesis. —",
-   "options": [],
-   "answer": "True (T)",
-   "answer_letter": null,
+   "question": "Normocytic normochromic anemia occurs when there is depression of erythropoiesis.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
   {
    "lecture": "01",
    "topic_n": 9,
-   "question": "All reticulocytes are polychromatophilic erythrocytes but not all polychromatic are reticulocytes. — False (F)",
+   "question": "All reticulocytes are polychromatophilic erythrocytes but not all polychromatic are reticulocytes.",
    "options": [],
-   "answer": "reticulocytes. — False (F)",
+   "answer": "reticulocytes.",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
@@ -5534,15 +5795,24 @@
    "lecture": "08",
    "topic_n": 8,
    "question": "Glucagon stimulate glycogenolysis by conversion of muscle and liver glycogen to glucose.",
-   "options": [],
-   "answer": "— False (B)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "06b",
    "topic_n": 2,
-   "question": "Thrombocytopenia could be seen in dog with severe hepatitis. —",
+   "question": "Thrombocytopenia could be seen in dog with severe hepatitis.",
    "options": [],
    "answer": null,
    "answer_letter": null,
@@ -5561,45 +5831,90 @@
    "lecture": "05",
    "topic_n": 8,
    "question": "Left shift does not occur in the extreme early and late phase of infection. — True (A)",
-   "options": [],
-   "answer": "7. Left shift does not occur in the extreme early and late phase of infection. — True (A)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 2,
    "question": "Hemolysis inhibits the activity of lipase enzyme. — True (A)",
-   "options": [],
-   "answer": "8. Hemolysis inhibits the activity of lipase enzyme. — True (A)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 6,
    "question": "Dog with chronic muscle disease may be associated with elevated GOT and normal CK3.",
-   "options": [],
-   "answer": "— True (A)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "01",
    "topic_n": null,
    "question": "Bovine milk fever accompanied with hypophosphatemia, hypocalcemia and hypoglycemia.",
-   "options": [],
-   "answer": "— False (B)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "03",
    "topic_n": 5,
    "question": "RDW increased in the first 24 hours of severe bleeding diathesis due to presence of",
-   "options": [],
-   "answer": "reticulocytes. — False (B)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
@@ -5614,7 +5929,7 @@
   {
    "lecture": "05",
    "topic_n": 4,
-   "question": "Release of segmented cells from storage pool is orderly and age related. —",
+   "question": "Release of segmented cells from storage pool is orderly and age related.",
    "options": [],
    "answer": null,
    "answer_letter": null,
@@ -5633,45 +5948,90 @@
    "lecture": "06a",
    "topic_n": 4,
    "question": "Cat tends to have more pronounced stress leukocytosis than other animals. — False (B)",
-   "options": [],
-   "answer": "15. Cat tends to have more pronounced stress leukocytosis than other animals. — False (B)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "08",
    "topic_n": 9,
    "question": "Hypokalemia and hypocalcemia could be seen in metabolic alkalosis and",
-   "options": [],
-   "answer": "hyperadrenocorticism. — True (A) 17. Serum total bilirubin could be increased up to 10 mg/dl in anorexic horse. — True (A)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "09",
    "topic_n": 3,
-   "question": "Serum total bilirubin could be increased up to 10 mg/dl in anorexic horse. —",
-   "options": [],
-   "answer": null,
-   "answer_letter": null,
+   "question": "Serum total bilirubin could be increased up to 10 mg/dl in anorexic horse.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "05",
    "topic_n": 7,
    "question": "Pseudopelger-Huet anomaly is inherited case cause hyposegmentation of neutrophil in",
-   "options": [],
-   "answer": "cattle. — False (B)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "01",
    "topic_n": null,
    "question": "Serum myoglobin and LDH5 activities increase in greater proportion following skeletal",
-   "options": [],
-   "answer": "muscle injury. — True (A)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
@@ -5695,19 +6055,37 @@
   {
    "lecture": "02",
    "topic_n": null,
-   "question": "Myelodysplastic syndrome could be associate with hypersegmented neutrophils. —",
-   "options": [],
-   "answer": "False (B)",
-   "answer_letter": null,
+   "question": "Myelodysplastic syndrome could be associate with hypersegmented neutrophils.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "09",
    "topic_n": 9,
    "question": "Bilirubinuria in cattle indicates hepatic jaundice. — False (B)",
-   "options": [],
-   "answer": "23. Bilirubinuria in cattle indicates hepatic jaundice. — False (B)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
@@ -6433,677 +6811,344 @@
   {
    "lecture": "03",
    "topic_n": 2,
-   "question": "Normocytic Normochromic anemia observed in recent acute blood loss and anemia of chronic disease. — True (T)",
-   "options": [],
-   "answer": "chronic disease. — True (T)",
-   "answer_letter": null,
+   "question": "Normocytic Normochromic anemia observed in recent acute blood loss and anemia of chronic disease.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "01",
    "topic_n": 7,
    "question": "Sickle cell anemia results from a point mutation in the a-globin chain of",
-   "options": [],
-   "answer": "hemoglobin. — False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "01",
    "topic_n": 20,
    "question": "Serum haptoglobin and hemopexin concentrations are reduced in intravascular",
-   "options": [],
-   "answer": "hemolysis. — True (T)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "08",
    "topic_n": 6,
    "question": "OGTT is used to evaluate persistent hyperglycemia without glucosuria in cattle. — False”",
-   "options": [],
-   "answer": "6. OGTT is used to evaluate persistent hyperglycemia without glucosuria in cattle. — False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "09",
    "topic_n": 5,
    "question": "Urine urobilinogen is an accurate measure to differentiate hepatic from prehepatic",
-   "options": [],
-   "answer": "jaundice. — False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 2,
    "question": "Myelodysplastic syndrome in dogs could be associated with hyposegmented",
-   "options": [],
-   "answer": "neutrophils. — True (T)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 6,
    "question": "Dog with chronic muscle disease may be associated with normal AST and elevated",
-   "options": [],
-   "answer": "CK. — False (F) 10. Bilirubinuria commonly occurs in dogs without hyperbilirubinemia. — True (T)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "09",
    "topic_n": 8,
-   "question": "Bilirubinuria commonly occurs in dogs without hyperbilirubinemia. —",
-   "options": [],
-   "answer": "11. Serum total bilirubin could be increased up to 10 mg/dl in anorexic horse. — True (T)",
-   "answer_letter": null,
+   "question": "Bilirubinuria commonly occurs in dogs without hyperbilirubinemia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "10",
    "topic_n": 9,
    "question": "Serum creatinine is more sensitive and more specific than BUN as a marker for renal",
-   "options": [],
-   "answer": "disease. — False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "02",
    "topic_n": 21,
    "question": "The reason for appearing basophilic stippling in RBCs is the significant reduction of",
-   "options": [],
-   "answer": "P5P. — False (F)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "08",
    "topic_n": 9,
-   "question": "Increased glucose tolerance can be seen with hyperadrenocorticism. — False (F)",
-   "options": [],
-   "answer": "14. Increased glucose tolerance can be seen with hyperadrenocorticism. — False (F)",
-   "answer_letter": null,
+   "question": "Increased glucose tolerance can be seen with hyperadrenocorticism.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 2,
    "question": "Dog with traumatic myopathy may be associated with elevated LDH5 and CK3. — True",
-   "options": [],
-   "answer": "15. Dog with traumatic myopathy may be associated with elevated LDH5 and CK3. — True (T)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "03",
    "topic_n": 6,
-   "question": "IAT is used for detecting neonatal isoerythrolysis in foals. —- False (F)",
-   "options": [],
-   "answer": "16. IAT is used for detecting neonatal isoerythrolysis in foals. —- False (F) 17. Release of neutrophils from bone marrow is orderly and age related. — True (T)",
-   "answer_letter": null,
+   "question": "IAT is used for detecting neonatal isoerythrolysis in foals.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "01",
    "topic_n": 4,
-   "question": "Release of neutrophils from bone marrow is orderly and age related. —",
-   "options": [],
-   "answer": null,
-   "answer_letter": null,
+   "question": "Release of neutrophils from bone marrow is orderly and age related.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "08",
    "topic_n": 9,
-   "question": "Basophilia could be reported in hyperlipemia and mast cell tumor. — True (T)",
+   "question": "Basophilia could be reported in hyperlipemia and mast cell tumor.",
    "options": [],
-   "answer": "18. Basophilia could be reported in hyperlipemia and mast cell tumor. — True (T)",
+   "answer": "18. Basophilia could be reported in hyperlipemia and mast cell tumor.",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "08",
    "topic_n": 2,
-   "question": "TLI is an accurate parameter for evaluating pancreatic disease more than pancreatic insufficiency. — False (F)",
-   "options": [],
-   "answer": "insufficiency. — False (F)",
-   "answer_letter": null,
+   "question": "TLI is an accurate parameter for evaluating pancreatic disease more than pancreatic insufficiency.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "10",
    "topic_n": 2,
-   "question": "Urea reabsorption may reach 70% in dehydrated dogs. — True (T)",
-   "options": [],
-   "answer": "20. Urea reabsorption may reach 70% in dehydrated dogs. — True (T) 21. Left shift does not occur in the extreme early and late phase of infection. — True (T)",
-   "answer_letter": null,
+   "question": "Urea reabsorption may reach 70% in dehydrated dogs.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "05",
    "topic_n": 6,
    "question": "Pelger-Huet anomaly is an inherited disorder characterized by hyposegmentation of",
-   "options": [],
-   "answer": "neutrophil. — True (T)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "07",
    "topic_n": 2,
-   "question": "Nephrosis may result in a rapid increase in serum GGT activity. — False (F)",
-   "options": [],
-   "answer": "25. Nephrosis may result in a rapid increase in serum GGT activity. — False (F)",
-   "answer_letter": null,
+   "question": "Nephrosis may result in a rapid increase in serum GGT activity.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
    "lecture": "01",
    "topic_n": 16,
-   "question": "2, 3 Diphosphoglycerate normally increases in anemic animals. — True (T)",
+   "question": "2, 3 Diphosphoglycerate normally increases in anemic animals.",
    "options": [],
-   "answer": "26. 2, 3 Diphosphoglycerate normally increases in anemic animals. — True (T)",
+   "answer": "26. 2, 3 Diphosphoglycerate normally increases in anemic animals.",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 4,
-   "question": "Which breed of dog is noted in the text to have a predisposition for Pituitary Dwarfism as an autosomal",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 7,
-   "question": "Prolonged use of phenol and Dettol soap causes",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 6,
-   "question": "Which of the following diseases is a zoonotic disease caused mainly by the abscess of Staphylococcus aureus in the deepest layer of the skin?",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 6,
-   "question": "There are many natural organic remedies to such as the following except:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 4,
-   "question": "The primary function of the Thymosin hormone, produced by the Thymus gland in an adult dog, is to stimulate the activity of which cells? ©. Alpha cells of the Pancreas",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "09",
-   "topic_n": 3,
-   "question": "Summer Eczema is an inflammation of the epidermal layer of skin, classified according to lesion formation © Purulent & erythemic eczema © Nummular & lobular eczema",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 2,
-   "question": "Name the disorder of the posterior pituitary lobe that is characterized by obesity with hypoplasia of the",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 4,
-   "question": "Estrus period in bitches sometimes causes urticarial lesion classified as exogenous hives.",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 2,
-   "question": "Seborrheic shampoo is one of the main medications used to treat Cat Chin Acne because it helps dry the skin and remove excess sebum secreted.",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 2,
-   "question": "Chronic diseases such as nephritis and constipation, especially in the late stage, cause skin lesions such as dry and wet eczema.",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 2,
-   "question": "Surface pyoderma is a zoonotic disease caused mainly by Staphylococcus aureus.",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 6,
-   "question": "In cases of untreated Diabetes Insipidus, an affected dog compensates for the condition by drinking what minimum amount of water? © More than 50 mli/kg/24 hours © More than 100 ml/kg/24 hours © More than 500 mli/kg/24 hours",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 2,
-   "question": "Alopecia with hyperpigmentation is seen in case of:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 4,
-   "question": "Characterization of dry eczema is as follows: Y Drying and thickening of skin © Scratching and biting of the affected edematous skin © Copious discharge of serum which soaks the hair ©. Lesion is hot and painful",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 9,
-   "question": "Acromegaly in dogs is most commonly associated with the overproduction of Growth Hormone (GH) due v_ Increased progesterone secretion during diestrus © Deficiency of Somatostatin",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 6,
-   "question": "What is the treatment regimen (drug, dose rate, frequency, and duration) for Pituitary Dwarfism using Growth Hormone by administration of bovine, porcine, or human growth hormone at a dose rate of: © 0.1 1U/kg SC injection 3 times a week for 1-3 weeks © 0.1 IU/kg SC injection 2 times a week for 4-6 weeks Y 0.1 1U/kg SC injection 3 times a week for 4-6 weeks © 0.1 IU/kg SC injection 4 times a week for 4-6 weeks",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 2,
-   "question": "What is the expected result of a Vasopressin Response Test in a case of Central Diabetes Insipidus",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 2,
-   "question": "The therapeutic dose of vasopressin in oil in central type of DI, for a dog weighing 10 Kg is (0.25-2 U, IM, once or twice daily adjusted to response):",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 6,
-   "question": "Zinc sulphate is one of the drug elements important in treatment of a dog showing Inter-digital",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 3,
-   "question": "Quinacrine is one of the main medications used to treat nettle rash because it inhibits cell proliferation.",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 6,
-   "question": "Cat Chin Acne or Dirty Chin Syndrome may be",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 12,
-   "question": "A female cat with long-term control of the reproductive cycle suffers from a skin lesion due to taking the following medications:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 6,
-   "question": "Stinging nettle is one of the irritant plants causing",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 2,
-   "question": "Disorder of melanocytosis in cat chin leads to Cat Chin Acne (blackhead spots).",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 4,
-   "question": "Cushing's syndrome in cats has a cutaneous form",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 2,
-   "question": "Vasopressin response test is done by injection of aqueous vasopressin SC at a dose rate of:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 10,
-   "question": "Collie nose Eczema is a congenital abnormal reaction of skin to sunlight mostly in Milltown Old",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 4,
-   "question": "Young cats look like they are old, as their skin becomes very thin and their hair is weaker and falls out in some areas, curling ear tips. This cat may suffer",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "09",
-   "topic_n": 3,
-   "question": "Alopecia is a skin condition that appears as complete hair loss at birth, due to:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "01",
-   "topic_n": 2,
-   "question": "Thiazide diuretics is a drug of choice in treatment",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 4,
-   "question": "Hyperthyroidism is more common in young",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "02",
-   "topic_n": 17,
-   "question": "Hypothyroidism may result in:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 9,
-   "question": "Feline hyperthyroidism usually affects cats aged:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 6,
-   "question": "The cause of Inter-digital Dermatitis in dogs may © Staphylococcus infection",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": null,
-   "topic_n": null,
-   "question": "G",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "02",
-   "topic_n": 17,
-   "question": "A classic sign of congenital hypothyroidism is:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "02",
-   "topic_n": 3,
-   "question": "The main complaint of a puppy owner that feeds on cow milk is that his pet suffers from itching, wheals on skin free of hair, sometimes swelling and redness of",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 4,
-   "question": "Estrogen therapy should be stopped before cortisol ©. It affects glucose levels",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 2,
-   "question": "Antiparasitic shampoo is one of the main medications used to treat Cat Chin Acne because it helps dry the skin and remove excess sebum secreted.",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "02",
-   "topic_n": 17,
-   "question": "Dermatologic signs of hypothyroidism include:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 10,
-   "question": "The main drug used for feline hyperthyroidism is:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 3,
-   "question": "The confirmatory diagnostic test for Addison's © Blood pressure measurement",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 7,
-   "question": "A dog showing bilateral symmetrical alopecia and pot-bellied appearance likely has:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 4,
-   "question": "Juvenile Pyoderma is infection of the hair follicle and sebaceous glands and recorded as a zoonotic",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "10",
-   "topic_n": 7,
-   "question": "Methimazole increases thyroid hormone secretion.",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 10,
-   "question": "Hives is a skin disorder classified according to the © Simple & complicated hives",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 6,
-   "question": "Recurrent pyoderma or otitis externa are seen in",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 10,
-   "question": "Eczema Nasi of Dogs is a congenital disease that",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 2,
-   "question": "Disorder of follicular melanocytosis in cat chin leads to Cat Chin Acne (blackhead spots).",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": null,
-   "topic_n": null,
-   "question": "(",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 9,
-   "question": "In queen cats, the skin problems associated with Cushing's syndrome are primarily caused by:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 1,
-   "question": "Mitotane is used in treatment of:",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 10,
-   "question": "Most of Cushing's syndrome is pituitary dependent.",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 2,
-   "question": "Levo-thyroxine sodium is a replacement therapy",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 6,
-   "question": "Eclampsia is a condition of hypercalcemia during",
-   "options": [],
-   "answer": "",
-   "answer_letter": null,
-   "source_file": "صلي علي النبي.(1)-fc85359c.pdf"
   }
  ],
  "explain": [
@@ -7150,7 +7195,7 @@
  ],
  "other_subjects": [
   {
-   "n": 54,
+   "n": 1,
    "question": "The diagnostic dose of Dexamethasone in Steroid Suppression Test in a dog weighing 40 Kg is:",
    "options": [
     "Q 15mg",
@@ -7161,7 +7206,7 @@
    "answer": "40mg"
   },
   {
-   "n": 55,
+   "n": 2,
    "question": "The most common clinical sign of hypothyroidism is:",
    "options": [
     "Weight loss",
@@ -7172,7 +7217,7 @@
    "answer": "Lethargy"
   },
   {
-   "n": 56,
+   "n": 3,
    "question": "Paw pad hyperkeratosis characterizes some diseases such as:",
    "options": [
     "Alopecia",
@@ -7183,7 +7228,7 @@
    "answer": "Canine Distemper"
   },
   {
-   "n": 57,
+   "n": 4,
    "question": "The common metabolic disease in lactating bitches is:",
    "options": [
     "Cushing's",
@@ -7194,7 +7239,7 @@
    "answer": "Eclampsia"
   },
   {
-   "n": 58,
+   "n": 5,
    "question": "In advanced stage of Urticaria, the lesion may be found on the oral and nasal mucous membrane, conjunctiva, rectum and vagina beside neck, flanks, back and eyelids.",
    "options": [
     "False",
@@ -7203,7 +7248,7 @@
    "answer": "True"
   },
   {
-   "n": 59,
+   "n": 6,
    "question": "Hives can be treated with:",
    "options": [
     "Digoxin",
@@ -7214,7 +7259,7 @@
    "answer": "Histacure"
   },
   {
-   "n": 60,
+   "n": 7,
    "question": "Deoxycortone pivalate is used as:",
    "options": [
     "Glucocorticoid Y Long-acting mineralocorticoid",
@@ -7224,7 +7269,7 @@
    "answer": null
   },
   {
-   "n": 61,
+   "n": 8,
    "question": "Eosinopenia and lymphopenia are characteristic laboratory findings of:",
    "options": [
     "Cushing's syndrome",
@@ -7235,7 +7280,7 @@
    "answer": "Cushing's syndrome"
   },
   {
-   "n": 62,
+   "n": 9,
    "question": "Vitiligo is a congenital disease that rarely appears in cats.",
    "options": [
     "False",
@@ -7244,7 +7289,7 @@
    "answer": "True g)\\ vi KG + By NG"
   },
   {
-   "n": 63,
+   "n": 10,
    "question": "In dogs, the most common age for Cushing's syndrome onset is:",
    "options": [
     "4years and older",
@@ -7255,7 +7300,7 @@
    "answer": "4years and older"
   },
   {
-   "n": 64,
+   "n": 11,
    "question": "A dog showing rat tail appearance likely has:",
    "options": [
     "Hyperparathyroidism",
@@ -7265,7 +7310,7 @@
    "answer": null
   },
   {
-   "n": 65,
+   "n": 12,
    "question": "Fludrocortisone acetate is administered to treat:",
    "options": [
     "Hyperparathyroidism",
@@ -7275,7 +7320,7 @@
    "answer": null
   },
   {
-   "n": 66,
+   "n": 13,
    "question": "Eczema Nasi in dogs is a congenital skin disease that is more common in the winter and disappears during the summer.",
    "options": [
     "True",
@@ -7284,7 +7329,7 @@
    "answer": "False"
   },
   {
-   "n": 67,
+   "n": 14,
    "question": "Severe cases of urticaria that do not respond to antihistamines require:",
    "options": [
     "Vit B1 therapy",
@@ -7295,7 +7340,7 @@
    "answer": "Calcium therapy"
   },
   {
-   "n": 68,
+   "n": 15,
    "question": "Facial hyperostosis in young animals is one sign of:",
    "options": [
     "Autonomous HPTH",
@@ -7306,7 +7351,7 @@
    "answer": "Autonomous HPTH"
   },
   {
-   "n": 69,
+   "n": 16,
    "question": "Enlargement of the thyroid gland regardless of cause is called:",
    "options": [
     ". Thyroiditis",
@@ -7317,7 +7362,7 @@
    "answer": "Goiter"
   },
   {
-   "n": 70,
+   "n": 17,
    "question": "In P-HPT, calcium levels after dexamethasone injection:",
    "options": [
     "Decrease",
@@ -7328,7 +7373,7 @@
    "answer": "Unchanged"
   },
   {
-   "n": 71,
+   "n": 18,
    "question": "Mild normocytic, normochromic anemia is a lab diagnosis of hypothyroidism.",
    "options": [
     "True",
@@ -7337,7 +7382,7 @@
    "answer": "True"
   },
   {
-   "n": 72,
+   "n": 19,
    "question": "Cushing's syndrome in cats is caused due to prolonged injection of non-steroid medications to treat allergy condition.",
    "options": [
     "True",
@@ -7346,7 +7391,7 @@
    "answer": "False g)\\ 16 KG + By NG"
   },
   {
-   "n": 73,
+   "n": 20,
    "question": "Puppy Pyoderma (Impetigo) is one of the superficial bacterial infections in the skin classified according to skin lesion to:",
    "options": [
     "Y Deep (Superficial & deep)",
@@ -7357,7 +7402,7 @@
    "answer": "Y Deep (Superficial & deep)"
   },
   {
-   "n": 74,
+   "n": 21,
    "question": "Which of the following is NOT a symptom of Cushing's syndrome?",
    "options": [
     "Y Weight loss",
@@ -7368,7 +7413,7 @@
    "answer": "Y Weight loss"
   },
   {
-   "n": 75,
+   "n": 22,
    "question": "Eczema Nasi of Dogs is treated mainly by:",
    "options": [
     "Heart Gard Plus",
@@ -7379,7 +7424,7 @@
    "answer": "y Sun-screening drug"
   },
   {
-   "n": 76,
+   "n": 23,
    "question": "Rickets and nutritional secondary hyperparathyroidism have identical biochemical findings.",
    "options": [
     "False",
@@ -7388,7 +7433,7 @@
    "answer": "False"
   },
   {
-   "n": 77,
+   "n": 24,
    "question": "Hyponatremia and hyperkalemia occur in:",
    "options": [
     "Cushing's disease Y Addison's disease",
@@ -7398,7 +7443,7 @@
    "answer": null
   },
   {
-   "n": 78,
+   "n": 25,
    "question": "In hypothyroidism, the most commonly affected breeds include:",
    "options": [
     "Pug",
@@ -7408,7 +7453,7 @@
    "answer": null
   },
   {
-   "n": 79,
+   "n": 26,
    "question": "A characteristic laboratory finding in hypothyroidism follow-up treatment is:",
    "options": [
     "%PCV",
@@ -7418,7 +7463,7 @@
    "answer": null
   },
   {
-   "n": 80,
+   "n": 27,
    "question": "Pericardiocentesis is one of the diagnostic and treatment methods for pericardial effusion and does not pose any danger at all.",
    "options": [
     "True",
@@ -7427,7 +7472,7 @@
    "answer": "False"
   },
   {
-   "n": 81,
+   "n": 28,
    "question": "Hypothyroidism may result in hypercholesterolemia.",
    "options": [
     "True",
@@ -7436,7 +7481,7 @@
    "answer": "True"
   },
   {
-   "n": 82,
+   "n": 29,
    "question": "Cardiac ultrasound is used to diagnose pericardial effusion to detect all of the following except:",
    "options": [
     "Abnormal composition of pericardial fluid",
@@ -7446,7 +7491,7 @@
    "answer": null
   },
   {
-   "n": 83,
+   "n": 30,
    "question": "Endocarditis can be diagnosed by percussion of the heart area as it indicates an increase in the area of dullness till the 9th rib.",
    "options": [
     "False",
@@ -7455,7 +7500,7 @@
    "answer": "False"
   },
   {
-   "n": 84,
+   "n": 31,
    "question": "Treatment of cardiac diseases may involve monitoring the horse's heart over time and increasing exercise.",
    "options": [
     "True",
@@ -7464,7 +7509,7 @@
    "answer": "False"
   },
   {
-   "n": 85,
+   "n": 32,
    "question": "In the differential diagnosis of polyuria, which condition is characterized by urine with a high specific gravity (1.035-1.060)?",
    "options": [
     "Psychogenic Polydipsia Y Diabetes Mellitus",
@@ -7474,7 +7519,7 @@
    "answer": null
   },
   {
-   "n": 86,
+   "n": 33,
    "question": "Mainly routinely used drugs in cardiac diseases are all of the following except:",
    "options": [
     ". Diuretics",
@@ -7485,7 +7530,7 @@
    "answer": "Vasoconstrictor drugs"
   },
   {
-   "n": 87,
+   "n": 34,
    "question": "The most common cause of simple goiter is:",
    "options": [
     ". Thyroiditis",
@@ -7495,7 +7540,7 @@
    "answer": null
   },
   {
-   "n": 88,
+   "n": 35,
    "question": "Hypothyroidism occurs more commonly in the following breed:",
    "options": [
     "German Shepherd",
@@ -7506,7 +7551,7 @@
    "answer": "Doberman Pinscher"
   },
   {
-   "n": 89,
+   "n": 36,
    "question": "Cardiac cycle is represented by: a T wave (atria depolarization), a QRS complex (ventricular depolarization) and a P wave (ventricular repolarization).",
    "options": [
     "False",
@@ -7515,7 +7560,7 @@
    "answer": "False"
   },
   {
-   "n": 90,
+   "n": 37,
    "question": "Methimazole is used as:",
    "options": [
     ". Antihistaminic agent",
@@ -7525,7 +7570,7 @@
    "answer": null
   },
   {
-   "n": 91,
+   "n": 38,
    "question": "In severe diabetes mellitus, what is the specific dosage of soluble insulin used for treating ketoacidotic coma in a dog weighing more than 20 Kg?",
    "options": [
     "1.5 unit/Kg B.W",
@@ -7535,7 +7580,7 @@
    "answer": null
   },
   {
-   "n": 92,
+   "n": 39,
    "question": "Percussion of the heart area in case of myocarditis indicates:",
    "options": [
     ". Increase area of tympanic sound after the 6th rib",
@@ -7545,7 +7590,7 @@
    "answer": null
   },
   {
-   "n": 93,
+   "n": 40,
    "question": "Diabetes mellitus type | is common in dogs only.",
    "options": [
     "True",
@@ -7554,7 +7599,7 @@
    "answer": "False"
   },
   {
-   "n": 94,
+   "n": 41,
    "question": "Chronic endocarditis in elderly dogs can be diagnosed by the following signs except:",
    "options": [
     ". Difficult breathing",
@@ -7565,7 +7610,7 @@
    "answer": "LCHF"
   },
   {
-   "n": 95,
+   "n": 42,
    "question": "Forms of feline cardiomyopathy:",
    "options": [
     "Congestive & Hypotrophic form",
@@ -7576,7 +7621,7 @@
    "answer": "Congestive & Hypertrophic form"
   },
   {
-   "n": 96,
+   "n": 43,
    "question": "Diabetes Mellitus Type II (Insulin-independent) is documented to occur in both dogs and cats.",
    "options": [
     "False",
@@ -7586,7 +7631,7 @@
    "answer": "False"
   },
   {
-   "n": 97,
+   "n": 44,
    "question": "In cases of severe pericarditis, the duration of antibiotic treatment may be extended to 4-6 days as enough.",
    "options": [
     "False",
@@ -7595,7 +7640,7 @@
    "answer": "False"
   },
   {
-   "n": 98,
+   "n": 45,
    "question": "Hypertension and Diabetes cause angiosclerosis & damage to tunica lamina of vessels over time.",
    "options": [
     "True",
@@ -7604,7 +7649,7 @@
    "answer": "True"
   },
   {
-   "n": 99,
+   "n": 46,
    "question": "The most appropriate first-line oral hypoglycemic medication for a patient with Type II Diabetes Mellitus who is overweight is:",
    "options": [
     "Tolbutamide",
@@ -7615,7 +7660,7 @@
    "answer": ") wy"
   },
   {
-   "n": 100,
+   "n": 47,
    "question": "Mixed breed cats are more susceptible to feline cardiomyopathy than purebred cats.",
    "options": [
     "True",
@@ -7624,7 +7669,7 @@
    "answer": "False"
   },
   {
-   "n": 101,
+   "n": 48,
    "question": "Ultrasonography is mainly a diagnostic tool to detect narrowing of the lumen of the heart chambers specially in endocarditis and pericarditis.",
    "options": [
     "True",
@@ -7633,7 +7678,7 @@
    "answer": "False"
   },
   {
-   "n": 102,
+   "n": 49,
    "question": "Huge breeds are more susceptible than small breeds to valve disease, while small breeds are highly susceptible to heart disease.",
    "options": [
     "False",
@@ -7642,7 +7687,7 @@
    "answer": "False"
   },
   {
-   "n": 103,
+   "n": 50,
    "question": "Which of the following drugs replaces T4 in dogs?",
    "options": [
     ". Thyroxanil",
@@ -7652,7 +7697,7 @@
    "answer": null
   },
   {
-   "n": 104,
+   "n": 51,
    "question": "Treatment of chronic endocarditis in elderly dogs is based on symptoms.",
    "options": [
     "False",
@@ -7661,7 +7706,7 @@
    "answer": "True g)\\ MG Pa + By NG"
   },
   {
-   "n": 105,
+   "n": 52,
    "question": "Which endocrine disorder is most common in cats?",
    "options": [
     "Canine water Diabetes",
@@ -7671,7 +7716,7 @@
    "answer": null
   },
   {
-   "n": 106,
+   "n": 53,
    "question": "Myocarditis is one of the cardiac diseases that may be acute or chronic, including inflammation of the cardiac endothelium layer and valvular defect.",
    "options": [
     "True",
@@ -7680,7 +7725,7 @@
    "answer": "False"
   },
   {
-   "n": 107,
+   "n": 54,
    "question": "All of the following signs indicate heart affections except:",
    "options": [
     "PalerM.M",
@@ -7691,13 +7736,376 @@
    "answer": null
   },
   {
-   "n": 108,
+   "n": 55,
    "question": "Intravenous fluid therapy is used to treat heart diseases, with special precautions in cases of edema.",
    "options": [
     "False",
     "True py pz MG"
    ],
    "answer": "True py pz MG"
+  },
+  {
+   "n": 56,
+   "question": "Which breed of dog is noted in the text to have a predisposition for Pituitary Dwarfism as an autosomal",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 57,
+   "question": "Prolonged use of phenol and Dettol soap causes",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True"
+  },
+  {
+   "n": 58,
+   "question": "Which of the following diseases is a zoonotic disease caused mainly by the abscess of Staphylococcus aureus in the deepest layer of the skin?",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 59,
+   "question": "There are many natural organic remedies to such as the following except:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 60,
+   "question": "The primary function of the Thymosin hormone, produced by the Thymus gland in an adult dog, is to stimulate the activity of which cells? ©. Alpha cells of the Pancreas",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 61,
+   "question": "Summer Eczema is an inflammation of the epidermal layer of skin, classified according to lesion formation © Purulent & erythemic eczema © Nummular & lobular eczema",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 62,
+   "question": "Name the disorder of the posterior pituitary lobe that is characterized by obesity with hypoplasia of the",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 63,
+   "question": "Estrus period in bitches sometimes causes urticarial lesion classified as exogenous hives.",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 64,
+   "question": "Seborrheic shampoo is one of the main medications used to treat Cat Chin Acne because it helps dry the skin and remove excess sebum secreted.",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 65,
+   "question": "Chronic diseases such as nephritis and constipation, especially in the late stage, cause skin lesions such as dry and wet eczema.",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 66,
+   "question": "Surface pyoderma is a zoonotic disease caused mainly by Staphylococcus aureus.",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 67,
+   "question": "In cases of untreated Diabetes Insipidus, an affected dog compensates for the condition by drinking what minimum amount of water? © More than 50 mli/kg/24 hours © More than 100 ml/kg/24 hours © More than 500 mli/kg/24 hours",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 68,
+   "question": "Alopecia with hyperpigmentation is seen in case of:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 69,
+   "question": "Characterization of dry eczema is as follows: Y Drying and thickening of skin © Scratching and biting of the affected edematous skin © Copious discharge of serum which soaks the hair ©. Lesion is hot and painful",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 70,
+   "question": "Acromegaly in dogs is most commonly associated with the overproduction of Growth Hormone (GH) due v_ Increased progesterone secretion during diestrus © Deficiency of Somatostatin",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 71,
+   "question": "What is the treatment regimen (drug, dose rate, frequency, and duration) for Pituitary Dwarfism using Growth Hormone by administration of bovine, porcine, or human growth hormone at a dose rate of: © 0.1 1U/kg SC injection 3 times a week for 1-3 weeks © 0.1 IU/kg SC injection 2 times a week for 4-6 weeks Y 0.1 1U/kg SC injection 3 times a week for 4-6 weeks © 0.1 IU/kg SC injection 4 times a week for 4-6 weeks",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 72,
+   "question": "What is the expected result of a Vasopressin Response Test in a case of Central Diabetes Insipidus",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 73,
+   "question": "The therapeutic dose of vasopressin in oil in central type of DI, for a dog weighing 10 Kg is (0.25-2 U, IM, once or twice daily adjusted to response):",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 74,
+   "question": "Zinc sulphate is one of the drug elements important in treatment of a dog showing Inter-digital",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 75,
+   "question": "Quinacrine is one of the main medications used to treat nettle rash because it inhibits cell proliferation.",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 76,
+   "question": "Cat Chin Acne or Dirty Chin Syndrome may be",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 77,
+   "question": "A female cat with long-term control of the reproductive cycle suffers from a skin lesion due to taking the following medications:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 78,
+   "question": "Stinging nettle is one of the irritant plants causing",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True"
+  },
+  {
+   "n": 79,
+   "question": "Disorder of melanocytosis in cat chin leads to Cat Chin Acne (blackhead spots).",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False"
+  },
+  {
+   "n": 80,
+   "question": "Cushing's syndrome in cats has a cutaneous form",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False"
+  },
+  {
+   "n": 81,
+   "question": "Vasopressin response test is done by injection of aqueous vasopressin SC at a dose rate of:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 82,
+   "question": "Collie nose Eczema is a congenital abnormal reaction of skin to sunlight mostly in Milltown Old",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 83,
+   "question": "Young cats look like they are old, as their skin becomes very thin and their hair is weaker and falls out in some areas, curling ear tips. This cat may suffer",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 84,
+   "question": "Alopecia is a skin condition that appears as complete hair loss at birth, due to:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 85,
+   "question": "Thiazide diuretics is a drug of choice in treatment",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False"
+  },
+  {
+   "n": 86,
+   "question": "Hyperthyroidism is more common in young",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False"
+  },
+  {
+   "n": 87,
+   "question": "Hypothyroidism may result in:",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True"
+  },
+  {
+   "n": 88,
+   "question": "Feline hyperthyroidism usually affects cats aged:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 89,
+   "question": "The cause of Inter-digital Dermatitis in dogs may © Staphylococcus infection",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 90,
+   "question": "G",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 91,
+   "question": "A classic sign of congenital hypothyroidism is:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 92,
+   "question": "The main complaint of a puppy owner that feeds on cow milk is that his pet suffers from itching, wheals on skin free of hair, sometimes swelling and redness of",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 93,
+   "question": "Estrogen therapy should be stopped before cortisol ©. It affects glucose levels",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 94,
+   "question": "Antiparasitic shampoo is one of the main medications used to treat Cat Chin Acne because it helps dry the skin and remove excess sebum secreted.",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 95,
+   "question": "Dermatologic signs of hypothyroidism include:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 96,
+   "question": "The main drug used for feline hyperthyroidism is:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 97,
+   "question": "The confirmatory diagnostic test for Addison's © Blood pressure measurement",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 98,
+   "question": "A dog showing bilateral symmetrical alopecia and pot-bellied appearance likely has:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 99,
+   "question": "Juvenile Pyoderma is infection of the hair follicle and sebaceous glands and recorded as a zoonotic",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 100,
+   "question": "Methimazole increases thyroid hormone secretion.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False"
+  },
+  {
+   "n": 101,
+   "question": "Hives is a skin disorder classified according to the © Simple & complicated hives",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 102,
+   "question": "Recurrent pyoderma or otitis externa are seen in",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 103,
+   "question": "Eczema Nasi of Dogs is a congenital disease that",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False"
+  },
+  {
+   "n": 104,
+   "question": "Disorder of follicular melanocytosis in cat chin leads to Cat Chin Acne (blackhead spots).",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 105,
+   "question": "(",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 106,
+   "question": "In queen cats, the skin problems associated with Cushing's syndrome are primarily caused by:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 107,
+   "question": "Mitotane is used in treatment of:",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 108,
+   "question": "Most of Cushing's syndrome is pituitary dependent.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True"
+  },
+  {
+   "n": 109,
+   "question": "Levo-thyroxine sodium is a replacement therapy",
+   "options": [],
+   "answer": ""
+  },
+  {
+   "n": 110,
+   "question": "Eclampsia is a condition of hypercalcemia during",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "False"
   }
  ],
  "cases": [
