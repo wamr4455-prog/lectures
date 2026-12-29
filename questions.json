@@ -1,7 +1,7 @@
 {
  "site": "https://wamr4455-prog.github.io/lectures/",
- "count": 313,
- "answered": 313,
+ "count": 312,
+ "answered": 312,
  "questions": [
   {
    "lecture": "01",
@@ -114,7 +114,7 @@
     },
     {
      "letter": "C",
-     "text": "ariable"
+     "text": "Variable"
     },
     {
      "letter": "D",
@@ -158,7 +158,7 @@
     },
     {
      "letter": "C",
-     "text": "ariable"
+     "text": "Variable"
     },
     {
      "letter": "D",
@@ -1326,7 +1326,7 @@
     },
     {
      "letter": "D",
-     "text": "ariable"
+     "text": "Variable"
     }
    ],
    "answer": "Increased",
@@ -5452,33 +5452,7 @@
   {
    "lecture": "08",
    "topic_n": 7,
-   "question": "The following cells are insulin dependent except:",
-   "options": [
-    {
-     "letter": "A",
-     "text": "Erythrocytes"
-    },
-    {
-     "letter": "B",
-     "text": "Leukocytes"
-    },
-    {
-     "letter": "C",
-     "text": "Thrombocytes"
-    },
-    {
-     "letter": "D",
-     "text": "Immune cells"
-    }
-   ],
-   "answer": "Erythrocytes",
-   "answer_letter": "A",
-   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 7,
-   "question": "The following cells are insulin dependent except: -D. Adipocytes” (insulin-independent 2 sade) «J! gull Gly 3 (asbee Ls)",
+   "question": "The following cells are insulin dependent except: (خطأ مطبعي في رأس السؤال، المقصود insulin-independent)",
    "options": [
     {
      "letter": "A",
@@ -5499,7 +5473,7 @@
    ],
    "answer": "Adipocytes",
    "answer_letter": "D",
-   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+   "source_file": ""
   },
   {
    "lecture": "08",
@@ -6048,22 +6022,22 @@
    "options": [
     {
      "letter": "A",
-     "text": "Factors Il, VIII, IX, X"
+     "text": "Factors II, VIII, IX, X"
     },
     {
      "letter": "B",
-     "text": "Factors Il, VII, X, Xl"
+     "text": "Factors II, VII, X, XI"
     },
     {
      "letter": "C",
-     "text": "Factors Il, Vil, IX, X"
+     "text": "Factors II, VII, IX, X"
     },
     {
      "letter": "D",
-     "text": "Factors Il, Vil, X, XII"
+     "text": "Factors II, VII, X, XII"
     }
    ],
-   "answer": "Factors Il, Vil, IX, X",
+   "answer": "Factors II, VII, IX, X",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
@@ -6404,11 +6378,11 @@
    "options": [
     {
      "letter": "A",
-     "text": "High ASTI/ALT ratio"
+     "text": "High AST/ALT ratio"
     },
     {
      "letter": "B",
-     "text": "LowAST/ALT ratio"
+     "text": "Low AST/ALT ratio"
     },
     {
      "letter": "C",
@@ -6416,10 +6390,10 @@
     },
     {
      "letter": "D",
-     "text": "ariable"
+     "text": "Variable"
     }
    ],
-   "answer": "High ASTI/ALT ratio",
+   "answer": "High AST/ALT ratio",
    "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
