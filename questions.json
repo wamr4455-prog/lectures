@@ -1,7 +1,7 @@
 {
  "site": "https://wamr4455-prog.github.io/lectures/",
- "count": 311,
- "answered": 311,
+ "count": 327,
+ "answered": 327,
  "questions": [
   {
    "lecture": "01",
@@ -621,6 +621,100 @@
    ],
    "answer": "True",
    "answer_letter": "A",
+   "source_file": ""
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "Haptoglobin is considered the main carrier for iron from stores to bone marrow.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": ""
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "All blood cells are derived from the myeloid cell line CFU-GEMM except lymphocytes.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": ""
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "Microscopically, the first recognized cell in erythropoiesis is rubriblast.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "False"
+    },
+    {
+     "letter": "B",
+     "text": "True"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "B",
+   "source_file": ""
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "Measuring of serum EPO levels may be helpful in cases suspected with erythrocytosis to:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Differentiate hypoxic conditions from condition of nephrosis."
+    },
+    {
+     "letter": "B",
+     "text": "Differentiate secondary from primary erythrocytosis."
+    },
+    {
+     "letter": "C",
+     "text": "Differentiate primary from relative erythrocytosis."
+    }
+   ],
+   "answer": "Differentiate secondary from primary erythrocytosis.",
+   "answer_letter": "B",
+   "source_file": ""
+  },
+  {
+   "lecture": "01",
+   "topic_n": null,
+   "question": "65% of Hb is formed at the reticulocyte stages of erythrocyte series.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": ""
   },
   {
@@ -1487,6 +1581,58 @@
    ],
    "answer": "ACD",
    "answer_letter": "D",
+   "source_file": ""
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Macrocytosis is abnormal hematological finding measured by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "MCV"
+    },
+    {
+     "letter": "B",
+     "text": "RDW"
+    },
+    {
+     "letter": "C",
+     "text": "MCHC"
+    },
+    {
+     "letter": "D",
+     "text": "MCH"
+    }
+   ],
+   "answer": "MCV",
+   "answer_letter": "A",
+   "source_file": ""
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Hypochromasia is abnormal findings detected by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "MCHC"
+    },
+    {
+     "letter": "B",
+     "text": "RDW"
+    },
+    {
+     "letter": "C",
+     "text": "MCV"
+    },
+    {
+     "letter": "D",
+     "text": "PCV"
+    }
+   ],
+   "answer": "MCHC",
+   "answer_letter": "A",
    "source_file": ""
   },
   {
@@ -2546,6 +2692,32 @@
    "answer": "Acute blood loss anemia",
    "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "03",
+   "topic_n": null,
+   "question": "Bone marrow examination in pernicious anemia of horse characterized by:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Normal M/E ratio"
+    },
+    {
+     "letter": "B",
+     "text": "Erythroid hypercellularity"
+    },
+    {
+     "letter": "C",
+     "text": "Erythroid hypocellularity"
+    },
+    {
+     "letter": "D",
+     "text": "Reticulocytes more than 5%"
+    }
+   ],
+   "answer": "Erythroid hypercellularity",
+   "answer_letter": "B",
+   "source_file": ""
   },
   {
    "lecture": "04",
@@ -5214,6 +5386,58 @@
    "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
   },
   {
+   "lecture": "07",
+   "topic_n": null,
+   "question": "Which of the following sets of enzymes would be the most useful in diagnosing a Myocardial infarction?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "LDH2, CK-MB, ALT"
+    },
+    {
+     "letter": "B",
+     "text": "CK-MB, LDH1, AST"
+    },
+    {
+     "letter": "C",
+     "text": "AST, LDH2, CK-MB"
+    },
+    {
+     "letter": "D",
+     "text": "LDH1, CK-MM, GOT"
+    }
+   ],
+   "answer": "CK-MB, LDH1, AST",
+   "answer_letter": "B",
+   "source_file": ""
+  },
+  {
+   "lecture": "07",
+   "topic_n": null,
+   "question": "Which of the following sets of enzymes would be the most useful in diagnosing a degenerative myopathy?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "LDH1, CK-MB, AST"
+    },
+    {
+     "letter": "B",
+     "text": "AST, LDH5, CK-MB"
+    },
+    {
+     "letter": "C",
+     "text": "CK-MM, LDH5, AST"
+    },
+    {
+     "letter": "D",
+     "text": "LDH1, CK-MM, GOT"
+    }
+   ],
+   "answer": "CK-MM, LDH5, AST",
+   "answer_letter": "C",
+   "source_file": ""
+  },
+  {
    "lecture": "08",
    "topic_n": 2,
    "question": "Detect which of the following cells could be seen in abetalipoproteinemia:",
@@ -5796,6 +6020,58 @@
    "answer": "Advanced chronic pancreatitis",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
+  },
+  {
+   "lecture": "08",
+   "topic_n": null,
+   "question": "Which of the following is not characteristic for diabetic patients?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hyperlipemia"
+    },
+    {
+     "letter": "B",
+     "text": "Hypocalcemia"
+    },
+    {
+     "letter": "C",
+     "text": "Hypokalemia"
+    },
+    {
+     "letter": "D",
+     "text": "Hyperglycemia"
+    }
+   ],
+   "answer": "Hypocalcemia",
+   "answer_letter": "B",
+   "source_file": ""
+  },
+  {
+   "lecture": "08",
+   "topic_n": null,
+   "question": "Which of the following is not characteristic of diabetic patients?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Ketonuria"
+    },
+    {
+     "letter": "B",
+     "text": "Polyuria"
+    },
+    {
+     "letter": "C",
+     "text": "Lower urine specific gravity"
+    },
+    {
+     "letter": "D",
+     "text": "Glucosuria"
+    }
+   ],
+   "answer": "Lower urine specific gravity",
+   "answer_letter": "C",
+   "source_file": ""
   },
   {
    "lecture": "09",
@@ -6524,6 +6800,68 @@
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
+   "lecture": "09",
+   "topic_n": null,
+   "question": "Fastening (Fasting) can lead to unconjugated hyperbilirubinemia because:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Fastening enhances hemolysis and production of unconjugated bilirubin."
+    },
+    {
+     "letter": "B",
+     "text": "Fastening affects the efficiency of conjugating process in liver."
+    },
+    {
+     "letter": "C",
+     "text": "Deficiency of albumin levels during the period of fastening."
+    },
+    {
+     "letter": "D",
+     "text": "Most of the hepatic effort is directed towards taking fatty acids."
+    }
+   ],
+   "answer": "Most of the hepatic effort is directed towards taking fatty acids.",
+   "answer_letter": "D",
+   "source_file": ""
+  },
+  {
+   "lecture": "09",
+   "topic_n": null,
+   "question": "ALT is usually increased more than the AST in acute extrahepatic biliary obstruction.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
+   "source_file": ""
+  },
+  {
+   "lecture": "09",
+   "topic_n": null,
+   "question": "Direct bilirubin is commonly found in urine of dogs without hyperbilirubinemia.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "False"
+    },
+    {
+     "letter": "B",
+     "text": "True"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "B",
+   "source_file": ""
+  },
+  {
    "lecture": "10",
    "topic_n": 2,
    "question": "Tubular proteinuria is specifically caused by:",
@@ -7018,6 +7356,24 @@
    "answer": "Urinarbladder rupture",
    "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+  },
+  {
+   "lecture": "10",
+   "topic_n": null,
+   "question": "High levels of ketones in blood samples may give a false increase in creatinine assayed by Jaffe technique.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "False"
+    },
+    {
+     "letter": "B",
+     "text": "True"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "B",
+   "source_file": ""
   },
   {
    "lecture": "11",
