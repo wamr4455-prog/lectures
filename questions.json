@@ -1,7 +1,7 @@
 {
  "site": "https://wamr4455-prog.github.io/lectures/",
  "count": 320,
- "answered": 317,
+ "answered": 310,
  "questions": [
   {
    "lecture": "01",
@@ -255,8 +255,17 @@
    "lecture": "01",
    "topic_n": 9,
    "question": "Release of segmented cells from bone marrow is orderly and age related.",
-   "options": [],
-   "answer": "13. Release of segmented cells from bone marrow is orderly and age related.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
@@ -264,8 +273,17 @@
    "lecture": "01",
    "topic_n": 9,
    "question": "All reticulocytes are polychromatophilic erythrocytes but not all polychromatic are reticulocytes.",
-   "options": [],
-   "answer": "reticulocytes.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
   },
@@ -397,8 +415,17 @@
    "lecture": "01",
    "topic_n": 16,
    "question": "2, 3 Diphosphoglycerate normally increases in anemic animals.",
-   "options": [],
-   "answer": "26. 2, 3 Diphosphoglycerate normally increases in anemic animals.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
@@ -838,8 +865,17 @@
    "lecture": "02",
    "topic_n": 14,
    "question": "Rouleaux formation is usually associated with acute inflammatory neutrophilia. — ‘True",
-   "options": [],
-   "answer": "14. Rouleaux formation is usually associated with acute inflammatory neutrophilia. — True (A)",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
@@ -2293,8 +2329,17 @@
    "lecture": "03",
    "topic_n": 6,
    "question": "IAT used to detect antibodies attached to foal RBCs. — False (B)",
-   "options": [],
-   "answer": "5. IAT used to detect antibodies attached to foal RBCs. — False (B) 6. Abnormal RBCs indices occur when there is depression of erythropoiesis. — False (B)",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
@@ -3034,18 +3079,36 @@
    "lecture": "04",
    "topic_n": 4,
    "question": "Hyperkalemia may be seen in pancreatic B-cell tumor. — False (B)",
-   "options": [],
-   "answer": "12. Hyperkalemia may be seen in pancreatic B-cell tumor. — False (B) 13. Release of segmented cells from storage pool is orderly and age related. — True (A)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
    "lecture": "04",
    "topic_n": 4,
    "question": "Toxic neutrophils are commonly associated with severe inflammatory diseases and represent maturational defects. — True (A)",
-   "options": [],
-   "answer": "represent maturational defects. — True (A)",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
@@ -3312,7 +3375,16 @@
    "lecture": "05",
    "topic_n": 4,
    "question": "Release of segmented cells from storage pool is orderly and age related.",
-   "options": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
    "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
@@ -3321,7 +3393,16 @@
    "lecture": "05",
    "topic_n": 4,
    "question": "Release of segmented cells from storage pool is orderly and age related.",
-   "options": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
    "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
@@ -4022,8 +4103,17 @@
    "lecture": "06a",
    "topic_n": 5,
    "question": "Toxic neutrophil and left shift are considered hall marks of acute inflammation. — ‘True",
-   "options": [],
-   "answer": "23. Toxic neutrophil and left shift are considered hall marks of acute inflammation.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
@@ -4239,7 +4329,16 @@
    "lecture": "06b",
    "topic_n": 2,
    "question": "Thrombocytopenia could be seen in dog with severe hepatitis.",
-   "options": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
    "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
@@ -4432,9 +4531,18 @@
    "lecture": "07",
    "topic_n": 2,
    "question": "Nephrosis may results in a rapid increase in serum GGT activity. — False (F)_",
-   "options": [],
-   "answer": "25. Nephrosis may results in a rapid increase in serum GGT activity. — False (F) 26. 2, 3 Diphosphoglycerate normally increased in animals live at high altitude.",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
@@ -4663,9 +4771,18 @@
    "lecture": "07",
    "topic_n": 2,
    "question": "Nephrosis may results in a rapid increase in serum GGT activity. — False (F)_",
-   "options": [],
-   "answer": "25. Nephrosis may results in a rapid increase in serum GGT activity. — False (F) 26. 2, 3 Diphosphoglycerate normally increased in animals live at high altitude.",
-   "answer_letter": null,
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
@@ -5628,8 +5745,17 @@
    "lecture": "08",
    "topic_n": 9,
    "question": "Basophilia could be reported in hyperlipemia and mast cell tumor.",
-   "options": [],
-   "answer": "18. Basophilia could be reported in hyperlipemia and mast cell tumor.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "",
    "answer_letter": null,
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
@@ -7225,9 +7351,9 @@
    "n": 1,
    "question": "The diagnostic dose of Dexamethasone in Steroid Suppression Test in a dog weighing 40 Kg is:",
    "options": [
-    "Q 15mg",
+    "15mg",
     "10mg",
-    "O 50mg",
+    "50mg",
     "40mg"
    ],
    "answer": "40mg"
@@ -7421,23 +7547,23 @@
    "n": 20,
    "question": "Puppy Pyoderma (Impetigo) is one of the superficial bacterial infections in the skin classified according to skin lesion to:",
    "options": [
-    "Y Deep (Superficial & deep)",
+    "Deep (Superficial & deep)",
     ". Painful",
     "Cracked",
     "Surface"
    ],
-   "answer": "Y Deep (Superficial & deep)"
+   "answer": "Deep (Superficial & deep)"
   },
   {
    "n": 21,
    "question": "Which of the following is NOT a symptom of Cushing's syndrome?",
    "options": [
-    "Y Weight loss",
+    "Weight loss",
     "Polyuria and polydipsia",
     "Pot-bellied abdomen",
     "Polyphagia"
    ],
-   "answer": "Y Weight loss"
+   "answer": "Weight loss"
   },
   {
    "n": 22,
@@ -7602,7 +7728,7 @@
    "options": [
     "1.5 unit/Kg B.W",
     "0.5 unit/Kg B.W",
-    "Q 2 unit/Kg B.W Y 1unit/Kg B.W"
+    "2 unit/Kg B.W Y 1unit/Kg B.W"
    ],
    "answer": ""
   },
@@ -7947,7 +8073,7 @@
   },
   {
    "n": 83,
-   "question": "Young cats look like they are old, as their skin becomes very thin and their hair is weaker and falls out in some areas, curling ear tips. This cat may suffer",
+   "question": "oung cats look like they are old, as their skin becomes very thin and their hair is weaker and falls out in some areas, curling ear tips. This cat may suffer",
    "options": [],
    "answer": ""
   },
@@ -8762,7 +8888,7 @@
   },
   {
    "n": 167,
-   "question": "Yellow stained vomitus is indicative of",
+   "question": "ellow stained vomitus is indicative of",
    "options": [
     "Gastritis",
     "Gastric ulcer",
