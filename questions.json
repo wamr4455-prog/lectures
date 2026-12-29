@@ -1,7 +1,7 @@
 {
  "site": "https://wamr4455-prog.github.io/lectures/",
- "count": 331,
- "answered": 331,
+ "count": 313,
+ "answered": 313,
  "questions": [
   {
    "lecture": "01",
@@ -342,43 +342,7 @@
   {
    "lecture": "01",
    "topic_n": 9,
-   "question": "All reticulocytes are polychromatophilic erythrocytes, but not all polychromatic are",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "01",
-   "topic_n": 9,
    "question": "Release of segmented cells from storage pool (bone marrow) is orderly and age",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "True",
-   "answer_letter": "A",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "01",
-   "topic_n": 12,
-   "question": "Some animals like cats their RBCs lack central pallor.",
    "options": [
     {
      "letter": "A",
@@ -644,7 +608,7 @@
   {
    "lecture": "01",
    "topic_n": null,
-   "question": "Serum myoglobin and LDH5 activities increase in greater proportion following skeletal",
+   "question": "Serum myoglobin and LDH5 activities increase in greater proportion following skeletal muscle injury.",
    "options": [
     {
      "letter": "A",
@@ -657,7 +621,7 @@
    ],
    "answer": "True",
    "answer_letter": "A",
-   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+   "source_file": ""
   },
   {
    "lecture": "02",
@@ -1057,24 +1021,6 @@
   },
   {
    "lecture": "02",
-   "topic_n": 21,
-   "question": "The reason for appearing basophilic stippling in RBCs is the significant reduction of",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
-  },
-  {
-   "lecture": "02",
    "topic_n": 22,
    "question": "Heinz body anemia occurs in cats have:",
    "options": [
@@ -1141,24 +1087,6 @@
    ],
    "answer": "Basophilic stippling",
    "answer_letter": "C",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "02",
-   "topic_n": 22,
-   "question": "Pyridoxine deficiency is associated with low MCV and low ALT activity.",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "True",
-   "answer_letter": "A",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
   {
@@ -2394,24 +2322,6 @@
   {
    "lecture": "03",
    "topic_n": 6,
-   "question": "The cause of spherocytosis can be detected by performing IAT.",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 6,
    "question": "Pseudo-macrocytosis results from reticulocytosis in response to hemolytic anemia.",
    "options": [
     {
@@ -2431,42 +2341,6 @@
    "lecture": "03",
    "topic_n": 6,
    "question": "Cats are the most susceptible animals to Heinz body hemolytic anemia.",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "True",
-   "answer_letter": "A",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 6,
-   "question": "Cats are more susceptible to be affected with HB-hemolytic anemia due to containing",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "03",
-   "topic_n": 6,
-   "question": "Macrocytosis occurs in horse suffering from hemolytic anemia.",
    "options": [
     {
      "letter": "A",
@@ -3338,24 +3212,6 @@
   {
    "lecture": "04",
    "topic_n": 4,
-   "question": "Measuring serum iron is considered the best biochemical marker for IDA.",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "04",
-   "topic_n": 4,
    "question": "The metabolic pathway maintains tissue oxygenation:",
    "options": [
     {
@@ -3695,24 +3551,6 @@
   },
   {
    "lecture": "05",
-   "topic_n": 4,
-   "question": "Release of segmented cells from storage pool is orderly and age related.",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "True",
-   "answer_letter": "A",
-   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
-  },
-  {
-   "lecture": "05",
    "topic_n": 6,
    "question": "Dog inherited with Chediak Higashi syndrome may be susceptible to:",
    "options": [
@@ -3740,24 +3578,6 @@
   {
    "lecture": "05",
    "topic_n": 6,
-   "question": "Pseudopelger-Huet anomaly is inherited disorder characterized by hyposegmentation of",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 6,
    "question": "Which one of the following is wrong in regard to Chediak-Higashi syndrome?",
    "options": [
     {
@@ -3779,24 +3599,6 @@
    ],
    "answer": "It causes thrombocytopenia",
    "answer_letter": "C",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 6,
-   "question": "Pseudopelger-Huet anomaly is inherited disorder characterized by hyposegmentation",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
   {
@@ -3942,7 +3744,7 @@
   {
    "lecture": "05",
    "topic_n": 7,
-   "question": "Pseudopelger-Huet anomaly is inherited case cause hyposegmentation of neutrophil in",
+   "question": "Pseudopelger-Huet anomaly is inherited case cause hyposegmentation of neutrophil in cattle.",
    "options": [
     {
      "letter": "A",
@@ -3955,12 +3757,12 @@
    ],
    "answer": "False",
    "answer_letter": "B",
-   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+   "source_file": ""
   },
   {
    "lecture": "05",
    "topic_n": 8,
-   "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species except cattle.",
+   "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species except cat.",
    "options": [
     {
      "letter": "A",
@@ -3971,8 +3773,8 @@
      "text": "False"
     }
    ],
-   "answer": "True",
-   "answer_letter": "A",
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": ""
   },
   {
@@ -4000,24 +3802,6 @@
    "answer": "Leukemia",
    "answer_letter": "C",
    "source_file": "صلي علي النبي.(..3)-09e7d41d.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 8,
-   "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species except cat.",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": ""
   },
   {
    "lecture": "05",
@@ -4054,24 +3838,6 @@
    "answer": "True",
    "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
-  },
-  {
-   "lecture": "05",
-   "topic_n": 9,
-   "question": "Right shift does not occur in the late phase of infection.",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
   {
    "lecture": "05",
@@ -4954,24 +4720,6 @@
   {
    "lecture": "07",
    "topic_n": 2,
-   "question": "Hemolysis inhibits the activity of amylase enzyme.",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "07",
-   "topic_n": 2,
    "question": "Hemolysis inhibits the activity of lipase enzyme. — True (A)",
    "options": [
     {
@@ -5048,24 +4796,6 @@
    "answer": "True",
    "answer_letter": "A",
    "source_file": ""
-  },
-  {
-   "lecture": "07",
-   "topic_n": 2,
-   "question": "Nephrosis may results in a rapid increase in serum GGT activity. — False (F)_",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "False",
-   "answer_letter": "B",
-   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
    "lecture": "07",
@@ -5530,7 +5260,7 @@
   {
    "lecture": "08",
    "topic_n": 3,
-   "question": "OGTT reveals that glucose fails to return down to baseline values in the expected time",
+   "question": "OGTT reveals that glucose fails to return down to baseline values in the expected time may indicate:",
    "options": [
     {
      "letter": "A",
@@ -5551,59 +5281,7 @@
    ],
    "answer": "Decreased glucose tolerance",
    "answer_letter": "A",
-   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 3,
-   "question": "OGTT reveals that glucose fails to return down to baseline values in the expected time",
-   "options": [
-    {
-     "letter": "A",
-     "text": "Glucose intolerance (Decreased glucose tolerance)"
-    },
-    {
-     "letter": "B",
-     "text": "Hyperinsulinism"
-    },
-    {
-     "letter": "C",
-     "text": "Diabetes insipidus / Addison disease"
-    },
-    {
-     "letter": "D",
-     "text": "Increased glucose tolerance"
-    }
-   ],
-   "answer": "Glucose intolerance (Decreased glucose tolerance)",
-   "answer_letter": "A",
-   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
-  },
-  {
-   "lecture": "08",
-   "topic_n": 3,
-   "question": "OGTT reveals that glucose fails to return to baseline values in the expected time may",
-   "options": [
-    {
-     "letter": "A",
-     "text": "Glucose intolerance"
-    },
-    {
-     "letter": "B",
-     "text": "Hyperinsulinism"
-    },
-    {
-     "letter": "C",
-     "text": "Diabetes insipidus"
-    },
-    {
-     "letter": "D",
-     "text": "A&C"
-    }
-   ],
-   "answer": "Glucose intolerance",
-   "answer_letter": "A",
-   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+   "source_file": ""
   },
   {
    "lecture": "08",
@@ -5990,7 +5668,7 @@
   {
    "lecture": "08",
    "topic_n": 9,
-   "question": "Hypokalemia and hypocalcemia could be seen in metabolic alkalosis and",
+   "question": "Hypokalemia and hypocalcemia could be seen in metabolic alkalosis and hyperadrenocorticism.",
    "options": [
     {
      "letter": "A",
@@ -6003,7 +5681,7 @@
    ],
    "answer": "True",
    "answer_letter": "A",
-   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+   "source_file": ""
   },
   {
    "lecture": "08",
@@ -6605,24 +6283,6 @@
    ],
    "answer": "A&B",
    "answer_letter": "D",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
-  },
-  {
-   "lecture": "09",
-   "topic_n": 8,
-   "question": "Bilirubinuria occasionally occur in cattle without hyperbilirubinemia.",
-   "options": [
-    {
-     "letter": "A",
-     "text": "True"
-    },
-    {
-     "letter": "B",
-     "text": "False"
-    }
-   ],
-   "answer": "True",
-   "answer_letter": "A",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
   {
@@ -8674,19 +8334,21 @@
    "options": [
     "Oxytocin drugs",
     "Prostaglandin drugs",
+    "Progesterone-type drugs",
     "Testosterone drugs"
    ],
-   "answer": "Testosterone drugs"
+   "answer": "Progesterone-type drugs"
   },
   {
    "n": 102,
    "question": "Mitotane is used in treatment of:",
    "options": [
+    "Hyperadrenocorticism",
     "Diabetes mellitus",
     "Hypoadrenocorticism",
     "Phaeochromocytoma"
    ],
-   "answer": "Hypoadrenocorticism"
+   "answer": "Hyperadrenocorticism"
   },
   {
    "n": 103,
@@ -8703,16 +8365,17 @@
    "options": [
     "ACTH suppression",
     "Cortisol excess",
-    "T3 deficiency"
+    "T3 deficiency",
+    "T4 deficiency"
    ],
-   "answer": "T3 deficiency"
+   "answer": "T4 deficiency"
   },
   {
    "n": 105,
    "question": "Eclampsia is a condition of hypercalcemia during",
    "options": [
-    "True",
-    "False"
+    "False",
+    "True"
    ],
    "answer": "False"
   },
@@ -9534,6 +9197,378 @@
     "All the above"
    ],
    "answer": "Hyperlipemia"
+  },
+  {
+   "n": 181,
+   "question": "Primary hypothyroidism accounts for approximately:",
+   "options": [
+    "40%",
+    "90%",
+    "10%",
+    "50%"
+   ],
+   "answer": "90%"
+  },
+  {
+   "n": 182,
+   "question": "Recurrent pyoderma commonly occurs due to:",
+   "options": [
+    "Canine pyoderma",
+    "Canine urticaria",
+    "Hypothyroidism",
+    "Dwarfism"
+   ],
+   "answer": "Hypothyroidism"
+  },
+  {
+   "n": 183,
+   "question": "Calculate the therapeutic dose of Protamine zinc insulin (1 cm contains 50 IU) for a diabetic dog weighing 50 Kg BW:",
+   "options": [
+    "0.75 cm",
+    "0.25 cm",
+    "0.50 cm",
+    "1 cm"
+   ],
+   "answer": "0.50 cm"
+  },
+  {
+   "n": 184,
+   "question": "ECG is a routine diagnostic tool for recording of the rhythmic alterations of the heart electrical activity.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True"
+  },
+  {
+   "n": 185,
+   "question": "Which treatment is most important in managing tracheal collapse?",
+   "options": [
+    "Weight control and environmental management",
+    "Corticosteroids alone",
+    "Oxygen only",
+    "Antihistamine therapy"
+   ],
+   "answer": "Weight control and environmental management"
+  },
+  {
+   "n": 186,
+   "question": "Which breed of dogs is most susceptible to acute tonsillitis?",
+   "options": [
+    "Bulldogs",
+    "German Shepherd",
+    "Boxer",
+    "Greyhounds"
+   ],
+   "answer": "Greyhounds"
+  },
+  {
+   "n": 187,
+   "question": "Which of the following conditions must be ruled out before diagnosing chronic bronchitis?",
+   "options": [
+    "All of the above",
+    "Pneumonia",
+    "Heart failure",
+    "Tracheal collapse"
+   ],
+   "answer": "All of the above"
+  },
+  {
+   "n": 188,
+   "question": "Which of the following clinical signs is most typical of acute tonsillitis?",
+   "options": [
+    "Nasal discharge only",
+    "Dyspnea and cyanosis",
+    "Foul mouth odor, swallowing difficulty, and gagging",
+    "Epistaxis and cough"
+   ],
+   "answer": "Foul mouth odor, swallowing difficulty, and gagging"
+  },
+  {
+   "n": 189,
+   "question": "Spasmodic coughing is the cardinal sign of:",
+   "options": [
+    "Rhinosinusitis",
+    "Allergic bronchitis",
+    "Tonsillitis",
+    "Tracheal collapse"
+   ],
+   "answer": "Allergic bronchitis"
+  },
+  {
+   "n": 190,
+   "question": "Nasal blood-tinged creamy discharge is seen in case of one type of rhinitis:",
+   "options": [
+    "Mite",
+    "Bacteria",
+    "Mycotic",
+    "Allergic"
+   ],
+   "answer": "Mycotic"
+  },
+  {
+   "n": 191,
+   "question": "Facial deformity or nasal planum depigmentation in dogs with nasal discharge is most suggestive of:",
+   "options": [
+    "Sinus neoplasia",
+    "Fungal rhinitis",
+    "Dental abscess",
+    "Mite rhinitis"
+   ],
+   "answer": "Fungal rhinitis"
+  },
+  {
+   "n": 192,
+   "question": "The main goal of therapy in chronic bronchitis is to:",
+   "options": [
+    "Control cough and reduce airway inflammation",
+    "Suppress immune response completely",
+    "Cure the disease completely",
+    "Prevent secondary sinus infections"
+   ],
+   "answer": "Control cough and reduce airway inflammation"
+  },
+  {
+   "n": 193,
+   "question": "The therapeutic dose of Ivermectin in treatment of mite rhinitis for a dog weighing 50 kg BW is:",
+   "options": [
+    "0.20 ml",
+    "1 ml",
+    "1.5 ml",
+    "0.5 ml"
+   ],
+   "answer": "1 ml"
+  },
+  {
+   "n": 194,
+   "question": "Which of the following findings suggests bacterial rather than viral pneumonia?",
+   "options": [
+    "High fever, leukocytosis, and mucopurulent sputum",
+    "Normal neutrophil count",
+    "Interstitial radiographic pattern",
+    "Nonproductive cough, mild fever"
+   ],
+   "answer": "High fever, leukocytosis, and mucopurulent sputum"
+  },
+  {
+   "n": 195,
+   "question": "Which of the following is a typical clinical feature of chronic bronchitis?",
+   "options": [
+    "Productive cough with nasal bleeding",
+    "Inspiratory stridor",
+    "Harsh, dry, persistent cough",
+    "Sneezing and nasal congestion"
+   ],
+   "answer": "Harsh, dry, persistent cough"
+  },
+  {
+   "n": 196,
+   "question": "Frequent short, soft coughs which are followed by expulsion of small amounts of mucus are seen in case of:",
+   "options": [
+    "Rhinitis",
+    "Bronchitis",
+    "Tracheal collapse",
+    "Tonsillitis"
+   ],
+   "answer": "Tonsillitis"
+  },
+  {
+   "n": 197,
+   "question": "A mucopurulent unilateral nasal discharge with occasional sneezing is typical of:",
+   "options": [
+    "Allergic rhinitis",
+    "Viral rhinitis",
+    "Foreign-body rhinitis",
+    "Fungal rhinitis (Aspergillosis)"
+   ],
+   "answer": "Foreign-body rhinitis"
+  },
+  {
+   "n": 198,
+   "question": "Which of the following drugs helps reduce cough in tracheal collapse?",
+   "options": [
+    "Codeine phosphate or butorphanol",
+    "Furosemide",
+    "Amoxicillin-clavulanate",
+    "Histacure"
+   ],
+   "answer": "Codeine phosphate or butorphanol"
+  },
+  {
+   "n": 199,
+   "question": "Which environmental management strategy is most critical for cats with allergic bronchitis?",
+   "options": [
+    "Eliminate exposure to aerosol sprays",
+    "Provide high-protein diet",
+    "Limit outdoor access only",
+    "Keep humidity below 10%"
+   ],
+   "answer": "Eliminate exposure to aerosol sprays"
+  },
+  {
+   "n": 200,
+   "question": "The predominant type of hypersensitivity reaction in feline asthma is:",
+   "options": [
+    "Type II (cytotoxic)",
+    "Type III (immune complex)",
+    "Type IV (delayed)",
+    "Type I (IgE-mediated)"
+   ],
+   "answer": "Type I (IgE-mediated)"
+  },
+  {
+   "n": 201,
+   "question": "The most common cause of pleural effusion in small animals is:",
+   "options": [
+    "Heart failure",
+    "Chylothorax",
+    "Viral pneumonia",
+    "Pyothorax"
+   ],
+   "answer": "Heart failure"
+  },
+  {
+   "n": 202,
+   "question": "Which of the following findings is not typically associated with pneumonia?",
+   "options": [
+    "Productive cough",
+    "Fever",
+    "Pleural friction rub",
+    "Non-productive cough"
+   ],
+   "answer": "Pleural friction rub"
+  },
+  {
+   "n": 203,
+   "question": "The drug of choice for fungal rhinitis in dogs is:",
+   "options": [
+    "Itraconazole or Clotrimazole",
+    "Tetracycline",
+    "Prednisolone",
+    "Amoxicillin-clavulanate"
+   ],
+   "answer": "Itraconazole or Clotrimazole"
+  },
+  {
+   "n": 204,
+   "question": "Which statement about feline tonsillitis is true?",
+   "options": [
+    "It is rare and usually secondary to oral or respiratory infection",
+    "It has no bacterial involvement",
+    "It always results in dysphagia and drooling",
+    "It is a common primary condition in cats"
+   ],
+   "answer": "It is rare and usually secondary to oral or respiratory infection"
+  },
+  {
+   "n": 205,
+   "question": "The medium dose unit of Streptokinase-streptodornase mixture for treatment of dog Pleurisy is:",
+   "options": [
+    "25000",
+    "50000",
+    "100000",
+    "75000"
+   ],
+   "answer": "75000"
+  },
+  {
+   "n": 206,
+   "question": "The therapeutic dose of Gentamycin for treatment of pets pneumonia for a dog weighing 40 Kg is:",
+   "options": [
+    "60 mg",
+    "80 mg",
+    "100 mg",
+    "120 mg"
+   ],
+   "answer": "80 mg"
+  },
+  {
+   "n": 207,
+   "question": "The therapeutic dose of Canikuf Syrup in treatment of feline asthma for a cat weighing 10 kg BW is:",
+   "options": [
+    "2 ml",
+    "5 ml",
+    "4 ml",
+    "3 ml"
+   ],
+   "answer": "5 ml"
+  },
+  {
+   "n": 208,
+   "question": "In acute feline asthma, cough may persist for:",
+   "options": [
+    "2-3 hours",
+    "2-3 months",
+    "2-3 days",
+    "2-3 weeks"
+   ],
+   "answer": "2-3 weeks"
+  },
+  {
+   "n": 209,
+   "question": "The classic clinical sign of tracheal collapse is:",
+   "options": [
+    "Moist productive cough",
+    "Nasal discharge and sneezing",
+    "Inspiratory dyspnea only",
+    "Harsh, dry, \"goose-honking\" cough, especially on excitement"
+   ],
+   "answer": "Harsh, dry, \"goose-honking\" cough, especially on excitement"
+  },
+  {
+   "n": 210,
+   "question": "Which of the following is a typical clinical sign of pneumonia?",
+   "options": [
+    "Productive cough, fever, and dyspnea",
+    "Nasal discharge",
+    "Harsh dry cough without fever",
+    "Dry cough and fever"
+   ],
+   "answer": "Productive cough, fever, and dyspnea"
+  },
+  {
+   "n": 211,
+   "question": "Tracheal collapse is most commonly seen in:",
+   "options": [
+    "Yorkshire breed",
+    "Bulldog breed",
+    "Husky-breed dogs",
+    "Boxer breed"
+   ],
+   "answer": "Yorkshire breed"
+  },
+  {
+   "n": 212,
+   "question": "Which type of pneumonia is associated with heart failure?",
+   "options": [
+    "Hypostatic pneumonia",
+    "Interstitial pneumonia",
+    "Suppurative pneumonia",
+    "Broncho-pneumonia"
+   ],
+   "answer": "Hypostatic pneumonia"
+  },
+  {
+   "n": 213,
+   "question": "The daily therapeutic IM injection of Tetracycline for treatment of tonsillitis in a 30 Kg BW dog is:",
+   "options": [
+    "30 mg",
+    "60 mg",
+    "40 mg",
+    "50 mg"
+   ],
+   "answer": "60 mg"
+  },
+  {
+   "n": 214,
+   "question": "Long-term therapy of feline asthma relies primarily on:",
+   "options": [
+    "Fluid therapy",
+    "Oral corticosteroids and inhaled bronchodilators",
+    "Keep the animal away from smokes",
+    "Antibiotics for 4 weeks"
+   ],
+   "answer": "Oral corticosteroids and inhaled bronchodilators"
   }
  ],
  "cases": [
