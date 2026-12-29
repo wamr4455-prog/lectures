@@ -898,7 +898,7 @@
     },
     {
      "letter": "B",
-     "text": "Pyrimidine 5'-nucleotidase enzyme"
+     "text": "Pyrimidine 5-nucleotidase enzyme"
     },
     {
      "letter": "C",
@@ -909,7 +909,7 @@
      "text": "Glutathione reductase"
     }
    ],
-   "answer": "Pyrimidine 5'-nucleotidase enzyme",
+   "answer": "Pyrimidine 5-nucleotidase enzyme",
    "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
@@ -1672,11 +1672,11 @@
    "options": [
     {
      "letter": "A",
-     "text": "itamin B12 and Folic acid deficiencare the main causes."
+     "text": "Vitamin B12 and Folic acid deficiency are the main causes."
     },
     {
      "letter": "B",
-     "text": "Itis a true macrocytic anemia."
+     "text": "It is a true macrocytic anemia."
     },
     {
      "letter": "C",
@@ -1687,7 +1687,7 @@
      "text": "BM shows Megaloblastic hyperplasia."
     }
    ],
-   "answer": "itamin B12 and Folic acid deficiencare the main causes.",
+   "answer": "Vitamin B12 and Folic acid deficiency are the main causes.",
    "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
@@ -3552,22 +3552,22 @@
    "options": [
     {
      "letter": "A",
-     "text": "Erythrocytosis with low EPO and high PaO,"
+     "text": "Erythrocytosis with low EPO and high PaO2"
     },
     {
      "letter": "B",
-     "text": "Erythrocytosis with low EPO and low PaO»"
+     "text": "Erythrocytosis with low EPO and low PaO2"
     },
     {
      "letter": "C",
-     "text": "Erythrocytosis with high EPO and high PaO,"
+     "text": "Erythrocytosis with high EPO and high PaO2"
     },
     {
      "letter": "D",
-     "text": "Erythrocytosis with high EPO and low PaQ,"
+     "text": "Erythrocytosis with high EPO and low PaO2"
     }
    ],
-   "answer": "Erythrocytosis with high EPO and low PaQ,",
+   "answer": "Erythrocytosis with high EPO and low PaO2",
    "answer_letter": "D",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
@@ -3718,23 +3718,23 @@
    "options": [
     {
      "letter": "A",
-     "text": "Recurrent infections"
+     "text": "It prolongs bleeding time"
     },
     {
      "letter": "B",
-     "text": "Bleeding"
+     "text": "It results in recurrent infections"
     },
     {
      "letter": "C",
-     "text": "Thrombocytopenia"
+     "text": "It causes thrombocytopenia"
     },
     {
      "letter": "D",
-     "text": "A&B"
+     "text": "Genetic disorder reported in mice and cattle"
     }
    ],
-   "answer": "A&B",
-   "answer_letter": "D",
+   "answer": "It causes thrombocytopenia",
+   "answer_letter": "C",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
@@ -3898,7 +3898,7 @@
     },
     {
      "letter": "B",
-     "text": "Howell-jollbodies"
+     "text": "Howell-Jolly bodies"
     },
     {
      "letter": "C",
@@ -6230,18 +6230,22 @@
    "options": [
     {
      "letter": "A",
-     "text": "III"
+     "text": "VIII"
     },
     {
      "letter": "B",
      "text": "IV"
     },
     {
+     "letter": "C",
+     "text": "VII"
+    },
+    {
      "letter": "D",
-     "text": "Il"
+     "text": "II"
     }
    ],
-   "answer": "III",
+   "answer": "VIII",
    "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
@@ -9541,6 +9545,17 @@
     "True"
    ],
    "answer": "False"
+  },
+  {
+   "n": 180,
+   "question": "Pseudohypokalemia in cat may be occur due to:",
+   "options": [
+    "Hyperlipemia",
+    "Hemolysis",
+    "Acidosis",
+    "All the above"
+   ],
+   "answer": "Hyperlipemia"
   }
  ],
  "cases": [
