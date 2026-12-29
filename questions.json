@@ -1,7 +1,7 @@
 {
  "site": "https://wamr4455-prog.github.io/lectures/",
- "count": 312,
- "answered": 312,
+ "count": 311,
+ "answered": 311,
  "questions": [
   {
    "lecture": "01",
@@ -7200,32 +7200,6 @@
    "answer": "Inhibition of Hb synthesis",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
-  },
-  {
-   "lecture": null,
-   "topic_n": null,
-   "question": "Pseudohypokalemia in cat may be occur due to:",
-   "options": [
-    {
-     "letter": "A",
-     "text": "Hyperlipemia"
-    },
-    {
-     "letter": "B",
-     "text": "Hemolysis"
-    },
-    {
-     "letter": "C",
-     "text": "Acidosis"
-    },
-    {
-     "letter": "D",
-     "text": "All the above"
-    }
-   ],
-   "answer": "Hyperlipemia",
-   "answer_letter": "A",
-   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   }
  ],
  "explain": [
