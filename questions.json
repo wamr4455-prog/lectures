@@ -8225,6 +8225,7 @@
    "question": "Which breed of dog is noted in the text to have a predisposition for Pituitary Dwarfism as an autosomal",
    "options": [
     "Boxers",
+    "German Shepherds",
     "Labradors",
     "Golden Retrievers"
    ],
@@ -8252,7 +8253,12 @@
   {
    "n": 59,
    "question": "There are many natural organic remedies to such as the following except:",
-   "options": [],
+   "options": [
+    "Lemon bath",
+    "Baking soda dusting",
+    "Sulphur acid bath",
+    "Sodium salt dusting"
+   ],
    "answer": "Sulphur acid bath"
   },
   {
@@ -8260,6 +8266,7 @@
    "question": "The primary function of the Thymosin hormone, produced by the Thymus gland in an adult dog, is to stimulate the activity of which cells? ©. Alpha cells of the Pancreas",
    "options": [
     "Alpha cells of the Pancreas",
+    "T-Lymphocytes",
     "Basophils",
     "Somatotrophs"
    ],
@@ -8270,16 +8277,18 @@
    "question": "Summer Eczema is an inflammation of the epidermal layer of skin, classified according to lesion formation Purulent & erythemic eczema Nummular & lobular eczema",
    "options": [
     "Purulent & erythemic eczema",
-    "Red & dreczema",
-    "Nummular & lobular eczema"
+    "Red & dry eczema",
+    "Nummular & lobular eczema",
+    "Dry & moist eczema"
    ],
-   "answer": "Red & dreczema"
+   "answer": "Dry & moist eczema"
   },
   {
    "n": 62,
    "question": "Name the disorder of the posterior pituitary lobe that is characterized by obesity with hypoplasia of the",
    "options": [
-    "PituitarCachexia",
+    "Pituitary Cachexia",
+    "Adiposogenital syndrome",
     "Water diabetes",
     "Sugar diabetes"
    ],
@@ -8288,91 +8297,132 @@
   {
    "n": 63,
    "question": "Estrus period in bitches sometimes causes urticarial lesion classified as exogenous hives.",
-   "options": [],
+   "options": [
+    "True",
+    "False"
+   ],
    "answer": "False"
   },
   {
    "n": 64,
    "question": "Seborrheic shampoo is one of the main medications used to treat Cat Chin Acne because it helps dry the skin and remove excess sebum secreted.",
-   "options": [],
-   "answer": ""
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True"
   },
   {
    "n": 65,
    "question": "Chronic diseases such as nephritis and constipation, especially in the late stage, cause skin lesions such as dry and wet eczema.",
-   "options": [],
-   "answer": ""
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": "True"
   },
   {
    "n": 66,
    "question": "Surface pyoderma is a zoonotic disease caused mainly by Staphylococcus aureus.",
-   "options": [],
+   "options": [
+    "True",
+    "False"
+   ],
    "answer": "False"
   },
   {
    "n": 67,
    "question": "In cases of untreated Diabetes Insipidus, an affected dog compensates for the condition by drinking what minimum amount of water? More than 50 mli/kg/24 hours More than 100 ml/kg/24 hours More than 500 mli/kg/24 hours",
    "options": [
+    "More than 200 ml/kg/24 hours",
     "More than 50 ml/kg/24 hours",
     "More than 100 ml/kg/24 hours",
     "More than 500 ml/kg/24 hours"
    ],
-   "answer": "More than 100 ml/kg/24 hours"
+   "answer": "More than 200 ml/kg/24 hours"
   },
   {
    "n": 68,
    "question": "Alopecia with hyperpigmentation is seen in case of:",
-   "options": [],
+   "options": [
+    "Acromegaly",
+    "Dwarfism",
+    "Simmonds's disease",
+    "Gigantism"
+   ],
    "answer": "Dwarfism"
   },
   {
    "n": 69,
    "question": "Characterization of dry eczema is as follows:",
-   "options": [],
+   "options": [
+    "Drying and thickening of skin",
+    "Scratching and biting of the affected edematous skin",
+    "Copious discharge of serum which soaks the hair",
+    "Lesion is hot and painful"
+   ],
    "answer": "Drying and thickening of skin"
   },
   {
    "n": 70,
    "question": "Acromegaly in dogs is most commonly associated with the overproduction of Growth Hormone (GH) due to:",
-   "options": [],
+   "options": [
+    "Pituitary tumor",
+    "Increased progesterone secretion during diestrus",
+    "Hyperadrenocorticism",
+    "Deficiency of Somatostatin"
+   ],
    "answer": "Increased progesterone secretion during diestrus"
   },
   {
    "n": 71,
    "question": "What is the treatment regimen (drug, dose rate, frequency, and duration) for Pituitary Dwarfism using Growth Hormone by administration of bovine, porcine, or human growth hormone at a dose rate of: © 0.1 1U/kg SC injection 3 times a week for 1-3 weeks © 0.1 IU/kg SC injection 2 times a week for 4-6 weeks Y 0.1 1U/kg SC injection 3 times a week for 4-6 weeks © 0.1 IU/kg SC injection 4 times a week for 4-6 weeks",
-   "options": [],
+   "options": [
+    "0.1 IU/kg SC injection 3 times a week for 1-3 weeks",
+    "0.1 IU/kg SC injection 2 times a week for 4-6 weeks",
+    "0.1 IU/kg SC injection 3 times a week for 4-6 weeks",
+    "0.1 IU/kg SC injection 4 times a week for 4-6 weeks"
+   ],
    "answer": "0.1 IU/kg SC injection 3 times a week for 4-6 weeks"
   },
   {
    "n": 72,
    "question": "What is the expected result of a Vasopressin Response Test in a case of Central Diabetes Insipidus",
    "options": [
+    "1.025",
     "1.005",
     "1.015",
     "1.001"
    ],
-   "answer": "1.005"
+   "answer": "1.025"
   },
   {
    "n": 73,
    "question": "The therapeutic dose of vasopressin in oil in central type of DI, for a dog weighing 10 Kg is (0.25-2 U, IM, once or twice daily adjusted to response):",
    "options": [
-    "20",
-    "m Lo U",
-    "LY"
+    "2 U",
+    "1.5 U",
+    "1 U",
+    "2.5 U"
    ],
    "answer": "2.5 U"
   },
   {
    "n": 74,
    "question": "Zinc sulphate is one of the drug elements important in treatment of a dog showing Inter-digital",
-   "options": [],
+   "options": [
+    "False",
+    "True"
+   ],
    "answer": "True"
   },
   {
    "n": 75,
    "question": "Quinacrine is one of the main medications used to treat nettle rash because it inhibits cell proliferation.",
-   "options": [],
+   "options": [
+    "False",
+    "True"
+   ],
    "answer": "False"
   },
   {
@@ -8381,6 +8431,7 @@
    "options": [
     "Continuous grooming",
     "Ceramic bowls",
+    "Excessive sebum production",
     "Stainless bowls"
    ],
    "answer": "Excessive sebum production"
@@ -8389,6 +8440,7 @@
    "n": 77,
    "question": "A female cat with long-term control of the reproductive cycle suffers from a skin lesion due to taking the following medications:",
    "options": [
+    "Progesterone",
     "Estrogen",
     "Prostaglandin",
     "Oxytocin"
@@ -8418,10 +8470,11 @@
    "question": "Cushing's syndrome in cats has a cutaneous form",
    "options": [
     "Bacterial infection",
+    "Iatrogenic cause",
     "Fungal infection",
-    "iral infection"
+    "Viral infection"
    ],
-   "answer": "latrogenic cause"
+   "answer": "Iatrogenic cause"
   },
   {
    "n": 81,
@@ -8429,14 +8482,18 @@
    "options": [
     "1-2 Units",
     "4-3 Units",
+    "2-3 Units",
     "3-4 Units"
    ],
-   "answer": "1-2 Units"
+   "answer": "2-3 Units"
   },
   {
    "n": 82,
    "question": "Collie nose Eczema is a congenital abnormal reaction of skin to sunlight mostly in Milltown Old",
-   "options": [],
+   "options": [
+    "False",
+    "True"
+   ],
    "answer": "True"
   },
   {
@@ -8450,17 +8507,18 @@
    "question": "Alopecia is a skin condition that appears as complete hair loss at birth, due to:",
    "options": [
     "Hormonal disorder",
+    "Hereditary cause",
     "Bacterial infection",
     "Mechanical cause"
    ],
-   "answer": "Hereditarcause"
+   "answer": "Hereditary cause"
   },
   {
    "n": 85,
    "question": "Thiazide diuretics is a drug of choice in treatment",
    "options": [
-    "f hypercalcemia.",
-    "True"
+    "True",
+    "False"
    ],
    "answer": "False"
   },
@@ -8479,15 +8537,17 @@
    "options": [
     "Hyperglycemia",
     "Hypoglycemia",
-    "Hypocholesterolemia"
+    "Hypocholesterolemia",
+    "Hypercholesterolemia"
    ],
-   "answer": "Hypocholesterolemia"
+   "answer": "Hypercholesterolemia"
   },
   {
    "n": 88,
    "question": "Feline hyperthyroidism usually affects cats aged:",
    "options": [
-    "1-year",
+    "1 year",
+    "7 years or older",
     "3-5 years",
     "Less than 2 years"
    ],
@@ -8498,10 +8558,11 @@
    "question": "The cause of Inter-digital Dermatitis in dogs may Staphylococcus infection",
    "options": [
     "Calcium deficiency",
+    "Zinc deficiency",
     "Excessive zinc intake",
     "Staphylococcus infection"
    ],
-   "answer": "Calcium deficiency"
+   "answer": "Zinc deficiency"
   },
   {
    "n": 90,
@@ -9419,6 +9480,26 @@
     "Hyperparathyroidism"
    ],
    "answer": "Cushing syndrome"
+  },
+  {
+   "n": 177,
+   "question": "Young cats look like they are old, as their skin becomes very thin and their hair is weaker and falls out in some areas, curling ear tips. This cat may suffer from:",
+   "options": [
+    "Hypo-adrenocorticism",
+    "Nettle rash",
+    "Impetigo",
+    "Cushing syndrome"
+   ],
+   "answer": "Cushing syndrome"
+  },
+  {
+   "n": 178,
+   "question": "Hyperthyroidism is more common in young puppies.",
+   "options": [
+    "False",
+    "True"
+   ],
+   "answer": "False"
   }
  ],
  "cases": [
