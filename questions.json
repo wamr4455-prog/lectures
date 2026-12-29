@@ -1,7 +1,7 @@
 {
  "site": "https://wamr4455-prog.github.io/lectures/",
- "count": 320,
- "answered": 314,
+ "count": 332,
+ "answered": 332,
  "questions": [
   {
    "lecture": "01",
@@ -114,7 +114,7 @@
     },
     {
      "letter": "C",
-     "text": "Variable"
+     "text": "ariable"
     },
     {
      "letter": "D",
@@ -142,6 +142,58 @@
    "answer": "True",
    "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "01",
+   "topic_n": 4,
+   "question": "Bone marrow M/E ratio in dog with IDA is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Reduced"
+    },
+    {
+     "letter": "B",
+     "text": "Increased"
+    },
+    {
+     "letter": "C",
+     "text": "ariable"
+    },
+    {
+     "letter": "D",
+     "text": "Not changed"
+    }
+   ],
+   "answer": "Reduced",
+   "answer_letter": "A",
+   "source_file": ""
+  },
+  {
+   "lecture": "01",
+   "topic_n": 4,
+   "question": "Bone marrow M/E ratio in dog with hemolytic anemia is:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Reduced"
+    },
+    {
+     "letter": "B",
+     "text": "Increased"
+    },
+    {
+     "letter": "C",
+     "text": "Normal"
+    },
+    {
+     "letter": "D",
+     "text": "Not significant"
+    }
+   ],
+   "answer": "Reduced",
+   "answer_letter": "A",
+   "source_file": ""
   },
   {
    "lecture": "01",
@@ -265,8 +317,8 @@
      "text": "False"
     }
    ],
-   "answer": "",
-   "answer_letter": null,
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
@@ -407,8 +459,8 @@
      "text": "Methemoglobin reductase pathway"
     }
    ],
-   "answer": "Methemoglobin reductase pathway",
-   "answer_letter": "D",
+   "answer": "Embden-Meyerhof pathway",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
   {
@@ -425,8 +477,8 @@
      "text": "False"
     }
    ],
-   "answer": "",
-   "answer_letter": null,
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
@@ -516,14 +568,14 @@
     },
     {
      "letter": "C",
-     "text": "HbAtc"
+     "text": "HbA1c"
     },
     {
      "letter": "D",
      "text": "HbF"
     }
    ],
-   "answer": "HbAtc",
+   "answer": "HbA1c",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
@@ -556,7 +608,7 @@
     },
     {
      "letter": "B",
-     "text": "Respiratory acidosis"
+     "text": "Respiratoracidosis"
     },
     {
      "letter": "C",
@@ -664,7 +716,7 @@
   {
    "lecture": "02",
    "topic_n": 3,
-   "question": "Polychromatophilic erythrocytes would be:",
+   "question": "Polychromatophilic erythrocytes would be: (ملحوظة: نسخة تانية من الورق مكتوب فيها Giemsa بدل Wright's)",
    "options": [
     {
      "letter": "A",
@@ -685,7 +737,7 @@
    ],
    "answer": "Aggregate reticulocytes when stained with Wright's stain.",
    "answer_letter": "B",
-   "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
+   "source_file": ""
   },
   {
    "lecture": "02",
@@ -694,23 +746,23 @@
    "options": [
     {
      "letter": "A",
-     "text": "33.30"
+     "text": "32.30"
     },
     {
      "letter": "B",
-     "text": "30.67 (%31.67 les Gaal cil!)"
+     "text": "32"
     },
     {
      "letter": "C",
-     "text": "33.33"
+     "text": "28.33"
     },
     {
      "letter": "D",
-     "text": "30.00"
+     "text": "28.43"
     }
    ],
-   "answer": "30.67 (%31.67 les Gaal cil!)",
-   "answer_letter": "B",
+   "answer": "28.43",
+   "answer_letter": "D",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
@@ -772,7 +824,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "Slightly increased TLC & normal DLC"
+     "text": "Slightlincreased TLC & normal DLC"
     },
     {
      "letter": "B",
@@ -816,22 +868,22 @@
    "options": [
     {
      "letter": "A",
-     "text": "They can be demonstrated to be nuclear remnants"
+     "text": "Thecan be demonstrated to be nuclear remnants"
     },
     {
      "letter": "B",
-     "text": "They are common feature in cats"
+     "text": "Theare common feature in cats"
     },
     {
      "letter": "C",
-     "text": "They occur due to deficiency of G6PD"
+     "text": "Theoccur due to deficiencof G6PD"
     },
     {
      "letter": "D",
-     "text": "They are blue structure protrude from the erythrocytes"
+     "text": "Theare blue structure protrude from the erythrocytes"
     }
    ],
-   "answer": "They can be demonstrated to be nuclear remnants",
+   "answer": "Thecan be demonstrated to be nuclear remnants",
    "answer_letter": "A",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
@@ -875,8 +927,8 @@
      "text": "False"
     }
    ],
-   "answer": "",
-   "answer_letter": null,
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
@@ -1084,7 +1136,7 @@
     },
     {
      "letter": "D",
-     "text": "Howell-Jolly bodies"
+     "text": "Howell-Jollbodies"
     }
    ],
    "answer": "Basophilic stippling",
@@ -1212,22 +1264,22 @@
    "options": [
     {
      "letter": "A",
-     "text": "They are RBCs appear denser than normal as visualized by Wright stain."
+     "text": "Theare RBCs appear denser than normal as visualized bWright stain."
     },
     {
      "letter": "B",
-     "text": "They are reticulocytes visualized by new methylene blue stain."
+     "text": "Theare reticulocytes visualized bnew methylene blue stain."
     },
     {
      "letter": "C",
-     "text": "They are spherocytes as visualized by Wright stain."
+     "text": "Theare spherocytes as visualized bWright stain."
     },
     {
      "letter": "D",
-     "text": "They are reticulocytes as visualized by Wright stain."
+     "text": "Theare reticulocytes as visualized bWright stain."
     }
    ],
-   "answer": "They are reticulocytes as visualized by Wright stain.",
+   "answer": "Theare reticulocytes as visualized bWright stain.",
    "answer_letter": "D",
    "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
   },
@@ -1264,22 +1316,22 @@
    "options": [
     {
      "letter": "A",
-     "text": "70.43"
+     "text": "90"
     },
     {
      "letter": "B",
-     "text": "71.00"
+     "text": "75"
     },
     {
      "letter": "C",
-     "text": "71.43"
+     "text": "72.72"
     },
     {
      "letter": "D",
-     "text": "71.34"
+     "text": "73"
     }
    ],
-   "answer": "71.43",
+   "answer": "72.72",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
@@ -1290,23 +1342,23 @@
    "options": [
     {
      "letter": "A",
-     "text": "22.03"
+     "text": "20.68"
     },
     {
      "letter": "B",
-     "text": "22.30"
+     "text": "20.70"
     },
     {
      "letter": "C",
-     "text": "22.26"
+     "text": "21"
     },
     {
      "letter": "D",
-     "text": "22.62"
+     "text": "22"
     }
    ],
-   "answer": "22.62",
-   "answer_letter": "D",
+   "answer": "20.68",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
   {
@@ -1346,12 +1398,168 @@
     },
     {
      "letter": "D",
-     "text": "Variable"
+     "text": "ariable"
     }
    ],
    "answer": "Increased",
    "answer_letter": "B",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "The values of Hct, Hb and RBCs can indicate: — Case 2",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Anemia"
+    },
+    {
+     "letter": "B",
+     "text": "Polycythemia"
+    },
+    {
+     "letter": "C",
+     "text": "Normal"
+    },
+    {
+     "letter": "D",
+     "text": "Insignificance"
+    }
+   ],
+   "answer": "Anemia",
+   "answer_letter": "A",
+   "source_file": ""
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Calculate the value of MCV (fl): — Case 2",
+   "options": [
+    {
+     "letter": "A",
+     "text": "72.71"
+    },
+    {
+     "letter": "B",
+     "text": "72.17"
+    },
+    {
+     "letter": "C",
+     "text": "72.72"
+    },
+    {
+     "letter": "D",
+     "text": "72.27"
+    }
+   ],
+   "answer": "72.72",
+   "answer_letter": "C",
+   "source_file": ""
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Calculate the value of MCH (pg): — Case 2",
+   "options": [
+    {
+     "letter": "A",
+     "text": "21.00"
+    },
+    {
+     "letter": "B",
+     "text": "20.67"
+    },
+    {
+     "letter": "C",
+     "text": "20.86"
+    },
+    {
+     "letter": "D",
+     "text": "20.68"
+    }
+   ],
+   "answer": "20.68",
+   "answer_letter": "D",
+   "source_file": ""
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "Calculate the value of MCHC (%): — Case 2",
+   "options": [
+    {
+     "letter": "A",
+     "text": "28.34"
+    },
+    {
+     "letter": "B",
+     "text": "28.43"
+    },
+    {
+     "letter": "C",
+     "text": "28.42"
+    },
+    {
+     "letter": "D",
+     "text": "28.00"
+    }
+   ],
+   "answer": "28.43",
+   "answer_letter": "B",
+   "source_file": ""
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "What is the morphological classification of the detected disorder? — Case 2",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Macrocytic hypochromic"
+    },
+    {
+     "letter": "B",
+     "text": "Macrocytic normochromic"
+    },
+    {
+     "letter": "C",
+     "text": "Microcytic hypochromic"
+    },
+    {
+     "letter": "D",
+     "text": "Normocytic normochromic"
+    }
+   ],
+   "answer": "Microcytic hypochromic",
+   "answer_letter": "C",
+   "source_file": ""
+  },
+  {
+   "lecture": "02",
+   "topic_n": null,
+   "question": "What is the suspected case of the dog? — Case 2",
+   "options": [
+    {
+     "letter": "A",
+     "text": "ABL"
+    },
+    {
+     "letter": "B",
+     "text": "IDA"
+    },
+    {
+     "letter": "C",
+     "text": "CBL"
+    },
+    {
+     "letter": "D",
+     "text": "ACD"
+    }
+   ],
+   "answer": "ACD",
+   "answer_letter": "D",
+   "source_file": ""
   },
   {
    "lecture": "03",
@@ -1360,7 +1568,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "The fundamental abnormality in sickle anemia is impaired production of beta globin chains."
+     "text": "The fundamental abnormalitin sickle anemia is impaired production of beta globin chains."
     },
     {
      "letter": "B",
@@ -1368,7 +1576,7 @@
     },
     {
      "letter": "C",
-     "text": "Shearing of RBCs by fibrin strands giving the characteristic banana shape."
+     "text": "Shearing of RBCs bfibrin strands giving the characteristic banana shape."
     },
     {
      "letter": "D",
@@ -1394,7 +1602,7 @@
     },
     {
      "letter": "C",
-     "text": "Heinz body hemolytic anemia"
+     "text": "Heinz bodhemolytic anemia"
     },
     {
      "letter": "D",
@@ -1464,7 +1672,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "Vitamin B12 and Folic acid deficiency are the main causes."
+     "text": "itamin B12 and Folic acid deficiencare the main causes."
     },
     {
      "letter": "B",
@@ -1479,7 +1687,7 @@
      "text": "BM shows Megaloblastic hyperplasia."
     }
    ],
-   "answer": "Vitamin B12 and Folic acid deficiency are the main causes.",
+   "answer": "itamin B12 and Folic acid deficiencare the main causes.",
    "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
@@ -1498,7 +1706,7 @@
     },
     {
      "letter": "C",
-     "text": "Heinz body hemolytic anemia"
+     "text": "Heinz bodhemolytic anemia"
     },
     {
      "letter": "D",
@@ -1542,7 +1750,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "It is characterized by significant hypoproteinemia and reticulocytosis"
+     "text": "It is characterized bsignificant hypoproteinemia and reticulocytosis"
     },
     {
      "letter": "B",
@@ -1550,14 +1758,14 @@
     },
     {
      "letter": "C",
-     "text": "It is characterized by high TIBC"
+     "text": "It is characterized bhigh TIBC"
     },
     {
      "letter": "D",
-     "text": "It is characterized by high serum iron"
+     "text": "It is characterized bhigh serum iron"
     }
    ],
-   "answer": "It is characterized by high TIBC",
+   "answer": "It is characterized bhigh TIBC",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
@@ -1689,8 +1897,8 @@
      "text": "False"
     }
    ],
-   "answer": "True",
-   "answer_letter": "A",
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
   {
@@ -1712,7 +1920,7 @@
     },
     {
      "letter": "D",
-     "text": "Values of the MCV and the MCH."
+     "text": "alues of the MCand the MCH."
     }
    ],
    "answer": "Number of polychromatophilic cells in the bone marrow.",
@@ -1722,7 +1930,7 @@
   {
    "lecture": "03",
    "topic_n": 5,
-   "question": "The following induces hypercalcemia via increased bone resorption EXCEPT? IV. Analyze the following case (20 marks) 9 year-old female beagle dog presented to clinic with lethargy, and pale mucous membranes. The owner reported that his dog had episodes of weakness and occult blood in feces over the past 2 months. The erythrogram revealed PCV 25% (37-55), Hb 8.8 g/dl (12-17), RBC count 3.25 x 10%/ul (5.5—8), reticulocytes 500/ul (O-60,000), total protein 5.2 g/dl (6-8). a) Calculate the red cell indices and identify the morphologic classification of this anemia if you know that the reference ranges for MCV is (82-90 fl) and MCHC is ¢ MCH = (Hb x 10) / RBC = (8.8 x 10) / 3.25 = 27.08 pg ¢ Morphologic Classification: Microcytic hypochromic anemia b) Interpret the hematological findings in accordance of the history and find the © Low/normal reticulocyte count (500/ul) indicates non-regenerative anemia. © Decreased total protein (5.2 g/dl) indicates hypoproteinemia (consistent with external blood ¢« Expected Disorder: Chronic Blood Loss Anemia (secondary to chronic GI bleeding evidenced by occult blood in feces over 2 months) that has progressed to Iron Deficiency Anemia (IDA) c) Mention the expected biochemical findings that can provide a confirmation? ¢ Decreased serum iron concentration. ¢ Decreased serum ferritin. ¢ Increased Total Iron-Binding Capacity (TIBC). ¢« Decreased transferrin saturation (%). ¢ Increased soluble transferrin receptor (STfR) and free erythrocyte protoporphyrin.",
+   "question": "The following induces hypercalcemia via increased bone resorption EXCEPT?",
    "options": [
     {
      "letter": "A",
@@ -1743,7 +1951,7 @@
    ],
    "answer": "Blastomycosis",
    "answer_letter": "A",
-   "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
+   "source_file": ""
   },
   {
    "lecture": "03",
@@ -1800,7 +2008,7 @@
     },
     {
      "letter": "B",
-     "text": "Hereditary spherocytosis"
+     "text": "Hereditarspherocytosis"
     },
     {
      "letter": "C",
@@ -1811,7 +2019,7 @@
      "text": "G6PD deficiency-induced spherocytosis"
     }
    ],
-   "answer": "Hereditary spherocytosis",
+   "answer": "Hereditarspherocytosis",
    "answer_letter": "B",
    "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
   },
@@ -1826,18 +2034,18 @@
     },
     {
      "letter": "B",
-     "text": "It is characterized by hyperglycemia and hyperinsulinism."
+     "text": "It is characterized bhyperglycemia and hyperinsulinism."
     },
     {
      "letter": "C",
-     "text": "Hyperglycemia is the common finding accompanied by hypoinsulinism."
+     "text": "Hyperglycemia is the common finding accompanied bhypoinsulinism."
     },
     {
      "letter": "D",
-     "text": "This form is not usually seen in young."
+     "text": "This form is not usuallseen in young."
     }
    ],
-   "answer": "Hyperglycemia is the common finding accompanied by hypoinsulinism.",
+   "answer": "Hyperglycemia is the common finding accompanied bhypoinsulinism.",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
   },
@@ -1908,14 +2116,14 @@
     },
     {
      "letter": "C",
-     "text": "Chronic hepatitis"
+     "text": "Chronic pneumonia"
     },
     {
      "letter": "D",
      "text": "Bone fracture"
     }
    ],
-   "answer": "Chronic hepatitis",
+   "answer": "Chronic pneumonia",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
@@ -2052,7 +2260,7 @@
     },
     {
      "letter": "D",
-     "text": "Vitamin B12 and folic acid deficiency"
+     "text": "itamin B12 and folic acid deficiency"
     }
    ],
    "answer": "Addison disease",
@@ -2306,7 +2514,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "Most commonly seen in cat."
+     "text": "Most commonlseen in cat."
     },
     {
      "letter": "B",
@@ -2339,8 +2547,8 @@
      "text": "False"
     }
    ],
-   "answer": "",
-   "answer_letter": null,
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
@@ -2568,7 +2776,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "Primary hyperparathyroidism in horse"
+     "text": "Primarhyperparathyroidism in horse"
     },
     {
      "letter": "B",
@@ -2698,22 +2906,22 @@
    "options": [
     {
      "letter": "A",
-     "text": "Conversion of iron from ferric to ferrous form to be carried by transferrin."
+     "text": "Conversion of iron from ferric to ferrous form to be carried btransferrin."
     },
     {
      "letter": "B",
-     "text": "Conversion of iron from ferric to ferrous form to be carried by ferroportin."
+     "text": "Conversion of iron from ferric to ferrous form to be carried bferroportin."
     },
     {
      "letter": "C",
-     "text": "Conversion of iron from ferrous to ferric form to be carried by transferrin."
+     "text": "Conversion of iron from ferrous to ferric form to be carried btransferrin."
     },
     {
      "letter": "D",
-     "text": "Conversion of iron from ferrous to ferric form to be carried by ferroportin."
+     "text": "Conversion of iron from ferrous to ferric form to be carried bferroportin."
     }
    ],
-   "answer": "Conversion of iron from ferrous to ferric form to be carried by transferrin.",
+   "answer": "Conversion of iron from ferrous to ferric form to be carried btransferrin.",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
@@ -2757,8 +2965,8 @@
      "text": "Echinocytes"
     }
    ],
-   "answer": "Echinocytes",
-   "answer_letter": "D",
+   "answer": "Target cells",
+   "answer_letter": "C",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
   {
@@ -2830,6 +3038,102 @@
    "answer": "False",
    "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "Detect which of the following cells could be seen in IMHA:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Acanthocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Echinocytes"
+    },
+    {
+     "letter": "C",
+     "text": "Target cells"
+    },
+    {
+     "letter": "D",
+     "text": "Spherocytes"
+    }
+   ],
+   "answer": "Spherocytes",
+   "answer_letter": "D",
+   "source_file": ""
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "Detect which of the following cells could be seen in IDA:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dacrocytes"
+    },
+    {
+     "letter": "B",
+     "text": "Target cells"
+    },
+    {
+     "letter": "C",
+     "text": "Echinocytes"
+    },
+    {
+     "letter": "D",
+     "text": "A & B"
+    }
+   ],
+   "answer": "A & B",
+   "answer_letter": "D",
+   "source_file": ""
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "Macrocytosis with pancytopenia is hematological finding characteristic for:",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Acute blood loss anemia"
+    },
+    {
+     "letter": "B",
+     "text": "IMHA"
+    },
+    {
+     "letter": "C",
+     "text": "APRCA"
+    },
+    {
+     "letter": "D",
+     "text": "Megaloblastic anemia"
+    }
+   ],
+   "answer": "Megaloblastic anemia",
+   "answer_letter": "D",
+   "source_file": ""
+  },
+  {
+   "lecture": "04",
+   "topic_n": 3,
+   "question": "Polychromasia occurs in dogs suffering from anemia of chronic diseases.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": ""
   },
   {
    "lecture": "04",
@@ -2916,7 +3220,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "Intrinsic factor deficiency usually interrupts vitamin B12 absorption."
+     "text": "Intrinsic factor deficiencusuallinterrupts vitamin B12 absorption."
     },
     {
      "letter": "B",
@@ -3152,14 +3456,14 @@
     },
     {
      "letter": "C",
-     "text": "Intrinsic factor deficiency usually interrupts folate absorption"
+     "text": "Intrinsic factor deficiencusuallinterrupts folate absorption"
     },
     {
      "letter": "D",
-     "text": "Unconjugated hyperbilirubinemia due to intramedullary cell death"
+     "text": "Unconjugated hyperbilirubinemia due to intramedullarcell death"
     }
    ],
-   "answer": "Intrinsic factor deficiency usually interrupts folate absorption",
+   "answer": "Intrinsic factor deficiencusuallinterrupts folate absorption",
    "answer_letter": "C",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
@@ -3594,7 +3898,7 @@
     },
     {
      "letter": "B",
-     "text": "Howell-jolly bodies"
+     "text": "Howell-jollbodies"
     },
     {
      "letter": "C",
@@ -3616,19 +3920,23 @@
    "options": [
     {
      "letter": "A",
-     "text": "Extreme LS = (284.2 Uial sb) C. Marked LS (WS! 4b)"
+     "text": "Extreme LS"
     },
     {
      "letter": "B",
      "text": "Moderate LS"
     },
     {
+     "letter": "C",
+     "text": "Marked LS"
+    },
+    {
      "letter": "D",
      "text": "Slight LS"
     }
    ],
-   "answer": "Extreme LS = (284.2 Uial sb) C. Marked LS (WS! 4b)",
-   "answer_letter": "A",
+   "answer": "Marked LS",
+   "answer_letter": "C",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
@@ -3652,7 +3960,7 @@
   {
    "lecture": "05",
    "topic_n": 8,
-   "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species except",
+   "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species except cattle.",
    "options": [
     {
      "letter": "A",
@@ -3665,7 +3973,7 @@
    ],
    "answer": "True",
    "answer_letter": "A",
-   "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
+   "source_file": ""
   },
   {
    "lecture": "05",
@@ -3696,7 +4004,7 @@
   {
    "lecture": "05",
    "topic_n": 8,
-   "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species",
+   "question": "Degenerative left shift (DLS) is considered a bad prognostic sign in most species except cat.",
    "options": [
     {
      "letter": "A",
@@ -3707,9 +4015,9 @@
      "text": "False"
     }
    ],
-   "answer": "True",
-   "answer_letter": "A",
-   "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
+   "answer": "False",
+   "answer_letter": "B",
+   "source_file": ""
   },
   {
    "lecture": "05",
@@ -3842,14 +4150,14 @@
     },
     {
      "letter": "C",
-     "text": "Increased production by bone marrow."
+     "text": "Increased production bbone marrow."
     },
     {
      "letter": "D",
      "text": "Increased release from bone marrow."
     }
    ],
-   "answer": "Increased production by bone marrow.",
+   "answer": "Increased production bbone marrow.",
    "answer_letter": "C",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
@@ -4025,8 +4333,8 @@
      "text": "False"
     }
    ],
-   "answer": "True",
-   "answer_letter": "A",
+   "answer": "False",
+   "answer_letter": "B",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
   {
@@ -4176,7 +4484,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "Transient neutropenia followed by neutrophilia"
+     "text": "Transient neutropenia followed bneutrophilia"
     },
     {
      "letter": "B",
@@ -4191,7 +4499,7 @@
      "text": "Immune-mediated neutropenia"
     }
    ],
-   "answer": "Transient neutropenia followed by neutrophilia",
+   "answer": "Transient neutropenia followed bneutrophilia",
    "answer_letter": "A",
    "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
   },
@@ -4258,7 +4566,7 @@
     },
     {
      "letter": "B",
-     "text": "Iron deficiency anemia"
+     "text": "Iron deficiencanemia"
     },
     {
      "letter": "C",
@@ -4269,7 +4577,7 @@
      "text": "Hypothermia"
     }
    ],
-   "answer": "Iron deficiency anemia",
+   "answer": "Iron deficiencanemia",
    "answer_letter": "B",
    "source_file": "صلي علي النبي(.3)-bf345ee0.pdf"
   },
@@ -4284,7 +4592,7 @@
     },
     {
      "letter": "B",
-     "text": "Iron deficiency anemia"
+     "text": "Iron deficiencanemia"
     },
     {
      "letter": "C",
@@ -4295,7 +4603,7 @@
      "text": "Leukemia"
     }
    ],
-   "answer": "Iron deficiency anemia",
+   "answer": "Iron deficiencanemia",
    "answer_letter": "B",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
@@ -4339,8 +4647,8 @@
      "text": "False"
     }
    ],
-   "answer": "",
-   "answer_letter": null,
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
   {
@@ -4376,7 +4684,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "Salivary gland disease"
+     "text": "Salivargland disease"
     },
     {
      "letter": "B",
@@ -4665,8 +4973,8 @@
      "text": "False"
     }
    ],
-   "answer": "False",
-   "answer_letter": "B",
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(..3.)-6a38e194.pdf"
   },
   {
@@ -4933,7 +5241,7 @@
      "text": "ALT"
     }
    ],
-   "answer": ". TEI",
+   "answer": "TLI",
    "answer_letter": "C",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
@@ -5050,7 +5358,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "It has a sensitivity of 100% more than amylase"
+     "text": "It has a sensitivitof 100% more than amylase"
     },
     {
      "letter": "B",
@@ -5182,7 +5490,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "It has lower sensitivity than GGT for cholestasis in large animals."
+     "text": "It has lower sensitivitthan GGT for cholestasis in large animals."
     },
     {
      "letter": "B",
@@ -5342,7 +5650,7 @@
     },
     {
      "letter": "D",
-     "text": "Increased glucose uptake by cells"
+     "text": "Increased glucose uptake bcells"
     }
    ],
    "answer": "Hyperadrenocorticism",
@@ -5534,10 +5842,10 @@
     },
     {
      "letter": "D",
-     "text": "Adipocytes  (insulin-independent 2 s~aia! «J! sul! Gul 8 (ese Ls)"
+     "text": "Adipocytes"
     }
    ],
-   "answer": "Adipocytes  (insulin-independent 2 s~aia! «J! sul! Gul 8 (ese Ls)",
+   "answer": "Adipocytes",
    "answer_letter": "D",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
@@ -5694,14 +6002,14 @@
     },
     {
      "letter": "C",
-     "text": "Impairing glucose uptake by skeletal muscle"
+     "text": "Impairing glucose uptake bskeletal muscle"
     },
     {
      "letter": "D",
-     "text": "Impairing glucose uptake by adipose tissue"
+     "text": "Impairing glucose uptake badipose tissue"
     }
    ],
-   "answer": "Impairing glucose uptake by skeletal muscle",
+   "answer": "Impairing glucose uptake bskeletal muscle",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
@@ -5755,8 +6063,8 @@
      "text": "False"
     }
    ],
-   "answer": "",
-   "answer_letter": null,
+   "answer": "True",
+   "answer_letter": "A",
    "source_file": "صلي علي النبي.(3)-da04e6cb.pdf"
   },
   {
@@ -5818,11 +6126,11 @@
    "options": [
     {
      "letter": "A",
-     "text": "Chylomicron represents the major export pathway for triglycerides from liver."
+     "text": "Chylomicron represents the major export pathwafor triglycerides from liver."
     },
     {
      "letter": "B",
-     "text": "VLDL is produced by assembling triglycerides and cholesterol with apo B-100."
+     "text": "LDL is produced bassembling triglycerides and cholesterol with apo B-100."
     },
     {
      "letter": "C",
@@ -5830,10 +6138,10 @@
     },
     {
      "letter": "D",
-     "text": "LDL is taken up by all nucleated cells through specific receptors."
+     "text": "LDL is taken up ball nucleated cells through specific receptors."
     }
    ],
-   "answer": "Chylomicron represents the major export pathway for triglycerides from liver.",
+   "answer": "Chylomicron represents the major export pathwafor triglycerides from liver.",
    "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
@@ -5922,7 +6230,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "VIII"
+     "text": "III"
     },
     {
      "letter": "B",
@@ -5933,7 +6241,7 @@
      "text": "Il"
     }
    ],
-   "answer": "VIII",
+   "answer": "III",
    "answer_letter": "A",
    "source_file": "صلي علي النبي.(.3)-740787eb.pdf"
   },
@@ -6196,14 +6504,14 @@
     },
     {
      "letter": "C",
-     "text": "Excretory function"
+     "text": "Excretorfunction"
     },
     {
      "letter": "D",
      "text": "Metabolic function"
     }
    ],
-   "answer": "Excretory function",
+   "answer": "Excretorfunction",
    "answer_letter": "C",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
@@ -6470,7 +6778,7 @@
     },
     {
      "letter": "D",
-     "text": "Variable"
+     "text": "ariable"
     }
    ],
    "answer": "High ASTI/ALT ratio",
@@ -6484,7 +6792,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "The sentence is correct because cholestasis results in deficiency in some clotting factors."
+     "text": "The sentence is correct because cholestasis results in deficiencin some clotting factors."
     },
     {
      "letter": "B",
@@ -6610,7 +6918,7 @@
    "options": [
     {
      "letter": "A",
-     "text": "Increased delivery of protein to renal tubules due to increased GFR"
+     "text": "Increased deliverof protein to renal tubules due to increased GFR"
     },
     {
      "letter": "B",
@@ -6622,7 +6930,7 @@
     },
     {
      "letter": "D",
-     "text": "Overproduction of a1 and B2 microglobulins proteins by renal tubules"
+     "text": "Overproduction of a1 and B2 microglobulins proteins brenal tubules"
     }
    ],
    "answer": "Damage to the proximal tubules preventing reabsorption of filtered proteins",
@@ -6710,18 +7018,18 @@
     },
     {
      "letter": "B",
-     "text": "ACR <2 is acceptable and suggests healthy kidney function"
+     "text": "ACR <2 is acceptable and suggests healthkidnefunction"
     },
     {
      "letter": "C",
-     "text": "ACR < 2 indicates possible early kidney damage"
+     "text": "ACR < 2 indicates possible earlkidnedamage"
     },
     {
      "letter": "D",
      "text": "ACR > 2 is diagnostic of liver failure"
     }
    ],
-   "answer": "ACR <2 is acceptable and suggests healthy kidney function",
+   "answer": "ACR <2 is acceptable and suggests healthkidnefunction",
    "answer_letter": "B",
    "source_file": "صلي علي النبي(3)-499f84b7.pdf"
   },
@@ -6762,7 +7070,7 @@
     },
     {
      "letter": "B",
-     "text": "The typical biochemistry is raised urea and creatinine, hypercalcemia, and"
+     "text": "The typical biochemistris raised urea and creatinine, hypercalcemia, and"
     },
     {
      "letter": "C",
@@ -6818,11 +7126,11 @@
     },
     {
      "letter": "C",
-     "text": "The sentence is correct only for BUN."
+     "text": "The sentence is correct onlfor BUN."
     },
     {
      "letter": "D",
-     "text": "The sentence is correct only for creatinine."
+     "text": "The sentence is correct onlfor creatinine."
     }
    ],
    "answer": "The sentence is correct.",
@@ -6914,7 +7222,7 @@
     },
     {
      "letter": "C",
-     "text": "Increased urinary obstruction leading to sodium retention"
+     "text": "Increased urinarobstruction leading to sodium retention"
     },
     {
      "letter": "D",
@@ -7080,7 +7388,7 @@
     },
     {
      "letter": "B",
-     "text": "Urinary bladder rupture"
+     "text": "Urinarbladder rupture"
     },
     {
      "letter": "C",
@@ -7091,7 +7399,7 @@
      "text": "Absence of urea cycle enzyme"
     }
    ],
-   "answer": "Urinary bladder rupture",
+   "answer": "Urinarbladder rupture",
    "answer_letter": "B",
    "source_file": "صلي علي النبي(.3..)-743f0498.pdf"
   },
@@ -7262,7 +7570,7 @@
     },
     {
      "letter": "B",
-     "text": "Hereditary defects in enzyme metabolism"
+     "text": "Hereditardefects in enzyme metabolism"
     },
     {
      "letter": "C",
@@ -7355,7 +7663,7 @@
     "10mg",
     "50mg"
    ],
-   "answer": "vy 40mg"
+   "answer": "40mg"
   },
   {
    "n": 2,
@@ -7365,7 +7673,7 @@
     "Hyperactivity",
     "Polyuria"
    ],
-   "answer": "Y Lethargy"
+   "answer": "Lethargy"
   },
   {
    "n": 3,
@@ -7375,7 +7683,7 @@
     "Rabies",
     "Cryptococcosis"
    ],
-   "answer": "¥Y Canine Distemper"
+   "answer": "Canine Distemper"
   },
   {
    "n": 4,
@@ -7385,7 +7693,7 @@
     "Addisons crisis",
     "Chronic Addisons"
    ],
-   "answer": "¥Y Eclampsia"
+   "answer": "Eclampsia"
   },
   {
    "n": 5,
@@ -7404,7 +7712,7 @@
     "Lasix",
     "Quinacrine"
    ],
-   "answer": "Y Histacure"
+   "answer": "Histacure"
   },
   {
    "n": 7,
@@ -7414,7 +7722,7 @@
     "ACTH inhibitor",
     "Antibiotic"
    ],
-   "answer": "Y lLong-acting mineralocorticoid"
+   "answer": "lLong-acting mineralocorticoid"
   },
   {
    "n": 8,
@@ -7424,14 +7732,14 @@
     "Diabetes",
     "Addisons disease"
    ],
-   "answer": "¥Y Cushings syndrome"
+   "answer": "Cushings syndrome"
   },
   {
    "n": 9,
    "question": "Vitiligo is a congenital disease that rarely appears in cats.",
    "options": [
     "False",
-    "True g)\\ vi KG + By NG"
+    "True"
    ],
    "answer": "True"
   },
@@ -7451,7 +7759,7 @@
    "question": "A dog showing rat tail appearance likely has:",
    "options": [
     "Hyperparathyroidism",
-    "Diabetes mellitus Y Hypothyroidism",
+    "Diabetes mellitusHypothyroidism",
     "Addison's disease"
    ],
    "answer": "Hypothyroidism"
@@ -7464,7 +7772,7 @@
     "Phaeochromocytoma",
     "Cushings syndrome"
    ],
-   "answer": "Y Chronic Addisons disease"
+   "answer": "Chronic Addisons disease"
   },
   {
    "n": 13,
@@ -7479,7 +7787,7 @@
    "n": 14,
    "question": "Severe cases of urticaria that do not respond to antihistamines require:",
    "options": [
-    "Vit B1 therapy",
+    "it B1 therapy",
     "Magnesium therapy",
     "Potassium therapy"
    ],
@@ -7493,7 +7801,7 @@
     "RS-HPTH",
     "NS-HPTH"
    ],
-   "answer": "Y Autonomous HPTH"
+   "answer": "Autonomous HPTH"
   },
   {
    "n": 16,
@@ -7503,7 +7811,7 @@
     "Hyperthyroidism",
     "Hypothyroidism"
    ],
-   "answer": "Y Goiter"
+   "answer": "Goiter"
   },
   {
    "n": 17,
@@ -7513,7 +7821,7 @@
     "Fluctuate",
     "Increase"
    ],
-   "answer": "¥Y Unchanged"
+   "answer": "Unchanged"
   },
   {
    "n": 18,
@@ -7529,9 +7837,9 @@
    "question": "Cushing's syndrome in cats is caused due to prolonged injection of non-steroid medications to treat allergy condition.",
    "options": [
     "True",
-    "False g)\\ 16 KG + By NG"
+    "False"
    ],
-   "answer": "False g)\\ 16 KG + By NG"
+   "answer": "False"
   },
   {
    "n": 20,
@@ -7541,7 +7849,7 @@
     "Cracked",
     "Surface"
    ],
-   "answer": "Y Deep (Superficial & deep)"
+   "answer": "Deep (Superficial & deep)"
   },
   {
    "n": 21,
@@ -7550,7 +7858,7 @@
     "Pot-bellied abdomen",
     "Polyphagia"
    ],
-   "answer": "¥ Weight loss"
+   "answer": "Weight loss"
   },
   {
    "n": 22,
@@ -7559,16 +7867,16 @@
     "Heart Gard Plus",
     ". Anthelminthic drug",
     ". Antiviral drug",
-    "y Sun-screening drug"
+    "Sun-screening drug"
    ],
-   "answer": "y Sun-screening drug"
+   "answer": "Sun-screening drug"
   },
   {
    "n": 23,
    "question": "Rickets and nutritional secondary hyperparathyroidism have identical biochemical findings.",
    "options": [
     "False",
-    "True gp). 17 MG + By NG"
+    "True gp). 17 MG + BNG"
    ],
    "answer": "False"
   },
@@ -7590,7 +7898,7 @@
     "Boxer",
     "Bulldog"
    ],
-   "answer": "Y Golden Retriever"
+   "answer": "Golden Retriever"
   },
   {
    "n": 26,
@@ -7600,7 +7908,7 @@
     "Level of circulating thyroid hormones",
     "Anemia"
    ],
-   "answer": "Y Hypercholesterolemia"
+   "answer": "Hypercholesterolemia"
   },
   {
    "n": 27,
@@ -7629,7 +7937,7 @@
     "Amount of pericardial fluid",
     "Narrowing of the heart chambers"
    ],
-   "answer": "Y Sclerosing of the jugular vein"
+   "answer": "Sclerosing of the jugular vein"
   },
   {
    "n": 30,
@@ -7667,7 +7975,7 @@
     "ACE inhibitor",
     "Antiarrhythmic drugs"
    ],
-   "answer": "Y Vasoconstrictor drugs"
+   "answer": "asoconstrictor drugs"
   },
   {
    "n": 34,
@@ -7676,7 +7984,7 @@
     "Thyroiditis",
     "Neoplasm"
    ],
-   "answer": "Congenital Y lodine deficiency"
+   "answer": "Congenitallodine deficiency"
   },
   {
    "n": 35,
@@ -7686,14 +7994,14 @@
     "Labrador Retriever",
     "Bulldog"
    ],
-   "answer": "Y lodine deficiency"
+   "answer": "lodine deficiency"
   },
   {
    "n": 36,
    "question": "Cardiac cycle is represented by: a T wave (atria depolarization), a QRS complex (ventricular depolarization) and a P wave (ventricular repolarization).",
    "options": [
     "False",
-    "True g)\\ 20 KG a,"
+    "True"
    ],
    "answer": "False"
   },
@@ -7744,7 +8052,7 @@
     "Cyanosed M.M",
     "Arrhythmic pulse rate"
    ],
-   "answer": "¥Y LCHF"
+   "answer": "LCHF"
   },
   {
    "n": 42,
@@ -7793,7 +8101,7 @@
     "Glucagon",
     "Chlorpropamide"
    ],
-   "answer": "Y Metformin (Glucophage®)"
+   "answer": "Metformin (Glucophage®)"
   },
   {
    "n": 47,
@@ -7830,14 +8138,14 @@
     "Liothyronine",
     "Lugols solution"
    ],
-   "answer": "¥Y Levo-thyroxine sodium"
+   "answer": "Levo-thyroxine sodium"
   },
   {
    "n": 51,
    "question": "Treatment of chronic endocarditis in elderly dogs is based on symptoms.",
    "options": [
     "False",
-    "True g)\\ MG Pa + By NG"
+    "True"
    ],
    "answer": "True"
   },
@@ -7847,9 +8155,9 @@
    "options": [
     "Canine water Diabetes",
     "Canine Diabetes Mellitus",
-    "Pituitary Dwarfism"
+    "PituitarDwarfism"
    ],
-   "answer": "Y Hyperthyroidism"
+   "answer": "Hyperthyroidism"
   },
   {
    "n": 53,
@@ -7867,16 +8175,16 @@
     "PalerM.M",
     "Moist cough"
    ],
-   "answer": "Moist cough Y Hot extremities"
+   "answer": "Moist coughHot extremities"
   },
   {
    "n": 55,
    "question": "Intravenous fluid therapy is used to treat heart diseases, with special precautions in cases of edema.",
    "options": [
     "False",
-    "True py pz MG"
+    "True ppz MG"
    ],
-   "answer": "True py pz MG"
+   "answer": "True ppz MG"
   },
   {
    "n": 56,
@@ -7886,7 +8194,7 @@
     "Labradors",
     "Golden Retrievers"
    ],
-   "answer": "¥Y German Shepherds"
+   "answer": "German Shepherds"
   },
   {
    "n": 57,
@@ -7921,27 +8229,27 @@
     "Basophils",
     "Somatotrophs"
    ],
-   "answer": "¥Y T-Lymphocytes"
+   "answer": "T-Lymphocytes"
   },
   {
    "n": 61,
    "question": "Summer Eczema is an inflammation of the epidermal layer of skin, classified according to lesion formation Purulent & erythemic eczema Nummular & lobular eczema",
    "options": [
     "Purulent & erythemic eczema",
-    "Red & dry eczema",
+    "Red & dreczema",
     "Nummular & lobular eczema"
    ],
-   "answer": "Red & dry eczema"
+   "answer": "Red & dreczema"
   },
   {
    "n": 62,
    "question": "Name the disorder of the posterior pituitary lobe that is characterized by obesity with hypoplasia of the",
    "options": [
-    "Pituitary Cachexia",
+    "PituitarCachexia",
     "Water diabetes",
     "Sugar diabetes"
    ],
-   "answer": "Y Adiposogenital syndrome"
+   "answer": "Adiposogenital syndrome"
   },
   {
    "n": 63,
@@ -8019,7 +8327,7 @@
     "m Lo U",
     "LY"
    ],
-   "answer": "Y 2.5 U"
+   "answer": "2.5 U"
   },
   {
    "n": 74,
@@ -8041,7 +8349,7 @@
     "Ceramic bowls",
     "Stainless bowls"
    ],
-   "answer": "¥Y Excessive sebum production"
+   "answer": "Excessive sebum production"
   },
   {
    "n": 77,
@@ -8051,7 +8359,7 @@
     "Prostaglandin",
     "Oxytocin"
    ],
-   "answer": "¥Y Progesterone"
+   "answer": "Progesterone"
   },
   {
    "n": 78,
@@ -8077,9 +8385,9 @@
    "options": [
     "Bacterial infection",
     "Fungal infection",
-    "Viral infection"
+    "iral infection"
    ],
-   "answer": "Y latrogenic cause"
+   "answer": "latrogenic cause"
   },
   {
    "n": 81,
@@ -8111,7 +8419,7 @@
     "Bacterial infection",
     "Mechanical cause"
    ],
-   "answer": "Y Hereditary cause"
+   "answer": "Hereditarcause"
   },
   {
    "n": 85,
@@ -8120,7 +8428,7 @@
     "f hypercalcemia.",
     "True"
    ],
-   "answer": "Y False"
+   "answer": "False"
   },
   {
    "n": 86,
@@ -8149,7 +8457,7 @@
     "3-5 years",
     "Less than 2 years"
    ],
-   "answer": "Y 7 years or older"
+   "answer": "7 years or older"
   },
   {
    "n": 89,
@@ -8169,7 +8477,7 @@
     "Gigantism",
     "Goiter absence"
    ],
-   "answer": "Y Dwarfism"
+   "answer": "Dwarfism"
   },
   {
    "n": 91,
@@ -8179,7 +8487,7 @@
     "Moist eczema",
     "Paw pad hyperkeratosis"
    ],
-   "answer": "Y Milk rash"
+   "answer": "Milk rash"
   },
   {
    "n": 92,
@@ -8189,7 +8497,7 @@
     "It decreases ACTH",
     "It affects glucose levels"
    ],
-   "answer": "vy it increases cortisol-binding globulin"
+   "answer": "it increases cortisol-binding globulin"
   },
   {
    "n": 93,
@@ -8213,7 +8521,7 @@
    "n": 96,
    "question": "A dog showing bilateral symmetrical alopecia and pot-bellied appearance likely has:",
    "options": [],
-   "answer": "Y Cushing's syndrome"
+   "answer": "Cushing's syndrome"
   },
   {
    "n": 97,
@@ -8238,7 +8546,7 @@
     "Acute & chronic hives",
     "Mild & Dangerous hives"
    ],
-   "answer": "¥Y Exogenous & Endogenous hives"
+   "answer": "Exogenous & Endogenous hives"
   },
   {
    "n": 100,
@@ -8258,7 +8566,7 @@
     "American Bulldogs",
     "German Shepherds"
    ],
-   "answer": "¥Y Collie dogs"
+   "answer": "Collie dogs"
   },
   {
    "n": 102,
@@ -8312,7 +8620,7 @@
    "n": 107,
    "question": "All of the following are signs of acute interstitial nephritis except",
    "options": [
-    "Vomiting",
+    "omiting",
     "Polyuria",
     "Edema",
     "Renal colic"
@@ -8326,7 +8634,7 @@
     "Addison disease",
     "Urticaria",
     "Tonsillitis",
-    "Pituitary dwarfism"
+    "Pituitardwarfism"
    ],
    "answer": "Tonsillitis"
   },
@@ -8381,7 +8689,7 @@
     "Interstitial nephritis",
     "Cystitis",
     "Urolithiasis",
-    "Urinary incontinence"
+    "Urinarincontinence"
    ],
    "answer": "Cystitis"
   },
@@ -8411,12 +8719,12 @@
    "n": 116,
    "question": "47 Loss of house-breaking habits is associated with",
    "options": [
-    "Urinary incontinence",
+    "Urinarincontinence",
     "Gastritis",
     "Feline asthma",
     "CHF"
    ],
-   "answer": "Urinary incontinence"
+   "answer": "Urinarincontinence"
   },
   {
    "n": 117,
@@ -8587,12 +8895,12 @@
    "n": 132,
    "question": "The cardinal sign of gastritis is",
    "options": [
-    "Vomiting",
+    "omiting",
     "Diarrhea",
     "Abdominal pain",
     "Dehydration"
    ],
-   "answer": "Vomiting"
+   "answer": "omiting"
   },
   {
    "n": 133,
@@ -8632,7 +8940,7 @@
    "question": "The pathogenesis of feline asthma includes",
    "options": [
     "Relaxation of smooth muscles that cause hypertrophy",
-    "Vasoconstriction of blood vessels",
+    "asoconstriction of blood vessels",
     "High mucus secretion",
     "All of them"
    ],
@@ -8664,12 +8972,12 @@
    "n": 139,
    "question": "4] Ratio between forced expiratory volume 1 / forced ec capacity is more than 80% in case of",
    "options": [
-    "Pulmonary edema",
+    "Pulmonaredema",
     "Bronchial fibrosis",
     "Feline asthma",
     "All of them"
    ],
-   "answer": "Pulmonary edema"
+   "answer": "Pulmonaredema"
   },
   {
    "n": 140,
@@ -8699,7 +9007,7 @@
    "options": [
     "Enteritis",
     "Megaesophagus",
-    "Primary HPT",
+    "PrimarHPT",
     "Cushings disease"
    ],
    "answer": "Megaesophagus"
@@ -8763,12 +9071,12 @@
    "n": 148,
    "question": "Ectopic ureter may lead to",
    "options": [
-    "Urinary incontinence",
+    "Urinarincontinence",
     "Urolithiasis",
     "Feline urological syndrome",
     "Cystitis"
    ],
-   "answer": "Urinary incontinence"
+   "answer": "Urinarincontinence"
   },
   {
    "n": 149,
@@ -8829,7 +9137,7 @@
    "n": 154,
    "question": "Gastric ulcer is characterized clinically by",
    "options": [
-    "Vomitus contains food",
+    "omitus contains food",
     "Bradycardia",
     "Icterus",
     "Pale MM"
@@ -8972,12 +9280,12 @@
    "n": 167,
    "question": "el Predisposing factors of feline asthma may include",
    "options": [
-    "Recurrent respiratory infection",
+    "Recurrent respiratorinfection",
     "Bronchodilator drugs",
     "Hot weather",
     "All of them"
    ],
-   "answer": "Recurrent respiratory infection"
+   "answer": "Recurrent respiratorinfection"
   },
   {
    "n": 168,
